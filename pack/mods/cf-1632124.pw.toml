@@ -1,0 +1,8 @@
+name = "Rustic Style for MCol"
+filename = "rustic_forMcol_v1.4.3.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "dd1ca1c4d8afda010d618c6eb2f2f22976b32fbda3c6feaa6b1de57894393ef3"
+url = "https://edge.forgecdn.net/files/9792/801/rustic_forMcol_v1.4.3.1.jar"

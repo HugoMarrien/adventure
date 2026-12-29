@@ -1,0 +1,8 @@
+name = "Apothic Cataclysm"
+filename = "apothic_cataclysm-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "cc48825f84e88db0ecbd5b5e8ddda847dd6f0fc1b98f0b3b33bcff3aa916e873"
+url = "https://edge.forgecdn.net/files/6320/972/apothic_cataclysm-1.2.0.jar"

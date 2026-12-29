@@ -1,0 +1,8 @@
+name = "Curios API"
+filename = "curios-neoforge-9.6.1-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b"
+url = "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar"

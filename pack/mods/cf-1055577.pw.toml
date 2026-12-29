@@ -1,0 +1,8 @@
+name = "Ars Fauna"
+filename = "Ars Fauna-1.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d6d3f8c9c4411870edbb7ca717eed63d67ad5fed68b398a32b3c93a567f0366a"
+url = "https://cdn.modrinth.com/data/MkMVRFme/versions/1eWT9h35/Ars%20Fauna-1.4.1.jar"

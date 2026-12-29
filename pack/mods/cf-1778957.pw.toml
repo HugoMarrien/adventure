@@ -1,0 +1,8 @@
+name = "Colony Contracts - MineColonies Addon"
+filename = "colonycontracts-neoforge-1.21.1-0.52.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "652953463c0e9c6890b33ac8883458eff5dec32394a6dd10cdfc020c28b94eec"
+url = "https://edge.forgecdn.net/files/10673/887/colonycontracts-neoforge-1.21.1-0.52.0.jar"

@@ -1,0 +1,8 @@
+name = "EpicFight-Awaken"
+filename = "epicfight_awaken-1.2.8-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "19e078dde3fe88ceb57decf64c01ec9946ac98ddb0be9dbb483a191f6ce90867"
+url = "https://edge.forgecdn.net/files/9068/901/epicfight_awaken-1.2.8-neoforge-1.21.1.jar"

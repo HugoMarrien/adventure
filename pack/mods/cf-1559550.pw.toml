@@ -1,0 +1,8 @@
+name = "Create Aeronautics: Shield Generators | Create Big Cannons Compat |Force Field"
+filename = "shield_generators-1.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c33de4c321fc228f709d459f3b40e23217356a554dd5aae586fd5e2bd4743db3"
+url = "https://cdn.modrinth.com/data/zBGVi9cG/versions/qimLsHIO/Shield%20Generators%201.4.0.jar"

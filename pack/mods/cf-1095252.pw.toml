@@ -1,0 +1,8 @@
+name = "Simply More"
+filename = "simplymore-forge-1.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c6456bcfa47e00cbbc6bf95403062d61e150f6b36d7c89a496087b7ab45834d4"
+url = "https://cdn.modrinth.com/data/zhpyD8Y0/versions/bVBS14OK/simplymore-forge-1.2.3.jar"

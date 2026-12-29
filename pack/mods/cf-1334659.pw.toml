@@ -1,0 +1,8 @@
+name = "Garden Trails"
+filename = "gardentrails-neoforge-1.21.1-0.2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9fa58d819f4af4a2cff55c44abfcec9a6bb1dcc1b75164bfc3c07d90fc3ebc38"
+url = "https://cdn.modrinth.com/data/oEUTaykr/versions/z6aW3Swm/gardentrails-neoforge-1.21.1-0.2.4.jar"

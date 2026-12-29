@@ -1,0 +1,26 @@
+{
+    "schema_version":  1,
+    "id":  "pack_deco_domum",
+    "name":  "Domum Ornamentum",
+    "enabled":  true,
+    "priority":  -30,
+    "icon":  "domum_ornamentum:architectscutter",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "domum_ornamentum"
+                                               },
+                                               {
+                                                   "not":  {
+                                                               "type":  "item",
+                                                               "id":  "domum_ornamentum:architectscutter"
+                                                           }
+                                               }
+                                           ]
+                               }
+                           ]
+               }
+}

@@ -1,0 +1,48 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/aether_cold",
+ "spawners": [
+  {
+   "type": "aether:sheepuff",
+   "weight": 10,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "aether:aerbunny",
+   "weight": 12,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "aether:aerwhale",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "aether:cockatrice",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "aether:zephyr",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "aether:blue_swet",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "aether:evil_whirlwind",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

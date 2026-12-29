@@ -1,0 +1,191 @@
+#Réglages par race. Ne touche que les NOUVEAUX colons et visiteurs :
+#un colon qui a déjà une race la garde.
+[races]
+	#true = le chef et les officiers de chaque colonie peuvent choisir leurs propres proportions de races
+	#dans le Registre des lignées. Une race désactivée ici (active = false) reste interdite partout.
+	#false = toutes les colonies suivent les raretés de ce fichier.
+	reglageParColonie = true
+
+	#Humain
+	[races.HUMAIN]
+		#false = cette race n'apparaît plus chez les nouveaux colons
+		active = true
+		#Poids de tirage : plus le nombre est grand, plus la race est fréquente.
+		#Exemple : 20 = deux fois plus fréquente qu'une race à 10. 0 = jamais.
+		#Par défaut : 20 pour l'humain, 5 pour la fée et le démon, 10 pour les autres.
+		# Default: 20
+		# Range: 0 ~ 1000
+		rarete = 20
+
+	#Nain
+	[races.NAIN]
+		#false = cette race n'apparaît plus chez les nouveaux colons
+		active = true
+		#Poids de tirage : plus le nombre est grand, plus la race est fréquente.
+		#Exemple : 20 = deux fois plus fréquente qu'une race à 10. 0 = jamais.
+		#Par défaut : 20 pour l'humain, 5 pour la fée et le démon, 10 pour les autres.
+		# Default: 10
+		# Range: 0 ~ 1000
+		rarete = 10
+
+	#Elfe
+	[races.ELFE]
+		#false = cette race n'apparaît plus chez les nouveaux colons
+		active = true
+		#Poids de tirage : plus le nombre est grand, plus la race est fréquente.
+		#Exemple : 20 = deux fois plus fréquente qu'une race à 10. 0 = jamais.
+		#Par défaut : 20 pour l'humain, 5 pour la fée et le démon, 10 pour les autres.
+		# Default: 10
+		# Range: 0 ~ 1000
+		rarete = 10
+
+	#Fée
+	[races.FEE]
+		#false = cette race n'apparaît plus chez les nouveaux colons
+		active = true
+		#Poids de tirage : plus le nombre est grand, plus la race est fréquente.
+		#Exemple : 20 = deux fois plus fréquente qu'une race à 10. 0 = jamais.
+		#Par défaut : 20 pour l'humain, 5 pour la fée et le démon, 10 pour les autres.
+		# Default: 5
+		# Range: 0 ~ 1000
+		rarete = 5
+
+	#Mort-vivant
+	[races.MORT_VIVANT]
+		#false = cette race n'apparaît plus chez les nouveaux colons
+		active = true
+		#Poids de tirage : plus le nombre est grand, plus la race est fréquente.
+		#Exemple : 20 = deux fois plus fréquente qu'une race à 10. 0 = jamais.
+		#Par défaut : 20 pour l'humain, 5 pour la fée et le démon, 10 pour les autres.
+		# Default: 10
+		# Range: 0 ~ 1000
+		rarete = 10
+
+	#Gobelin
+	[races.GOBELIN]
+		#false = cette race n'apparaît plus chez les nouveaux colons
+		active = true
+		#Poids de tirage : plus le nombre est grand, plus la race est fréquente.
+		#Exemple : 20 = deux fois plus fréquente qu'une race à 10. 0 = jamais.
+		#Par défaut : 20 pour l'humain, 5 pour la fée et le démon, 10 pour les autres.
+		# Default: 10
+		# Range: 0 ~ 1000
+		rarete = 10
+
+	#Orc
+	[races.ORC]
+		#false = cette race n'apparaît plus chez les nouveaux colons
+		active = true
+		#Poids de tirage : plus le nombre est grand, plus la race est fréquente.
+		#Exemple : 20 = deux fois plus fréquente qu'une race à 10. 0 = jamais.
+		#Par défaut : 20 pour l'humain, 5 pour la fée et le démon, 10 pour les autres.
+		# Default: 10
+		# Range: 0 ~ 1000
+		rarete = 10
+
+	#Troll
+	[races.TROLL]
+		#false = cette race n'apparaît plus chez les nouveaux colons
+		active = true
+		#Poids de tirage : plus le nombre est grand, plus la race est fréquente.
+		#Exemple : 20 = deux fois plus fréquente qu'une race à 10. 0 = jamais.
+		#Par défaut : 20 pour l'humain, 5 pour la fée et le démon, 10 pour les autres.
+		# Default: 10
+		# Range: 0 ~ 1000
+		rarete = 10
+
+	#Géant
+	[races.GEANT]
+		#false = cette race n'apparaît plus chez les nouveaux colons
+		active = true
+		#Poids de tirage : plus le nombre est grand, plus la race est fréquente.
+		#Exemple : 20 = deux fois plus fréquente qu'une race à 10. 0 = jamais.
+		#Par défaut : 20 pour l'humain, 5 pour la fée et le démon, 10 pour les autres.
+		# Default: 10
+		# Range: 0 ~ 1000
+		rarete = 10
+
+	#Démon
+	[races.DEMON]
+		#false = cette race n'apparaît plus chez les nouveaux colons
+		active = true
+		#Poids de tirage : plus le nombre est grand, plus la race est fréquente.
+		#Exemple : 20 = deux fois plus fréquente qu'une race à 10. 0 = jamais.
+		#Par défaut : 20 pour l'humain, 5 pour la fée et le démon, 10 pour les autres.
+		# Default: 5
+		# Range: 0 ~ 1000
+		rarete = 5
+
+#Recherches de l'université (branche "Races").
+[recherche]
+	#true = la Fée, le Mort-vivant et le Démon n'apparaissent qu'après leur recherche à l'université.
+	#false = toutes les races apparaissent dès le début.
+	rechercheObligatoire = true
+
+#Naissances entre races.
+[naissances]
+	#Si les parents sont incompatibles, le bébé est confié à un couple compatible de la colonie
+	adoption = true
+	#true = sans couple pour l'adopter, le bébé d'une hybridation interdite ne survit pas.
+	#false = il prend la race d'un de ses parents.
+	hybridationMortelle = true
+	#Minutes minimum entre deux essais de naissance (+ 0 à 50 % au hasard). Corrige un bug de MineColonies
+	#qui fait naître un bébé toutes les 25 secondes tant qu'il reste un lit libre.
+	#0 = comportement d'origine de MineColonies.
+	# Default: 10
+	# Range: 0 ~ 120
+	delaiNaissances = 10
+
+#Alimentation des races.
+[alimentation]
+	#true = les végétariens et les carnivores suivent leur régime (échange au comptoir, demi-repas hors régime).
+	#false = toutes les races mangent de tout, sans pénalité.
+	regimeAlimentaire = true
+
+#Raids de race (en plus des raids normaux de MineColonies, qui ne changent pas).
+[raids]
+	#Active les raids de race. false = seulement les raids normaux de MineColonies.
+	raidsActifs = true
+	#Chance, chaque nuit, qu'un raid de race attaque une colonie qui peut être attaquée
+	#(0.1 = une nuit sur 10 en moyenne, 0 = jamais).
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	chanceRaidRace = 0.1
+	#Horde de gobelins (puis trolls et orcs quand la colonie devient dangereuse)
+	raidGobelin = true
+	#Légion des morts / Marée des morts (guerriers morts-vivants, zombies, squelettes, sorcières)
+	raidMortVivant = true
+	#Compagnie naine (peu nombreux, très bien équipés, accompagnés de boucs)
+	raidNain = true
+	#Chasse elfique (surtout des tireurs, fées druidesses et loups)
+	raidElfe = true
+	#Légion infernale (démons, blazes, cubes de magma, hoglins)
+	raidDemon = true
+	#Difficulté des raids de race : FACILE (x0,5), NORMAL (x1) ou DIFFICILE (x1,5).
+	#Multiplie la puissance de chaque raid. Modifiable à tout moment.
+	#Allowed Values: FACILE, NORMAL, DIFFICILE
+	difficulteRaids = "NORMAL"
+	#Adaptation aux défenseurs : le raid vaut au moins cette part de la force de vos gardes
+	#(0.4 = 40 %, multipliée ensuite par la difficulté). 0 = pas d'adaptation.
+	# Default: 0.4
+	# Range: 0.0 ~ 2.0
+	partForceGardes = 0.4
+	#Décor de race autour du camp des assaillants (retiré à la fin du raid).
+	campsDecores = true
+	#Danger à partir duquel un BOSS accompagne le raid de race (Thane, Archidémon, Princesse elfe,
+	#Roi gobelin, Chef de guerre orc, Troll colossal, Nécromancien, les Damnés). 2 par défaut ;
+	#plus bas = boss plus tôt dans la partie, 10 = jamais de boss. Modifiable à tout moment.
+	# Default: 2.0
+	# Range: 0.0 ~ 10.0
+	dangerBoss = 2.0
+
+#Effets visuels et sonores (côté client).
+[effets]
+	#Particules autour du démon, de la fée et du mort-vivant
+	particules = true
+	#Yeux qui luisent dans le noir (mort-vivant, démon, fée)
+	yeuxLumineux = true
+	#Sons d'ambiance (crépitement du démon, tintement de la fée, murmure du mort-vivant)
+	sonsAmbiance = true
+	#Voix plus aiguë ou plus grave selon la race
+	voixParRace = true

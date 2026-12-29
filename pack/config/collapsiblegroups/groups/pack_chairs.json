@@ -1,0 +1,24 @@
+{
+    "schema_version":  1,
+    "id":  "pack_chairs",
+    "name":  "Chairs, Stools and Cushions",
+    "enabled":  true,
+    "priority":  -12,
+    "icon":  "minecraft:oak_stairs",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_ends_with":  "_chair"
+                               },
+                               {
+                                   "item_path_ends_with":  "_stool"
+                               },
+                               {
+                                   "item_path_ends_with":  "_taburet"
+                               },
+                               {
+                                   "item_path_ends_with":  "_cushion"
+                               }
+                           ]
+               }
+}

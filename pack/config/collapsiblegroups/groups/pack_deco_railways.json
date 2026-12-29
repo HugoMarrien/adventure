@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_deco_railways",
+    "name":  "Steam \u0027n\u0027 Rails: Tracks and Parts",
+    "enabled":  true,
+    "priority":  -30,
+    "icon":  "railways:semaphore",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "namespace":  "railways"
+                               }
+                           ]
+               }
+}

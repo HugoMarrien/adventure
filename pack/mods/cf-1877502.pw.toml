@@ -1,0 +1,12 @@
+name = "Create x Eternal Starlight"
+filename = "create_x_eternal_starlight-1.0.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9eaba0c5b3a3fce3b9ff487ae7e34e87e69e3033d80c455cc8fc6a9c11d35d89"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10334924
+project-id = 1877502

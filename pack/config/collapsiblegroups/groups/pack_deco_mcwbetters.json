@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_deco_mcwbetters",
+    "name":  "Macaw\u0027s Better Blocks",
+    "enabled":  true,
+    "priority":  -30,
+    "icon":  "minecraft:oak_planks",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "namespace":  "mcwbetters"
+                               }
+                           ]
+               }
+}

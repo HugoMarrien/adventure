@@ -1,0 +1,125 @@
+{
+ "type": "packspawns:tune",
+ "rules": {
+  "//": "scale: spawn list -> [group size factor, largest group]; probability: chance of an animal group per new chunk -> [factor, highest value]",
+  "only_in": [
+   {
+    "mobs": [
+     "born_in_chaos_v1:*"
+    ],
+    "except": [
+     "born_in_chaos_v1:bone_imp",
+     "born_in_chaos_v1:firelight"
+    ],
+    "biomes": "pack:dimension/minecraft/overworld"
+   },
+   {
+    "mobs": [
+     "born_in_chaos_v1:bone_imp",
+     "born_in_chaos_v1:firelight"
+    ],
+    "biomes": "pack:dimension/minecraft/the_nether"
+   },
+   {
+    "mobs": [
+     "alexsmobs:farseer",
+     "mowziesmobs:grottol",
+     "quark:stoneling",
+     "quark:toretoise",
+     "iceandfire:dread_lich"
+    ],
+    "biomes": "pack:dimension/minecraft/overworld"
+   },
+   {
+    "mobs": [
+     "aquaculture:*"
+    ],
+    "except": [
+     "aquaculture:starshell_turtle"
+    ],
+    "biomes": "pack:dimension/minecraft/overworld"
+   },
+   {
+    "mobs": [
+     "fangs_n_claws:cave_ogre",
+     "fangs_n_claws:dart_goblin",
+     "fangs_n_claws:evil_bat",
+     "fangs_n_claws:frost_scorpion",
+     "fangs_n_claws:goblin",
+     "fangs_n_claws:golem",
+     "fangs_n_claws:horse_bat",
+     "fangs_n_claws:ogre",
+     "fangs_n_claws:owlbear",
+     "fangs_n_claws:scorpion",
+     "fangs_n_claws:shrike",
+     "fangs_n_claws:silver_skeleton",
+     "fangs_n_claws:skeleton_horse",
+     "fangs_n_claws:werewolf",
+     "fangs_n_claws:wild_wolf",
+     "fangs_n_claws:zombie_horse"
+    ],
+    "biomes": "pack:dimension/minecraft/overworld"
+   },
+   {
+    "mobs": [
+     "fangs_n_claws:ghost",
+     "fangs_n_claws:fire_ghost",
+     "fangs_n_claws:fire_skull"
+    ],
+    "biomes": "pack:overworld_or_nether"
+   }
+  ],
+  "keep_only": [
+   {
+    "biomes": "pack:quiet",
+    "lists": [
+     "monster"
+    ],
+    "mobs": [
+     "ars_fauna:sculkbuncle",
+     "ec_ad:sculkraptor",
+     "moremonstersanimals:echo_siren"
+    ]
+   },
+   {
+    "biomes": "pack:group/alexs_caves",
+    "lists": [
+     "monster",
+     "creature",
+     "ambient",
+     "water_creature",
+     "water_ambient"
+    ],
+    "mobs": [
+     "alexscaves:*",
+     "minecraft:*"
+    ]
+   }
+  ],
+  "move": {
+   "fangs_n_claws:evil_bat": "ambient"
+  },
+  "weight": {
+   "quark:toretoise": 30,
+   "quark:stoneling": 40
+  },
+  "scale": {
+   "monster": [
+    0.75,
+    3
+   ],
+   "creature": [
+    0.5,
+    3
+   ],
+   "other": [
+    0.5,
+    4
+   ]
+  },
+  "probability": [
+   0.7,
+   0.12
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+name = "Kaelo's Gems — Apotheosis Addon"
+filename = "kaelos_gems-1.21.1-2.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b7fdf679fd3ce3864fff354b84653de2a89ae88703eb296b413f22e78b0e2e8a"
+url = "https://edge.forgecdn.net/files/10498/99/kaelos_gems-1.21.1-2.0.3.jar"

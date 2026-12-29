@@ -1,0 +1,8 @@
+name = "Create: Ender Gateway"
+filename = "createendergateway-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "387365af50dac45154788b21b99bb9c34f7a60c8b86598a6dc25cfdf2b7739dc"
+url = "https://cdn.modrinth.com/data/ztTgIHAc/versions/oikoY96o/createendergateway-1.2.0.jar"

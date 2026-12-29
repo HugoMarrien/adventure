@@ -1,0 +1,8 @@
+name = "Create: Mobile Packages"
+filename = "create_mobile_packages-1.21.1-0.7.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "74a03a7d8112fd9a93d163ce73f34f43b4a0e44f2df6c595cc7ba1a24b40d095"
+url = "https://cdn.modrinth.com/data/1vXRfEHZ/versions/xSPt2JXH/create_mobile_packages-1.21.1-0.7.8.jar"

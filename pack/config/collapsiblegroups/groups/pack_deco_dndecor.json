@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_deco_dndecor",
+    "name":  "Create Design n\u0027 Decor",
+    "enabled":  true,
+    "priority":  -30,
+    "icon":  "minecraft:iron_block",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "namespace":  "dndecor"
+                               }
+                           ]
+               }
+}

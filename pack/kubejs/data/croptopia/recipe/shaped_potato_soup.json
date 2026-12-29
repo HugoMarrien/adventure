@@ -1,0 +1,30 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl"
+  },
+  "recipe_book_tab": "meals",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "croptopiadelight:greenonion"
+    },
+    {
+      "tag": "croptopiadelight:water_bottles"
+    },
+    {
+      "item": "farmersdelight:bacon"
+    },
+    {
+      "item": "croptopia:flour"
+    },
+    {
+      "item": "minecraft:potato"
+    }
+  ],
+  "result": {
+    "id": "croptopia:potato_soup",
+    "count": 1
+  }
+}

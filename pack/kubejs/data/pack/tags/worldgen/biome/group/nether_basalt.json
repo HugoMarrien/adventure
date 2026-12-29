@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "betternether:flooded_deltas",
+   "required": false
+  },
+  {
+   "id": "betternether:magma_land",
+   "required": false
+  },
+  {
+   "id": "minecraft:basalt_deltas",
+   "required": false
+  }
+ ]
+}

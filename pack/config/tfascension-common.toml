@@ -1,0 +1,8 @@
+#Maximum health of the Twilight Regent.
+# Default: 600.0
+# Range: 50.0 ~ 10000.0
+regentHealth = 600.0
+#Health and damage multiplier of a Regent rearmed with the Regent's Key.
+# Default: 1.5
+# Range: 1.0 ~ 10.0
+hardModeMultiplier = 1.5

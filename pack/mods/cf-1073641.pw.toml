@@ -1,0 +1,8 @@
+name = "Farmer's Cutting: Biomes O' Plenty"
+filename = "farmers-cutting-biomes-o-plenty-2.0.0-1.21.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "28c5d59aca2a0269048f646408d158ad776a634c040b00172c9d7e4a58d451e4"
+url = "https://edge.forgecdn.net/files/5577/829/farmers-cutting-biomes-o-plenty-2.0.0-1.21.jar"

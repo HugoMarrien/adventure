@@ -1,0 +1,8 @@
+name = "Create: Colony"
+filename = "createcolony-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9e416e6d4c8360fa27a567ad580a9a11ff32a6790ca118dd25f26b35b576d99c"
+url = "https://edge.forgecdn.net/files/7401/260/createcolony-1.0.0.jar"

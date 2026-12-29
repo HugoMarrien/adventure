@@ -1,0 +1,8 @@
+name = "Epic Fight - Battle Arts"
+filename = "battle-arts-21.17.1.2-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a6ae6dc93c533cf0388152d9318c2864e9eeb5a34e9c6f8919e3caccc29f726d"
+url = "https://cdn.modrinth.com/data/Dd6vT4jF/versions/jqyBg5ho/battle-arts-21.17.1.2-mc1.21.1-neoforge.jar"

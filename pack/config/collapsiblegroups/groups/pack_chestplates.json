@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_chestplates",
+    "name":  "Chestplates",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:iron_chestplate",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:chest_armor"
+                               },
+                               {
+                                   "item_path_ends_with":  "_chestplate"
+                               }
+                           ]
+               }
+}

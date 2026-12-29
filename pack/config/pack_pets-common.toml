@@ -1,0 +1,22 @@
+[storage]
+	#How many pets one player can store
+	# Default: 64
+	# Range: 1 ~ 128
+	maximumStored = 64
+	#A pet that was just hurt cannot be stored for this many seconds
+	# Default: 5
+	# Range: 0 ~ 600
+	hurtDelay = 5
+	#Short-lived summons: never listed in the menu and never stored (Ars Nouveau's own summons are recognised automatically)
+	temporarySummons = ["twilightforest:loyal_zombie", "simplyswords:wolf_minion", "simplyswords:riftmane_charger", "simplymore:crow", "born_in_chaos_v1:controlled_baby_skeleton", "born_in_chaos_v1:mr_pumpkin_controlled", "born_in_chaos_v1:controlled_spiritual_assistant", "born_in_chaos_v1:baby_spider_controlled", "minecolonies:cavalry_horse", "ars_nouveau:nook", "ars_nouveau:lily"]
+
+[balance]
+	#Pets that already grow by themselves (age, modules, config). Their level bonus gives the same amount of health and
+	#damage as it would to a pet of the reference strength below, instead of multiplying their grown strength
+	petsWithOwnGrowth = ["iceandfire:fire_dragon", "iceandfire:ice_dragon", "iceandfire:lightning_dragon", "createmechanicalcompanion:custom_wolf", "aether_dragon:tamed_aetherdragon"]
+	# Default: 40.0
+	# Range: 1.0 ~ 1000.0
+	referenceHealth = 40.0
+	# Default: 6.0
+	# Range: 0.5 ~ 1000.0
+	referenceAttack = 6.0

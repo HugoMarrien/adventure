@@ -1,0 +1,8 @@
+name = "Alex Caves Delight+++"
+filename = "acd671.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "2e69866a791002bcc24ce67c24ee2d0ee4458c0ab76e7d2e5145557a322b4e3c"
+url = "https://edge.forgecdn.net/files/9539/489/acd671.21.1.jar"

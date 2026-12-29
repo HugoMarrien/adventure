@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_buckets",
+    "name":  "Buckets",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:water_bucket",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "c:buckets"
+                               },
+                               {
+                                   "item_path_ends_with":  "_bucket"
+                               }
+                           ]
+               }
+}

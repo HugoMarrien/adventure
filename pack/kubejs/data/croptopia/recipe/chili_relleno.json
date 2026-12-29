@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "croptopiadelight:chilepepper"
+    },
+    {
+      "item": "croptopia:flour"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "expandeddelight:salt"
+    },
+    {
+      "item": "croptopia:olive_oil"
+    }
+  ],
+  "result": {
+    "id": "croptopia:chili_relleno",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+    "schema_version":  1,
+    "id":  "pack_moth_jars",
+    "name":  "Moth Jars and Wing Scales",
+    "enabled":  true,
+    "priority":  30,
+    "icon":  "mothlight:moth_jar",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "id":  "mothlight:moth_jar"
+                               },
+                               {
+                                   "type":  "item",
+                                   "id":  "mothlight:wing_scales"
+                               }
+                           ]
+               }
+}

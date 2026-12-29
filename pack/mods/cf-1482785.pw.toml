@@ -1,0 +1,8 @@
+name = "Sophisticated JEI Index"
+filename = "sophisticated_jei_index-1.2.4+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "87d8997c36950771b2660d71e95abe5ed111f0cfc3e2e8ce1b37ee98eb66f521"
+url = "https://cdn.modrinth.com/data/u7Rbf90L/versions/D9N5WqWP/sophisticated_jei_index-1.2.4%2B1.21.1.jar"

@@ -1,0 +1,8 @@
+name = "Create Better FPS"
+filename = "createbetterfps-1.21.1-1.1.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "110ae388b2123efecaa8f7a61f5ae4080e351bd96a3e2a6d16e5aa02fb42bec0"
+url = "https://cdn.modrinth.com/data/lMYIHZNH/versions/Ky9tEdcm/createbetterfps-1.21.1-1.1.6.jar"

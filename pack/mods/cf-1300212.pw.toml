@@ -1,0 +1,8 @@
+name = "Ancient Structures: Cultural buildings"
+filename = "ancientstructures-neoforge-1.21.1-0.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "84e8ecdaf722af08e5cc3d10d2197face227fe485c8d364585adfe8679484f61"
+url = "https://cdn.modrinth.com/data/gZp8ofn3/versions/W6svh8BW/ancientstructures-neoforge-1.21.1-0.1.2.jar"

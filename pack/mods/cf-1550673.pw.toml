@@ -1,0 +1,8 @@
+name = "Create: MineColonies Link"
+filename = "createminecolonies-1.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ff578718421374d8562d8fb7e007dd5211695f66dd1d5a0205bf8167e23032c7"
+url = "https://edge.forgecdn.net/files/10481/363/createminecolonies-1.6.jar"

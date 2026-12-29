@@ -1,0 +1,8 @@
+name = "Sodium/Embeddium Options API"
+filename = "sodium_options_api-2.2.1-1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "f7d9bf04eabb9f7709a47be1143cf570b95f1dfea15b3a60c94995376f59a6a0"
+url = "https://cdn.modrinth.com/data/Es5v4eyq/versions/EmO1J3rE/sodium_options_api-2.2.1%2B1.21.1-neoforge.jar"

@@ -1,0 +1,8 @@
+name = "Mowzie's Mobs X Not Enough Trials"
+filename = "MowziesMobsXNET-1.21-v1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f9bb1d5c494ff2232a238afe4c12d0a1eb4797bd387fbc59372b16b982bb3858"
+url = "https://edge.forgecdn.net/files/9891/750/MowziesMobsXNET-1.21-v1.0.jar"

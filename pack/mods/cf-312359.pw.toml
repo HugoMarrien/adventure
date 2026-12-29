@@ -1,0 +1,8 @@
+name = "Dawn Of Time"
+filename = "dawnoftimebuilder-neoforge-1.21.1-1.6.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "3bdbc8cff283e4ff722b92d13cda14dcf5ec8b59cd507b5cb6ff5c7a28157325"
+url = "https://cdn.modrinth.com/data/RgWXq0La/versions/vuLdhPUq/dawnoftimebuilder-neoforge-1.21.1-1.6.8.jar"

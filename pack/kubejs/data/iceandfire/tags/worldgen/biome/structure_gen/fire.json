@@ -1,0 +1,45 @@
+{
+ "values": [],
+ "remove": [
+  {
+   "id": "biomesoplenty:crystalline_chasm",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:erupting_inferno",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:undergrowth",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:visceral_heap",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:withered_abyss",
+   "required": false
+  },
+  {
+   "id": "minecraft:basalt_deltas",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_wastes",
+   "required": false
+  },
+  {
+   "id": "minecraft:soul_sand_valley",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_forest",
+   "required": false
+  }
+ ]
+}

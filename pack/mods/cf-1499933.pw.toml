@@ -1,0 +1,8 @@
+name = "SLM: Epic Fight"
+filename = "SLM-EpicFight-1.4.1-1.21.1-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b52d0a0e468e954cdd0bf1796723fbf9172f667c3aba261d6ebf03c23b0ea2cc"
+url = "https://edge.forgecdn.net/files/9380/294/SLM-EpicFight-1.4.1-1.21.1-NeoForge.jar"

@@ -1,0 +1,19 @@
+#Small on-screen tracker for the contracts your colony has accepted.
+[hud_tracker]
+	#Show the tracker.
+	enabled = true
+	#Size of the tracker (1.0 = normal).
+	# Default: 1.0
+	# Range: 0.5 ~ 3.0
+	scale = 1.0
+	#Screen corner or edge the tracker sticks to.
+	#Allowed Values: TOP_LEFT, TOP_RIGHT, MIDDLE_LEFT, MIDDLE_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
+	anchor = "TOP_LEFT"
+	#Horizontal distance from the anchor, in GUI pixels.
+	# Default: 4
+	# Range: 0 ~ 2000
+	offsetX = 4
+	#Vertical distance from the anchor, in GUI pixels. Bottom anchors always stay above the hotbar.
+	# Default: 4
+	# Range: 0 ~ 2000
+	offsetY = 4

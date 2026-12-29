@@ -1,0 +1,45 @@
+{
+    "schema_version":  1,
+    "id":  "pack_backpacks",
+    "name":  "Backpacks",
+    "enabled":  true,
+    "priority":  20,
+    "icon":  "sophisticatedbackpacks:backpack",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "sophisticatedbackpacks"
+                                               },
+                                               {
+                                                   "item_path_ends_with":  "backpack"
+                                               }
+                                           ]
+                               },
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "thaumaturgetechcompats"
+                                               },
+                                               {
+                                                   "item_path_ends_with":  "backpack"
+                                               }
+                                           ]
+                               },
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "voidinspire"
+                                               },
+                                               {
+                                                   "item_path_ends_with":  "backpack"
+                                               }
+                                           ]
+                               }
+                           ]
+               }
+}

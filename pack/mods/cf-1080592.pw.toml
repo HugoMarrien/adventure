@@ -1,0 +1,8 @@
+name = "Eternal Starlight"
+filename = "eternalstarlight-0.9.2-hotfix-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "3ab07895244d3eb28ec9beed75abf1418eadbb2006d312c5c5928f186295cdda"
+url = "https://cdn.modrinth.com/data/XvcfUGfB/versions/nKBrKgEI/eternalstarlight-0.9.2-hotfix%2B1.21.1-neoforge.jar"

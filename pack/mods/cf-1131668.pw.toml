@@ -1,0 +1,8 @@
+name = "Ars Nouveau's Flavors & Delight"
+filename = "arsdelight-2.2.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "17f8bf07baa1a318fcc39676b0e0c53a6c4a6fe892e2f8ee829686f6ef314e24"
+url = "https://edge.forgecdn.net/files/10158/9/arsdelight-2.2.6.jar"

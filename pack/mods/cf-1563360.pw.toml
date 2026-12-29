@@ -1,0 +1,8 @@
+name = "MoreArsnouveau"
+filename = "morearsnouveau-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5fcd94f06701fef8eb524e876f38bea8aab2d39bf251e044e75513930c9d346b"
+url = "https://edge.forgecdn.net/files/8189/862/morearsnouveau-1.0.0.jar"

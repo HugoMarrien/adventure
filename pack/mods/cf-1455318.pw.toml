@@ -1,0 +1,8 @@
+name = "Create: Apotheosis Automation"
+filename = "apotheosis_create-1.1.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "8abb76be03bf2082797d6623afba90909da36fdbb55e29d3dd86f3f90b7c1fc5"
+url = "https://edge.forgecdn.net/files/8510/23/apotheosis_create-1.1.1-neoforge-1.21.1.jar"

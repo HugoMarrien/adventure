@@ -1,0 +1,78 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/conifer_forest",
+ "spawners": [
+  {
+   "type": "minecraft:glow_squid",
+   "weight": 10,
+   "minCount": 4,
+   "maxCount": 6
+  },
+  {
+   "type": "minecraft:sheep",
+   "weight": 12,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:pig",
+   "weight": 10,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:chicken",
+   "weight": 10,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:cow",
+   "weight": 8,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:wolf",
+   "weight": 8,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:rabbit",
+   "weight": 10,
+   "minCount": 2,
+   "maxCount": 3
+  },
+  {
+   "type": "iceandfire:dread_lich",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "mothlight:wild_moth",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "alexsmobs:banana_slug",
+   "weight": 14,
+   "minCount": 2,
+   "maxCount": 3
+  },
+  {
+   "type": "naturalist:turkey",
+   "weight": 17,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "wom:lupus_rex",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+    "schema_version":  1,
+    "id":  "pack_posts",
+    "name":  "Posts, Beams and Supports",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:oak_fence",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_ends_with":  "_post"
+                               },
+                               {
+                                   "item_path_ends_with":  "_beam"
+                               },
+                               {
+                                   "item_path_ends_with":  "_support"
+                               }
+                           ]
+               }
+}

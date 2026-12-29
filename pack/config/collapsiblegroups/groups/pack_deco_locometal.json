@@ -1,0 +1,45 @@
+{
+    "schema_version":  1,
+    "id":  "pack_deco_locometal",
+    "name":  "Steam \u0027n\u0027 Rails: Locometal",
+    "enabled":  true,
+    "priority":  -5,
+    "icon":  "railways:slashed_locometal",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "railways"
+                                               },
+                                               {
+                                                   "item_path_contains":  "locometal"
+                                               }
+                                           ]
+                               },
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "railways"
+                                               },
+                                               {
+                                                   "item_path_contains":  "boiler"
+                                               }
+                                           ]
+                               },
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "railways"
+                                               },
+                                               {
+                                                   "item_path_contains":  "smokebox"
+                                               }
+                                           ]
+                               }
+                           ]
+               }
+}

@@ -1,0 +1,8 @@
+name = "Ancient Structures: Edo Japan"
+filename = "asedojapan-neoforge-1.21.1-0.2.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b2a3501b8c360e69c66bd03e0da7ef9b872b0c3fc10b09ef92704782c5b1d94a"
+url = "https://edge.forgecdn.net/files/9641/439/asedojapan-neoforge-1.21.1-0.2.1.1.jar"

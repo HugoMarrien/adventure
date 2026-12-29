@@ -1,0 +1,8 @@
+name = "Ponderer - 思索者"
+filename = "ponderer-1.21.1-neoforge-1.12.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ff06003d53d8739637bd561f37790374d3cd7db2b619e8c8ee5d0393de36c308"
+url = "https://cdn.modrinth.com/data/voXQB5Hr/versions/7ruBoDjP/ponderer-1.21.1-neoforge-1.12.3.jar"

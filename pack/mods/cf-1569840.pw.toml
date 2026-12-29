@@ -1,0 +1,8 @@
+name = "Screw it! Too many keybinds - Keybind Wheel"
+filename = "keywheel-neoforge-1.2.2-1.21.1-java21.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f192e1e849d577958c7ecf87ffe826ac878d136f8ef6c65921eb946d59852ca6"
+url = "https://edge.forgecdn.net/files/10667/638/keywheel-neoforge-1.2.2-1.21.1-java21.jar"

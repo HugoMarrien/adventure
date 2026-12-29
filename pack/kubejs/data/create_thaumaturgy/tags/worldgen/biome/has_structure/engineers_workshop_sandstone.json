@@ -1,0 +1,40 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:dryland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:lush_desert",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:atacama_outback",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:mojave_desert",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:red_rock_peaks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:red_rock_valley",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:rugged_badlands",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:sierra_badlands",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:windswept_desert",
+   "required": false
+  }
+ ]
+}

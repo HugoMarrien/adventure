@@ -1,0 +1,8 @@
+#true: damage dealt with a form's power leaves the player morphed. false: the player turns human when the power is over, as after any other hit.
+powersKeepForm = false
+#Multiplies the damage of all powers.
+# Default: 1.0
+# Range: 0.0 ~ 5.0
+powerDamage = 1.0
+#true: small forms can sneak through bars, fences, leaves and closed doors, as in the original Voxel Shift. That is a short teleport, so it is off.
+squeezeThroughBars = false

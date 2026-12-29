@@ -1,0 +1,8 @@
+name = "Sophisticated Backpacks: Ars Compat   |   Sophisticated Backpacks Ars-Nouveau Compatibility"
+filename = "arssophisticatedcompat-0.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "113286f68be4b1ef239a82602e4d11fdc0be43db3949227684e235cc789e687a"
+url = "https://edge.forgecdn.net/files/8653/384/arssophisticatedcompat-0.3.0.jar"

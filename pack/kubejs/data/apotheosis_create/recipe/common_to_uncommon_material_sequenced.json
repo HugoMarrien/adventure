@@ -1,0 +1,122 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "apotheosis:common_material"
+  },
+  "loops": 3,
+  "transitional_item": {
+    "id": "apotheosis_create:incomplete_uncommon_material"
+  },
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "apotheosis_create:incomplete_uncommon_material"
+        },
+        {
+          "item": "apotheosis:common_material"
+        }
+      ],
+      "results": [
+        {
+          "id": "apotheosis_create:incomplete_uncommon_material",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "apotheosis_create:incomplete_uncommon_material"
+        },
+        {
+          "item": "apotheosis:gem_dust"
+        }
+      ],
+      "results": [
+        {
+          "id": "apotheosis_create:incomplete_uncommon_material",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "apotheosis_create:incomplete_uncommon_material"
+        },
+        {
+          "item": "minecraft:gold_ingot"
+        }
+      ],
+      "results": [
+        {
+          "id": "apotheosis_create:incomplete_uncommon_material",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "apotheosis_create:incomplete_uncommon_material"
+        }
+      ],
+      "results": [
+        {
+          "id": "apotheosis_create:incomplete_uncommon_material",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "apotheosis_create:incomplete_uncommon_material"
+        }
+      ],
+      "results": [
+        {
+          "id": "apotheosis_create:incomplete_uncommon_material",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "apotheosis_create:incomplete_uncommon_material"
+        },
+        {
+          "type": "neoforge:single",
+          "fluid": "minecraft:lava",
+          "amount": 200
+        }
+      ],
+      "results": [
+        {
+          "id": "apotheosis_create:incomplete_uncommon_material",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "apotheosis:uncommon_material",
+      "count": 1,
+      "chance": 85
+    },
+    {
+      "id": "minecraft:gold_nugget",
+      "count": 1,
+      "chance": 15
+    }
+  ]
+}

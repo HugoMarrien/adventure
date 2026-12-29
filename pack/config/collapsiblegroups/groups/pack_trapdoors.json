@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_trapdoors",
+    "name":  "Trapdoors",
+    "enabled":  true,
+    "priority":  -9,
+    "icon":  "minecraft:oak_trapdoor",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:trapdoors"
+                               },
+                               {
+                                   "item_path_ends_with":  "_trapdoor"
+                               }
+                           ]
+               }
+}

@@ -1,0 +1,8 @@
+name = "Ars Astrologique"
+filename = "ars_astrologique-1.21.1-0.1.1-alpha.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "457faaab261dfe1e45fd3edef5f58ad9c260a63d6316bb9c0944a0b212e4f6e5"
+url = "https://edge.forgecdn.net/files/7775/183/ars_astrologique-1.21.1-0.1.1-alpha.jar"

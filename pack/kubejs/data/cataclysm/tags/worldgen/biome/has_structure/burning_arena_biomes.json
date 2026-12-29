@@ -1,0 +1,36 @@
+{
+ "values": [
+  {
+   "id": "betternether:bone_reef",
+   "required": false
+  },
+  {
+   "id": "betternether:gravel_desert",
+   "required": false
+  },
+  {
+   "id": "betternether:magma_land",
+   "required": false
+  },
+  {
+   "id": "betternether:nether_grasslands",
+   "required": false
+  },
+  {
+   "id": "betternether:poor_nether_grasslands",
+   "required": false
+  },
+  {
+   "id": "betternether:sulfuric_bone_reef",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:erupting_inferno",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:visceral_heap",
+   "required": false
+  }
+ ]
+}

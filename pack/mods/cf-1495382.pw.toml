@@ -1,0 +1,8 @@
+name = "Collapsible Groups (JEI/EMI)"
+filename = "collapsible_groups-neoforge-1.21.1-2.1.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "3e6c0313704045eea8eedcd2539a2c46c438091ca79481bb769a36ac9250dd13"
+url = "https://edge.forgecdn.net/files/10386/43/collapsible_groups-neoforge-1.21.1-2.1.0.jar"

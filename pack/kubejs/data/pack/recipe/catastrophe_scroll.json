@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [ { "item": "minecraft:paper" }, { "item": "minecraft:paper" }, { "item": "minecraft:paper" }, { "item": "minecraft:ink_sac" }, { "item": "minecraft:fermented_spider_eye" } ],
+  "result": { "id": "celestial_artifacts:catastrophe_scroll", "count": 1 }
+}

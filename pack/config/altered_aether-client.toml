@@ -1,0 +1,53 @@
+[atmosphere]
+	#Darken and thicken fog inside storm biomes. Shaderpacks draw their own fog, so this has
+	#little effect with one active.
+	storm_fog = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	storm_fog_strength = 1.0
+	#Distant lightning flashes over storm biomes.
+	sky_flashes = true
+	#Show rain inside storm biomes.
+	local_rain = true
+	#Let rain and thunder in the Overworld change the Aether's sky too. Off, the Aether stays clear
+	#outside its own storms; on, some shaderpacks fill it with fog whenever the Overworld has rain.
+	overworld_weather = false
+	#Multiplier for ambient biome particles added by this mod.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	particle_density = 1.0
+	#How atmospheric effects adapt to shaderpacks. AUTO detects Iris.
+	#Allowed Values: AUTO, FORCE_ON, FORCE_OFF
+	shader_mode = "AUTO"
+
+[blocks]
+	#Tint gleam vines to match the leaves they hang from. Off, they are always the
+	#Aether's blue-green.
+	gleam_vine_leaf_tint = true
+
+[gravitite_golem]
+	#Colour of the glow on linked storage and golems, as #RRGGBB.
+	glow_color = "#E072D7"
+	#Show the glow through walls.
+	glow_through_walls = false
+	#Draw items flying between chests.
+	show_flights = true
+	#Fewer particles around golems, their range and their flights.
+	reduced_effects = false
+	#Seconds a block glows after it is linked.
+	# Default: 2
+	# Range: 1 ~ 30
+	link_glow_seconds = 2
+	#While a storage pebble is held, faintly outline the storage its network has linked.
+	held_pebble_links = true
+	#How the Golem Chest Network screen orders items. Changes when you press its sort
+	#button.
+	#Allowed Values: COUNT_DOWN, COUNT_UP, NAME, NAME_REVERSED, CHEST
+	network_sort = "COUNT_DOWN"
+	#Whether the Golem Chest Network screen's search box follows JEI's, and JEI's
+	#follows it. Changes when you press its JEI button.
+	network_jei_sync = false
+	#Golem tablets' glyphs: ON carves them, lights them and floats them off the face,
+	#STATIC keeps them lit and still (for shader packs or slow machines), OFF hides them.
+	#Allowed Values: ON, STATIC, OFF
+	tablet_glyphs = "ON"

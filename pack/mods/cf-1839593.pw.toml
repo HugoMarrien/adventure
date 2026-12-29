@@ -1,0 +1,8 @@
+name = "Bumblezone Delight (A Farmer's Delight Add-on)"
+filename = "bumbledelight-neoforge-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "02e43ec1ac8ba717283dd4d47b8c2ebf133b2db20fda5b6e67e659ee7911acf8"
+url = "https://edge.forgecdn.net/files/10463/556/bumbledelight-neoforge-1.21.1-1.1.0.jar"

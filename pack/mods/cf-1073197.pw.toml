@@ -1,0 +1,8 @@
+name = "Aether Villages"
+filename = "AetherVillages-1.21.1-1.0.8-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9f9837ec289bdcd016b0386374e7507503a5a7d78fb4941ac74cb44cad15cc34"
+url = "https://cdn.modrinth.com/data/3P2XnNW6/versions/9l6te4eG/AetherVillages-1.21.1-1.0.8-neoforge.jar"

@@ -1,0 +1,8 @@
+name = "Aquacompat"
+filename = "aquacompat-0.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9e67f2797b14eecd7919e8ca1465896ae025bf4f0ce5712f4b80b2dd05b45f0e"
+url = "https://cdn.modrinth.com/data/xY7o6Vvq/versions/QUFa5Twv/aquacompat-0.1.1.jar"

@@ -1,0 +1,8 @@
+name = "Epic Fight Weapons Compat"
+filename = "efweaponscompat-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1a8220f6c445e7ee26178d47498617c8c0d39c86f3bd6f36aca6746b7dc3347c"
+url = "https://cdn.modrinth.com/data/Udv3YbH7/versions/B3Ks3QHg/efweaponscompat-1.0.0.jar"

@@ -1,0 +1,28 @@
+{
+ "values": [
+  {
+   "id": "minecraft:desert",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:dryland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:lush_desert",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:atacama_outback",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:mojave_desert",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:windswept_desert",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+name = "Pixel Morph"
+filename = "voxelshift-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9d553b0af0d5a88843c0dafd3f2f5e84bb2d98f65089ca0ca267c8e9a1a75d1f"
+url = "https://edge.forgecdn.net/files/10502/400/voxelshift-neoforge-1.21.1-1.0.0.jar"

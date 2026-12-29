@@ -1,0 +1,28 @@
+{
+ "values": [
+  {
+   "id": "aether:skyroot_meadow",
+   "required": false
+  },
+  {
+   "id": "altered_aether:aether_plateau",
+   "required": false
+  },
+  {
+   "id": "altered_aether:flower_bowl",
+   "required": false
+  },
+  {
+   "id": "altered_aether:windswept_dunes",
+   "required": false
+  },
+  {
+   "id": "deep_aether:aerlavender_fields",
+   "required": false
+  },
+  {
+   "id": "deep_aether:golden_heights",
+   "required": false
+  }
+ ]
+}

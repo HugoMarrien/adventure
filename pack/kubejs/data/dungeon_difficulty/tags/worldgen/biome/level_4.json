@@ -1,0 +1,232 @@
+{
+ "values": [
+  {
+   "id": "betterend:amber_land",
+   "required": false
+  },
+  {
+   "id": "betterend:blossoming_spires",
+   "required": false
+  },
+  {
+   "id": "betterend:chorus_forest",
+   "required": false
+  },
+  {
+   "id": "betterend:crystal_mountains",
+   "required": false
+  },
+  {
+   "id": "betterend:dragon_graveyards",
+   "required": false
+  },
+  {
+   "id": "betterend:dry_shrubland",
+   "required": false
+  },
+  {
+   "id": "betterend:dust_wastelands",
+   "required": false
+  },
+  {
+   "id": "betterend:empty_aurora_cave",
+   "required": false
+  },
+  {
+   "id": "betterend:empty_end_cave",
+   "required": false
+  },
+  {
+   "id": "betterend:empty_smaragdant_cave",
+   "required": false
+  },
+  {
+   "id": "betterend:flower_islets",
+   "required": false
+  },
+  {
+   "id": "betterend:foggy_mushroomland",
+   "required": false
+  },
+  {
+   "id": "betterend:glowing_grasslands",
+   "required": false
+  },
+  {
+   "id": "betterend:ice_starfield",
+   "required": false
+  },
+  {
+   "id": "betterend:jade_cave",
+   "required": false
+  },
+  {
+   "id": "betterend:lantern_woods",
+   "required": false
+  },
+  {
+   "id": "betterend:lush_aurora_cave",
+   "required": false
+  },
+  {
+   "id": "betterend:lush_smaragdant_cave",
+   "required": false
+  },
+  {
+   "id": "betterend:megalake",
+   "required": false
+  },
+  {
+   "id": "betterend:megalake_grove",
+   "required": false
+  },
+  {
+   "id": "betterend:neon_oasis",
+   "required": false
+  },
+  {
+   "id": "betterend:painted_mountains",
+   "required": false
+  },
+  {
+   "id": "betterend:shadow_forest",
+   "required": false
+  },
+  {
+   "id": "betterend:sulphur_springs",
+   "required": false
+  },
+  {
+   "id": "betterend:umbra_valley",
+   "required": false
+  },
+  {
+   "id": "betterend:umbrella_jungle",
+   "required": false
+  },
+  {
+   "id": "betterend:waterfall_ponds",
+   "required": false
+  },
+  {
+   "id": "betternether:bone_reef",
+   "required": false
+  },
+  {
+   "id": "betternether:flooded_deltas",
+   "required": false
+  },
+  {
+   "id": "betternether:magma_land",
+   "required": false
+  },
+  {
+   "id": "betternether:soul_plain",
+   "required": false
+  },
+  {
+   "id": "betternether:sulfuric_bone_reef",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:end_corruption",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:end_reef",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:end_wilds",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:erupting_inferno",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:withered_abyss",
+   "required": false
+  },
+  {
+   "id": "faerithia:ashfall_plains",
+   "required": false
+  },
+  {
+   "id": "faerithia:basalt_spires",
+   "required": false
+  },
+  {
+   "id": "faerithia:bone_barrens",
+   "required": false
+  },
+  {
+   "id": "faerithia:brimstone_flats",
+   "required": false
+  },
+  {
+   "id": "faerithia:cinder_wastes",
+   "required": false
+  },
+  {
+   "id": "faerithia:emberwood_thicket",
+   "required": false
+  },
+  {
+   "id": "faerithia:lava_sea",
+   "required": false
+  },
+  {
+   "id": "faerithia:magma_fields",
+   "required": false
+  },
+  {
+   "id": "faerithia:obsidian_reach",
+   "required": false
+  },
+  {
+   "id": "faerithia:soulmire",
+   "required": false
+  },
+  {
+   "id": "minecraft:basalt_deltas",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_barrens",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_highlands",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_midlands",
+   "required": false
+  },
+  {
+   "id": "minecraft:small_end_islands",
+   "required": false
+  },
+  {
+   "id": "minecraft:soul_sand_valley",
+   "required": false
+  },
+  {
+   "id": "twilightforest:dark_forest_center",
+   "required": false
+  },
+  {
+   "id": "twilightforest:glacier",
+   "required": false
+  },
+  {
+   "id": "twilightforest:highlands",
+   "required": false
+  },
+  {
+   "id": "twilightforest:thornlands",
+   "required": false
+  }
+ ]
+}

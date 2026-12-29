@@ -1,0 +1,8 @@
+name = "Integrated Mowzie's Mobs"
+filename = "IMM v1.3.2-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d66ffa5b71ac3f7a36a68571d0d26b20ab4bce416722abf550f85d74da222428"
+url = "https://cdn.modrinth.com/data/D0BAyuxZ/versions/i00pqRHn/IMM%20v1.3.2-1.21.1.jar"

@@ -1,0 +1,30 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "croptopia:eggplant"
+  },
+  "recipe_book_tab": "meals",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "croptopiadelight:garlic"
+    },
+    {
+      "item": "croptopia:olive_oil"
+    },
+    {
+      "item": "croptopia:pepper"
+    },
+    {
+      "item": "expandeddelight:salt"
+    },
+    {
+      "item": "croptopia:paprika"
+    }
+  ],
+  "result": {
+    "id": "croptopia:grilled_eggplant",
+    "count": 1
+  }
+}

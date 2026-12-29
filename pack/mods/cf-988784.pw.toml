@@ -1,0 +1,8 @@
+name = "Celestial Artifacts"
+filename = "celestial_artifacts-2.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "22580fa0f38ce45b96702f04c3413d52c3123f4f5c63cfcd6c343b9da3152bd5"
+url = "https://edge.forgecdn.net/files/9432/482/celestial_artifacts-2.0.5.jar"

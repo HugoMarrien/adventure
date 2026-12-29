@@ -1,0 +1,8 @@
+name = "Ars Zero"
+filename = "ars_zero-1.21.1-2.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6c168c6c1ff7b00a2b361acdc4a647ce0540e21eed19e0db843eba231a1ed32c"
+url = "https://edge.forgecdn.net/files/9981/253/ars_zero-1.21.1-2.1.0.jar"

@@ -1,0 +1,32 @@
+{
+ "values": [
+  {
+   "id": "betterend:dragon_graveyards",
+   "required": false
+  },
+  {
+   "id": "betterend:dust_wastelands",
+   "required": false
+  },
+  {
+   "id": "betterend:ice_starfield",
+   "required": false
+  },
+  {
+   "id": "betterend:umbra_valley",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:end_corruption",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_barrens",
+   "required": false
+  },
+  {
+   "id": "minecraft:small_end_islands",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": {
+    "item": "epicfight:netherite_spear"
+  },
+  "addition": {
+    "item": "plus_the_end:block_of_endronium"
+  },
+  "result": {
+    "id": "integrated_simply_swords:knavesneeds/plus_the_end/endronium/endronium_spear"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "plus_the_end"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "plus_the_end"
+    }
+  ],
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  }
+}

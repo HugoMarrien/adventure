@@ -1,0 +1,8 @@
+name = "Naturalist Delight"
+filename = "farmerd_naturalist_compat-0.2-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "91a52bbfa9fa86ac01acfb641bf7bf05816cc4293f9677e67ec34ee26bb0a772"
+url = "https://cdn.modrinth.com/data/DiY1NKpP/versions/sQgPXj9F/farmerd_naturalist_compat-0.2-1.21.1.jar"

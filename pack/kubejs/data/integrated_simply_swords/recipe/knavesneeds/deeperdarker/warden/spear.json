@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": {
+    "item": "epicfight:netherite_spear"
+  },
+  "addition": {
+    "item": "deeperdarker:reinforced_echo_shard"
+  },
+  "result": {
+    "id": "integrated_simply_swords:knavesneeds/deeperdarker/warden/spear"
+  },
+  "template": {
+    "item": "deeperdarker:warden_upgrade_smithing_template"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "deeperdarker"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "deeperdarker"
+    }
+  ]
+}

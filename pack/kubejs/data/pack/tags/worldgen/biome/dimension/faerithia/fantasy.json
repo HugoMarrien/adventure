@@ -1,0 +1,44 @@
+{
+ "values": [
+  {
+   "id": "faerithia:amethyst_highlands",
+   "required": false
+  },
+  {
+   "id": "faerithia:ember_wastes",
+   "required": false
+  },
+  {
+   "id": "faerithia:frostveil_tundra",
+   "required": false
+  },
+  {
+   "id": "faerithia:glimmercap_hollow",
+   "required": false
+  },
+  {
+   "id": "faerithia:moonlit_marsh",
+   "required": false
+  },
+  {
+   "id": "faerithia:skybloom_isles",
+   "required": false
+  },
+  {
+   "id": "faerithia:starfall_desert",
+   "required": false
+  },
+  {
+   "id": "faerithia:sunpetal_meadows",
+   "required": false
+  },
+  {
+   "id": "faerithia:tidehaven_shores",
+   "required": false
+  },
+  {
+   "id": "faerithia:whispering_glade",
+   "required": false
+  }
+ ]
+}

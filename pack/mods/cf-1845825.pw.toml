@@ -1,0 +1,8 @@
+name = "Ecologics Delight (A Farmer's Delight Add-on)"
+filename = "ecodelight-neoforge-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b0e560b3c6de567836f6b0ae6c5249700d64da27a4f15c82806df3fd5f5555bf"
+url = "https://edge.forgecdn.net/files/10463/560/ecodelight-neoforge-1.21.1-1.1.0.jar"

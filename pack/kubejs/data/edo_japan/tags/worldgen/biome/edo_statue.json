@@ -1,0 +1,92 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:crag",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:highland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:jacaranda_glade",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:jade_cliffs",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:lavender_field",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowblossom_grove",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowy_coniferous_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowy_fir_clearing",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowy_maple_woods",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:allium_shrubland",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:amaranth_grassland",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:coconino_meadow",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:dacite_ridges",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:frosted_coniferous_forest",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:frosted_taiga",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:howling_peaks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:rose_fields",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:sakura_grove",
+   "required": false
+  },
+  {
+   "id": "minecraft:meadow",
+   "required": false
+  },
+  {
+   "id": "minecraft:snowy_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:sunflower_plains",
+   "required": false
+  },
+  {
+   "id": "minecraft:windswept_hills",
+   "required": false
+  }
+ ]
+}

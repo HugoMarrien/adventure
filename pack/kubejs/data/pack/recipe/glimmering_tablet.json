@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [ { "item": "minecraft:book" }, { "item": "eternal_starlight:blue_starlight_crystal_shard" } ],
+  "result": { "id": "eternal_starlight:book", "count": 1 }
+}

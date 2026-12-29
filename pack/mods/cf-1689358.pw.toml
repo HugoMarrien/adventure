@@ -1,0 +1,8 @@
+name = "Hedge's Bestiary"
+filename = "hedges_bestiary-1.1.4-neo.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "03937a69e3bb7be68dbcd5fb95b85df121bc1ef523386cf75b64d75c266f272a"
+url = "https://cdn.modrinth.com/data/CnMFlEHI/versions/ReWdzuJK/hedges_bestiary-1.1.4-neo.jar"

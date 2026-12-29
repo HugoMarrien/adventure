@@ -1,0 +1,8 @@
+name = "Create: More Bridges"
+filename = "morebridges-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "8c90263f46dd19309ed7d7bf1cb93b1a1d00d7109c94a8bbdf87145318455361"
+url = "https://edge.forgecdn.net/files/7005/831/morebridges-1.0.2.jar"

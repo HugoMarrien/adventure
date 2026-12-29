@@ -1,0 +1,71 @@
+{
+	id: "322237E938BE1DC4"
+	icon: {
+		id: "farmersdelight:hamburger"
+	}
+	loot_size: 1
+	order_index: 4
+	use_title: true
+	rewards: [
+		{
+			id: "17093B425035A1F9"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "farmersdelight:hamburger"
+			}
+			count: 4
+			weight: 5.0f
+		}
+		{
+			id: "15ACDD8CB61552EC"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "farmersdelight:beef_stew"
+			}
+			count: 2
+			weight: 5.0f
+		}
+		{
+			id: "105E42ED170BFAD1"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "farmersdelight:steak_and_potatoes"
+			}
+			count: 2
+			weight: 5.0f
+		}
+		{
+			id: "337A899520B721C9"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "farmersdelight:roasted_mutton_chops"
+			}
+			count: 2
+			weight: 5.0f
+		}
+		{
+			id: "1496F7BC594724F2"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "farmersdelight:honey_glazed_ham"
+			}
+			count: 2
+			weight: 4.0f
+		}
+		{
+			id: "3AA1909ABF1E95C2"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:golden_carrot"
+			}
+			count: 8
+			weight: 5.0f
+		}
+	]
+}

@@ -1,0 +1,8 @@
+name = "Create: Sophisticated Backpacks Compat"
+filename = "create_sophback_compat-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5eee67aff06d3355cbd06b6190551e109884a43465da3671f9d2735a07eba3c3"
+url = "https://cdn.modrinth.com/data/BAEkFrvn/versions/MGpIgh9e/create_sophback_compat-1.0.jar"

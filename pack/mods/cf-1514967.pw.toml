@@ -1,0 +1,8 @@
+name = "Dawn of Time: Beyond Vanilla"
+filename = "dotbv-neoforge-1.21.1-0.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6ecae374a4fb1154fcdbaa33bbec33a874010469f0a1d84e9ec1dd611381af12"
+url = "https://cdn.modrinth.com/data/5elJ98Ne/versions/xeJOSgnD/dotbv-neoforge-1.21.1-0.2.0.jar"

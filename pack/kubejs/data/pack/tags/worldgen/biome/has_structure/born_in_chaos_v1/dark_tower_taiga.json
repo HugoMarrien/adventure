@@ -1,0 +1,17 @@
+{
+ "values": [
+  "#minecraft:is_taiga",
+  {
+   "id": "biomesoplenty:snowblossom_grove",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:howling_peaks",
+   "required": false
+  },
+  {
+   "id": "minecraft:grove",
+   "required": false
+  }
+ ]
+}

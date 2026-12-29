@@ -1,0 +1,8 @@
+name = "Reckless Trial Spawners"
+filename = "recklesstrialchambers-1.21.1-NeoForge-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "119baf861147602d2319ec5ac00f1dd7c6def32ff47c4785e5d5e62832c88810"
+url = "https://cdn.modrinth.com/data/wt6P3nZ7/versions/51wxrRzf/recklesstrialchambers-1.21.1-NeoForge-1.0.1.jar"

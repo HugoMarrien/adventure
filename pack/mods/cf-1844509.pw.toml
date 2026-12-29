@@ -1,0 +1,8 @@
+name = "EasyPonders Studio"
+filename = "easyponders-0.8.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "bb2ee6a568e1a152a9eeddb44d0c63ca7d077329f4f9a10f4ac13f45c1e4e7f9"
+url = "https://edge.forgecdn.net/files/9968/690/easyponders-0.8.1.jar"

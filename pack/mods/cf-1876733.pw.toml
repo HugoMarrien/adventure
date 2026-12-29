@@ -1,0 +1,8 @@
+name = "SpearCore Integration"
+filename = "spearcore_integration-neoforge-1.21.1-0.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1d106c1b59e6d39a902319cb50bc3f6ea7e47676f1829cfc321ad53c57a23b61"
+url = "https://edge.forgecdn.net/files/10524/886/spearcore_integration-neoforge-1.21.1-0.3.0.jar"

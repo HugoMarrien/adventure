@@ -1,0 +1,8 @@
+name = "Minecolonies Raid Fix"
+filename = "minecolonies_raid_fix-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1d182b8b779639435467f64284221a1321d44e40ce4c379e78069d7ee39e91d8"
+url = "https://edge.forgecdn.net/files/8988/375/minecolonies_raid_fix-1.0.1.jar"

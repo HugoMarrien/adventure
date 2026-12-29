@@ -1,0 +1,8 @@
+name = "P1nero's Epic Bow"
+filename = "p1nero_bow-neoforge1.21.1-21.16.1.0-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "152381e53a7be7eb9f09270c9985416eeea17014ec9a3ebdd4f1e8d66e9e7bf4"
+url = "https://edge.forgecdn.net/files/7922/741/p1nero_bow-neoforge1.21.1-21.16.1.0-neoforge.jar"

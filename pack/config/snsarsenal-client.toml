@@ -1,0 +1,7 @@
+[titleScreen]
+	#Remplace l'écran titre vanilla par celui de Colonies / Replace the vanilla title screen
+	enabled = true
+	#Vide = bouton masqué / Empty = button hidden
+	modpackUrl = ""
+	#Version du pack affichée en bas à gauche / Modpack version shown bottom left
+	packVersion = "0.1.0"

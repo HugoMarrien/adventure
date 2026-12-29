@@ -1,0 +1,8 @@
+name = "Chunk Sending"
+filename = "chunksending-1.21-4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1cd802922b942891cefc651dc42b2de46cda45158d1ade772323e3538b9ed3ee"
+url = "https://edge.forgecdn.net/files/9051/336/chunksending-1.21-4.1.jar"

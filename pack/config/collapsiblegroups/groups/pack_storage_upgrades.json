@@ -1,0 +1,67 @@
+{
+    "schema_version":  1,
+    "id":  "pack_storage_upgrades",
+    "name":  "Storage and Backpack Upgrades",
+    "enabled":  true,
+    "priority":  20,
+    "icon":  "sophisticatedbackpacks:upgrade_base",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "sophisticatedbackpacks"
+                                               },
+                                               {
+                                                   "item_path_contains":  "upgrade"
+                                               }
+                                           ]
+                               },
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "sophisticatedstorage"
+                                               },
+                                               {
+                                                   "item_path_contains":  "upgrade"
+                                               }
+                                           ]
+                               },
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "thaumaturgetechcompats"
+                                               },
+                                               {
+                                                   "item_path_ends_with":  "upgrade"
+                                               }
+                                           ]
+                               },
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "voidinspire"
+                                               },
+                                               {
+                                                   "item_path_ends_with":  "upgrade"
+                                               }
+                                           ]
+                               },
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "thaumaturgeadditions"
+                                               },
+                                               {
+                                                   "item_path_contains":  "upgrade"
+                                               }
+                                           ]
+                               }
+                           ]
+               }
+}

@@ -1,0 +1,8 @@
+name = "Farmer’s Delight × MineColonies Compatibility Patch"
+filename = "mcfd-compat-0.1.6-alpha.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "48d89e316b0b7896931c46d56764839d10018c21605f7a0bb3fac834503024e2"
+url = "https://cdn.modrinth.com/data/tLL477eL/versions/sQKBpuSo/mcfd-compat-0.1.6-alpha.jar"

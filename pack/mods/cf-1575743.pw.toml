@@ -1,0 +1,8 @@
+name = "Optimized Block Entities [OBE]"
+filename = "obe-1.21.1-neoforge-1.3.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e1f0fc10473bfa119bc27bd33b9fb0ab0be1b43bfb13cf6dcae76a60ff63f4cc"
+url = "https://cdn.modrinth.com/data/AtOSAunf/versions/SQhkv3Eb/obe%2B1.21.1-neoforge-1.3.4.jar"

@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_jelly_beans",
+    "name":  "Jelly Beans",
+    "enabled":  true,
+    "priority":  30,
+    "icon":  "alexscaves:jelly_bean",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "id":  "alexscaves:jelly_bean"
+                               }
+                           ]
+               }
+}

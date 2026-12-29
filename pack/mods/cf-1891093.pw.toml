@@ -1,0 +1,8 @@
+name = "Mowzie's Mobs Optimization"
+filename = "mowzies_mobs_optimization-1.21.1-neoforge-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7bd0a4619b3ba2509738da33dcb70cce20c2a071b3e928aba7acf4cb0ab9ee3b"
+url = "https://edge.forgecdn.net/files/10494/606/mowzies_mobs_optimization-1.21.1-neoforge-1.0.0.jar"

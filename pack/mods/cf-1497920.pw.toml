@@ -1,0 +1,8 @@
+name = "SLM: Shader"
+filename = "SLM-Shaders-3.0.1-1.21.1+[NeoForge]-api.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "12c39506edd080a1477c7e23f8a8403ccc60d2ed1abd2459396e0b8eceede262"
+url = "https://edge.forgecdn.net/files/9202/394/SLM-Shaders-3.0.1-1.21.1%2B%5BNeoForge%5D-api.jar"

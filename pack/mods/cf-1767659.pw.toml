@@ -1,0 +1,8 @@
+name = "Mowzie & Nouveau"
+filename = "mowzies-nouveau-0.1.5-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b9e83337f493c64e3198d4b129e751c00e1326a89fbdb0d6af9265eb244ee9cc"
+url = "https://edge.forgecdn.net/files/10212/472/mowzies-nouveau-0.1.5-mc1.21.1-neoforge.jar"

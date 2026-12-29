@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_vertical_slabs",
+    "name":  "Vertical Slabs",
+    "enabled":  true,
+    "priority":  -9,
+    "icon":  "quark:oak_vertical_slab",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "quark:vertical_slabs"
+                               },
+                               {
+                                   "item_path_ends_with":  "_vertical_slab"
+                               }
+                           ]
+               }
+}

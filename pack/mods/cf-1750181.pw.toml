@@ -1,0 +1,8 @@
+name = "Naturalist x Farmer's Delight Compat"
+filename = "naturalist-farmers-delight-compat-1.1.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f4b1256cfff27f5e1cf3687dbcd317a8c1a32cd3998d0f47f9d125e96eff0276"
+url = "https://edge.forgecdn.net/files/9427/870/naturalist-farmers-delight-compat-1.1.2-neoforge-1.21.1.jar"

@@ -1,0 +1,37 @@
+{
+ "values": [],
+ "remove": [
+  {
+   "id": "biomesoplenty:end_corruption",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:end_reef",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:end_wilds",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_barrens",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_highlands",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_midlands",
+   "required": false
+  },
+  {
+   "id": "minecraft:small_end_islands",
+   "required": false
+  },
+  {
+   "id": "minecraft:the_end",
+   "required": false
+  }
+ ]
+}

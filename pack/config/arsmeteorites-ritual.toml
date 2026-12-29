@@ -1,0 +1,89 @@
+["Meteorite Ritual Settings"]
+	#
+	#Base radius of the meteorite sphere
+	#陨石球基础半径
+	# Default: 7
+	# Range: 1 ~ 500
+	baseRadius = 7
+	#
+	#Maximum possible radius of a meteorite ball
+	#陨石球最大可能半径
+	# Default: 30
+	# Range: 1 ~ 500
+	maxRadius = 30
+	#Maximum block writes per dimension per tick, shared by rituals and explosions.
+	#每个维度每 Tick 实际放置和清除的方块总数上限。空气检测、数学过滤和未修改的位置不计数。
+	# Default: 10000
+	# Range: 1 ~ 1000000
+	blocksPerTick = 10000
+	#
+	#true--Call of the Dark Rift--陨石召唤
+	#false--Mark of the Falling Tower--坠星标位
+	MeteoriteWay = false
+	#
+	#Enables recipes defined by this mod
+	#启用此模组定义的配方
+	enableRecipe = true
+	#
+	#Enable custom meteorite recipes from data packs.
+	#启用数据包中的自定义陨石配方。
+	#
+	#Install the pack in <world>/datapacks/<pack>/ with pack.mcmeta at its root.
+	#将数据包放入 <世界目录>/datapacks/<数据包名>/，根目录放置 pack.mcmeta。
+	#Save one recipe per JSON file, then run /reload.
+	#每个配方单独保存为一个 JSON 文件，执行 /reload 后重新启动仪式。
+	#data/<namespace>/recipe/meteorite/<name>.json
+	#Move old files from meteorite_recipes/ to recipe/meteorite/ and add the type field.
+	#旧配方从 meteorite_recipes/ 移到 recipe/meteorite/，添加 type 字段，旧示例中的 default 改为 model。
+	#To override an existing recipe, use its exact namespace and path.
+	#覆盖已有配方时，请使用相同的命名空间和文件路径。
+	#
+	#Required fields / 必填字段
+	#type (string) = "arsmeteorites:meteorite"
+	#input (string) - Item ID selecting the meteorite. Use minecraft:air for the default.
+	#选择陨石种类的物品 ID，minecraft:air 表示默认陨石。
+	#source (double) - Nonnegative Source cost per block.
+	#每个方块消耗的魔源量，不能为负数。
+	#catalysts (string) - Item ID used to increase the radius.
+	#扩大陨石半径的物品 ID，不能为 minecraft:air。
+	#meteorites (string[]) - Nonempty list of block IDs.
+	#陨石方块 ID 列表，至少包含一个方块。
+	#weights (int[]) - One positive integer weight per block. The sum need not be 100.
+	#按顺序为每个方块设置一个正整数权重，权重之和不必等于 100。
+	#
+	#Optional fields / 可选字段
+	#builtin (boolean) - Omit for custom recipes. True uses enableRecipe instead of enableDataRecipe.
+	#自定义配方省略此字段，默认 false，由 enableDataRecipe 控制。设为 true 时由 enableRecipe 控制。
+	#model (int) - Generation mode, default 0 / 生成模式，默认为 0
+	#0 - Random blocks / 完全随机
+	#1 - Fixed layers / 固定分层
+	#2 - Random layers / 随机分层
+	#3 - Random blocks within each layer / 分层后在各层内随机选取方块
+	#4 - Random layers within each region / 分层后在各层内随机生成子层
+	#
+	#layer (int[]) - Required for models 3 and 4 / 模式 3 和 4 必填
+	#List the block counts first, then the relative thicknesses in the same order.
+	#Use positive integers. The counts must cover all entries in meteorites.
+	#前半段为各层的方块条目数，后半段为对应的相对厚度。两段等长，所有值均为正整数。
+	#各层条目数之和必须等于 meteorites 的长度。
+	#For the example below, set model to 3 and add "layer": [1, 2, 1, 3].
+	#The first layer uses obsidian, the second uses basalt and blackstone. Thickness ratio is 1 to 3.
+	#将下例的 model 改为 3，并添加 "layer": [1, 2, 1, 3]，即可分为两层。
+	#第一层使用黑曜石，第二层使用玄武岩和黑石，两层厚度比为 1 比 3。
+	#
+	#Example / 示例
+	#data/arsmeteorites/recipe/meteorite/example.json
+	#{
+	#  "type": "arsmeteorites:meteorite",
+	#  "input": "minecraft:obsidian",
+	#  "source": 120,
+	#  "model": 0,
+	#  "catalysts": "ars_nouveau:source_gem",
+	#  "meteorites": [
+	#    "minecraft:obsidian",
+	#    "minecraft:basalt",
+	#    "minecraft:blackstone"
+	#  ],
+	#  "weights": [60, 30, 10]
+	#}
+	enableDataRecipe = true

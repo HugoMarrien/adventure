@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_walls",
+    "name":  "Walls",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:cobblestone_wall",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:walls"
+                               },
+                               {
+                                   "item_path_ends_with":  "_wall"
+                               }
+                           ]
+               }
+}

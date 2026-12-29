@@ -1,0 +1,30 @@
+{
+    "schema_version":  1,
+    "id":  "pack_deco_rechiseled",
+    "name":  "Rechiseled: Other Blocks",
+    "enabled":  true,
+    "priority":  -30,
+    "icon":  "rechiseled:chisel",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "rechiseled"
+                                               },
+                                               {
+                                                   "not":  {
+                                                               "type":  "item",
+                                                               "id":  "rechiseled:chisel"
+                                                           }
+                                               }
+                                           ]
+                               },
+                               {
+                                   "type":  "item",
+                                   "namespace":  "rechiseledcreate"
+                               }
+                           ]
+               }
+}

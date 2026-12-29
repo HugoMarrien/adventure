@@ -1,0 +1,15 @@
+{
+    "schema_version":  1,
+    "id":  "pack_hollow_logs",
+    "name":  "Hollow Logs",
+    "enabled":  true,
+    "priority":  -9,
+    "icon":  "minecraft:oak_log",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_starts_with":  "hollow_"
+                               }
+                           ]
+               }
+}

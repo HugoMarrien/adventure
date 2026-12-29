@@ -1,0 +1,8 @@
+name = "Naturalist"
+filename = "naturalist-2.1.3-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "dc16917c379aca0d9090dc50ebb7ad3ac548da31cb9926e0118c8b62020bc2be"
+url = "https://cdn.modrinth.com/data/F8BQNPWX/versions/hDNFpSJ6/naturalist-2.1.3-neoforge-1.21.1.jar"

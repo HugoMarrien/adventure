@@ -1,0 +1,8 @@
+name = "SLM: Elements"
+filename = "SLM-Elements-1.2-1.21.1+[NeoForge].jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "75b1f859b12b59f0e0ae3e889f0df0a5d429b1eae58ca069aa1b378434034d48"
+url = "https://edge.forgecdn.net/files/9120/983/SLM-Elements-1.2-1.21.1%2B%5BNeoForge%5D.jar"

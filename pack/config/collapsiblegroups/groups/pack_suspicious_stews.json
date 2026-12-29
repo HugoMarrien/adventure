@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_suspicious_stews",
+    "name":  "Suspicious Stews",
+    "enabled":  true,
+    "priority":  30,
+    "icon":  "minecraft:suspicious_stew",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "id":  "minecraft:suspicious_stew"
+                               }
+                           ]
+               }
+}

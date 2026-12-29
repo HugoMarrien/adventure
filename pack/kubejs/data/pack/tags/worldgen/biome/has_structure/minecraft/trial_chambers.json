@@ -1,0 +1,25 @@
+{
+ "values": [
+  "#minecraft:has_structure/trial_chambers",
+  {
+   "id": "ars_zero:blight_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:origin_valley",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:wintry_origin_valley",
+   "required": false
+  },
+  {
+   "id": "minecraft:dappled_forest",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:magical_forest",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+name = "Not So Shrimple (Reshrimpled)"
+filename = "notsoshrimple-neoforge-1.21.1-2.3.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "04b3c2951831623fa8d20681161b4df3dc77fe45cd10a81ae9c8e34df11b885e"
+url = "https://cdn.modrinth.com/data/4XgIMgL4/versions/TxNkHWoZ/notsoshrimple-neoforge-1.21.1-2.3.3.jar"

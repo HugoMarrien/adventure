@@ -1,0 +1,8 @@
+name = "Armor of the Ages"
+filename = "armoroftheages-neoforge-1.21.1-1.5.11.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "12afa82639e1961a82e76797d43b025e4b8ff288a84840024c9d7fd5f7ca2b5a"
+url = "https://cdn.modrinth.com/data/vEgtiJIY/versions/EvVBQ12Y/armoroftheages-neoforge-1.21.1-1.5.11.jar"

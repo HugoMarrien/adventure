@@ -1,0 +1,116 @@
+{
+ "values": [
+  {
+   "id": "aether:skyroot_forest",
+   "required": false
+  },
+  {
+   "id": "aether:skyroot_grove",
+   "required": false
+  },
+  {
+   "id": "aether:skyroot_meadow",
+   "required": false
+  },
+  {
+   "id": "aether:skyroot_woodland",
+   "required": false
+  },
+  {
+   "id": "altered_aether:aether_plateau",
+   "required": false
+  },
+  {
+   "id": "altered_aether:blazing_archwood_grove",
+   "required": false
+  },
+  {
+   "id": "altered_aether:cascading_archwood_grove",
+   "required": false
+  },
+  {
+   "id": "altered_aether:flashing_archwood_grove",
+   "required": false
+  },
+  {
+   "id": "altered_aether:flourishing_archwood_grove",
+   "required": false
+  },
+  {
+   "id": "altered_aether:flower_bowl",
+   "required": false
+  },
+  {
+   "id": "altered_aether:frozen_crags",
+   "required": false
+  },
+  {
+   "id": "altered_aether:nurselog_hollow",
+   "required": false
+  },
+  {
+   "id": "altered_aether:shattered_rift",
+   "required": false
+  },
+  {
+   "id": "altered_aether:shrouded_forest",
+   "required": false
+  },
+  {
+   "id": "altered_aether:sky_tundra",
+   "required": false
+  },
+  {
+   "id": "altered_aether:skyroot_cathedral",
+   "required": false
+  },
+  {
+   "id": "altered_aether:tempest_peaks",
+   "required": false
+  },
+  {
+   "id": "altered_aether:vexing_archwood_grove",
+   "required": false
+  },
+  {
+   "id": "altered_aether:windswept_dunes",
+   "required": false
+  },
+  {
+   "id": "deep_aether:aerglow_forest",
+   "required": false
+  },
+  {
+   "id": "deep_aether:aerlavender_fields",
+   "required": false
+  },
+  {
+   "id": "deep_aether:blue_aerglow_forest",
+   "required": false
+  },
+  {
+   "id": "deep_aether:cloud",
+   "required": false
+  },
+  {
+   "id": "deep_aether:golden_grove",
+   "required": false
+  },
+  {
+   "id": "deep_aether:golden_heights",
+   "required": false
+  },
+  {
+   "id": "deep_aether:luminescent_forest",
+   "required": false
+  },
+  {
+   "id": "deep_aether:mystic_aerglow_forest",
+   "required": false
+  },
+  {
+   "id": "deep_aether:yagroot_swamp",
+   "required": false
+  }
+ ]
+}

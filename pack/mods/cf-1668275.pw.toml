@@ -1,0 +1,8 @@
+name = "Sophisticated Backpacks / Jade | Compatibility"
+filename = "jade-sophisticated-backpacks-1.21.1-neoforge-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "00413135dda2f666b7a2be6c102eb2fe97fa362cf21f676b40c6b8dd1dbb59f8"
+url = "https://edge.forgecdn.net/files/8734/110/jade-sophisticated-backpacks-1.21.1-neoforge-1.0.2.jar"

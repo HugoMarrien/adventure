@@ -1,0 +1,8 @@
+name = "Ars Structure Ritual"
+filename = "asr-21.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5074a57210f7e98b35851afb2aa61f64081c10ad1cb18dfcb9ad7ac5709c76c9"
+url = "https://edge.forgecdn.net/files/8793/576/asr-21.1.1.jar"

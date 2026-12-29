@@ -1,0 +1,28 @@
+{
+ "values": [
+  {
+   "id": "betternether:nether_mushroom_forest",
+   "required": false
+  },
+  {
+   "id": "betternether:nether_mushroom_forest_edge",
+   "required": false
+  },
+  {
+   "id": "betternether:old_fungiwoods",
+   "required": false
+  },
+  {
+   "id": "betternether:upside_down_forest",
+   "required": false
+  },
+  {
+   "id": "betternether:upside_down_forest_cleared",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:undergrowth",
+   "required": false
+  }
+ ]
+}

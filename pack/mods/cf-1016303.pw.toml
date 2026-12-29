@@ -1,0 +1,8 @@
+name = "Aether Addon: Protect Your Moa"
+filename = "aether_protect_your_moa-1.21.1-1.0.0-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "375f7869419a784c82db2a0d5c6ec1147ce9f3fecb648d6707c9893dac86de5b"
+url = "https://edge.forgecdn.net/files/6040/716/aether_protect_your_moa-1.21.1-1.0.0-neoforge.jar"

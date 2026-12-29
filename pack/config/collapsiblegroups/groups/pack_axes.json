@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_axes",
+    "name":  "Axes",
+    "enabled":  true,
+    "priority":  -11,
+    "icon":  "minecraft:iron_axe",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:axes"
+                               }
+                           ]
+               }
+}

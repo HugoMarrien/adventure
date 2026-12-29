@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "deep_aether:cloud",
+   "required": false
+  },
+  {
+   "id": "deep_aether:overgrown_cloud",
+   "required": false
+  }
+ ]
+}

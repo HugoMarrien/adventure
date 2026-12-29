@@ -1,0 +1,32 @@
+{
+    "schema_version":  1,
+    "id":  "pack_aspects",
+    "name":  "Aspect Phials and Crystals",
+    "enabled":  true,
+    "priority":  30,
+    "icon":  "thaumaturge:phial",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "id":  "thaumaturge:phial"
+                               },
+                               {
+                                   "type":  "item",
+                                   "id":  "thaumaturge:essentia_crystal"
+                               },
+                               {
+                                   "type":  "item",
+                                   "id":  "thaumaturge_tinkerer:mob_aspect"
+                               },
+                               {
+                                   "type":  "item",
+                                   "id":  "thaumaturge_tinkerer:condensed_mob_aspect"
+                               },
+                               {
+                                   "type":  "item",
+                                   "id":  "thaumaturgeadditions:aspect_banner_pattern"
+                               }
+                           ]
+               }
+}

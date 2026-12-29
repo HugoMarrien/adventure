@@ -1,0 +1,8 @@
+name = "Create: Interiors"
+filename = "interiors-0.6.1 v3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d230a2960dcb0c3d5753bc1d4adb71c8c18c9491b8e3cfd4a6b56533dae7a2c6"
+url = "https://edge.forgecdn.net/files/8974/633/interiors-0.6.1%20v3.jar"

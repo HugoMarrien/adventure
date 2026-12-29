@@ -1,0 +1,10 @@
+#Ultimate Ponder Additions
+[general]
+	#Register the Ponder scenes shipped by this mod and its addons.
+	#Turning this off leaves Ponder installed but removes every scene added here.
+	enablePonderScenes = true
+	#Build the GuideME guidebook. Requires GuideME to be installed.
+	enableGuidebook = true
+	#Ids of addons that should not be loaded, for example ["industrialforegoing"].
+	#Built-in ids: industrialforegoing, functionalstorage, chickens, ae2.
+	disabledAddons = []

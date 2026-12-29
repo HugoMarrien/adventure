@@ -1,0 +1,8 @@
+name = "Create Heat JS"
+filename = "create_heat_js-1.21.1-0.0.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6d7d9b8f629d51ea2d66bf275cd032b54feb5fdc18410e3c147d65c480632449"
+url = "https://edge.forgecdn.net/files/8168/833/create_heat_js-1.21.1-0.0.6.jar"

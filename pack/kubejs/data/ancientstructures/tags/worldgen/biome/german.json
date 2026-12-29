@@ -1,0 +1,92 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:highland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:jacaranda_glade",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:mediterranean_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:old_growth_woodland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:origin_valley",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:overgrown_greens",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:pumpkin_patch",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:redwood_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:rocky_shrubland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:tundra",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:allium_shrubland",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:aspen_boreal",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:coconino_meadow",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:crimson_tundra",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:firecracker_chaparral",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:overgrowth_woodlands",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:pumpkin_valley",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:redwood_thicket",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:sakura_grove",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_grove",
+   "required": false
+  },
+  {
+   "id": "minecraft:dappled_forest",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:magical_forest",
+   "required": false
+  }
+ ]
+}

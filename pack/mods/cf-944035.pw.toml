@@ -1,0 +1,8 @@
+name = "Legendary Monsters"
+filename = "legendary_monsters-2.2.4 MC 1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5a659453d7f439f36a1cdf0cb74eb29cfa98d2b6c693424157e2b67ecb16e136"
+url = "https://cdn.modrinth.com/data/9d9Bkqva/versions/zkH9rSlF/legendary_monsters-2.2.4%20MC%201.21.1.jar"

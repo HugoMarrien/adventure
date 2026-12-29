@@ -1,0 +1,8 @@
+name = "BCLib: New Dawn"
+filename = "bclib-21.0.37.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7e729d08ff39f380c89f536ea71295c011199b8adb80f5b51eeeb114aadc5c09"
+url = "https://cdn.modrinth.com/data/7bdKEtKC/versions/6oEVJq7u/bclib-21.0.37.jar"

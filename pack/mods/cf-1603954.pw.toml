@@ -1,0 +1,8 @@
+name = "Create Big Cannons: Advanced Rocket Technologies"
+filename = "cbcatfix-1.2.0.86.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "cfee445b5e338bc5c5314fdf360d3521306bcfb03ad02a67a69719d416cd722f"
+url = "https://cdn.modrinth.com/data/ZRVMkNDQ/versions/orteBbcW/cbcatfix-1.2.0.86.jar"

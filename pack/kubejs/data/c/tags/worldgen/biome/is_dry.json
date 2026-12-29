@@ -1,0 +1,28 @@
+{
+ "values": [
+  {
+   "id": "ars_elemental:blazing_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:scrubland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:volcanic_plains",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:araucaria_savanna",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:baobab_savanna",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:eerie",
+   "required": false
+  }
+ ]
+}

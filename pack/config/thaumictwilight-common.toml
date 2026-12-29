@@ -1,0 +1,237 @@
+#Twilight Forest <-> Thaumaturge mechanic toggles
+[mechanics]
+	#Let Time, Transformation, Mining and Sorting tree cores influence the local aura.
+	logCoreAura = true
+	#Scales the Vis and Flux amounts moved by Time, Transformation, Mining and Sorting tree cores.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	logCoreAuraMultiplier = 1.0
+	#Chance from 0 to 100 that a Twilight Cult patrol appears near a random player in the Twilight Forest at each attempt, about every 10 minutes. 0 disables patrols.
+	# Default: 15.0
+	# Range: 0.0 ~ 100.0
+	cultPatrolChance = 15.0
+	#Make active Carminite Reactors leak Flux into the local aura.
+	carminitePollution = true
+	#Scales the Flux each active Carminite Reactor leaks per second.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	carminitePollutionMultiplier = 1.0
+	#Thaumaturge golems that defeat Twilight Forest creatures gain rank experience and stir the aura.
+	golemTwilightAffinity = true
+	#Scales the Vis that Twilight kills add to the aura (creatures and bosses).
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	golemAuraMultiplier = 1.0
+	#Rank experience granted to nearby Thaumaturge golems when a Twilight Forest boss dies.
+	# Default: 25
+	# Range: 0 ~ 1000
+	bossGolemExperience = 25
+	#Twilight Forest bosses release Vis and Flux into the local aura when defeated.
+	bossAuraBurst = true
+	#Scales the Vis and Flux released when a Twilight Forest boss is defeated.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	bossAuraMultiplier = 1.0
+	#When a Twilight Forest boss dies, essentia jars within six blocks of it that are empty or already hold Crepusculum take a burst of it. Knight Phantoms count only when the last one falls. Boss idol resummons do not count. Loaded chunks only.
+	bossRemnants = true
+	#Scales the Crepusculum each jar takes from a boss death (6 points at 1.0). 0 gives none.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	bossRemnantMultiplier = 1.0
+	#Entering the Twilight Forest and earning boss advancements grants Thaumaturge knowledge and Warp.
+	progressionRewards = true
+	#Thaumaturge spell damage shatters a Lich shield instead of being fully blocked.
+	lichSpellShield = true
+	#The Lich's own bolts, bombs and minion summons drain Vis from the local aura and leave Flux behind. Each Lich fight is capped (40 Vis and 12 Flux at most). Bolts from Thaumaturge foci and player-owned creatures never count.
+	lichAuraCost = true
+	#Scales the Vis and Flux each Lich bolt, bomb and summon moves, before the per-fight cap. Needs lichAuraCost.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	lichAuraMultiplier = 1.0
+	#The Lich can roll as a Thaumaturge champion, rarely, and never with the Warp or taint traits. Thaumaturge's own champion settings still apply to the roll.
+	lichChampion = true
+	#The Naga can roll as a Thaumaturge champion, rarely, and never with the Warp or taint traits. Thaumaturge's own champion settings still apply to the roll.
+	nagaChampion = true
+	#Sneak-right-clicking a Recharge Pedestal with a Twilight relic drains Vis to repair it.
+	scepterRecharge = true
+	#Scales the Vis cost per recharged charge of Twilight scepters and relics.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	scepterRechargeCostMultiplier = 1.0
+	#Pechs barter Thaumaturge items (Transformation Powder, Charms, Torchberries, Steeleaf, Ironwood) alongside their Twilight trades.
+	pechTrades = true
+	#Added to the tier of each Thaumaturge barter entry the mod adds to Pech trade tables. Higher tiers appear in later barter rounds, so positive values make them rarer.
+	# Default: 0
+	# Range: -2 ~ 3
+	pechTradeTierShift = 0
+	#Players gain a little Warp the first time they enter a Lich Tower or Knight Stronghold (once per structure).
+	structureWarp = true
+	#Dark Forest and Swamp biomes slowly build Flux around nearby players (capped per chunk).
+	biomeAuraEffects = true
+	#Twilight Condensers (a lantern set against an essentia jar) draw Crepusculum from the chunk's aura into the jar: one point every 5 seconds in the Twilight Forest, every 15 seconds elsewhere, costing 2 vis per point. They stop when the chunk has under 30 vis.
+	twilightCondenser = true
+	#Scales how fast Twilight Condensers fill their jars. Vis per point is unchanged. Needs twilightCondenser.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	twilightCondenserMultiplier = 1.0
+	#Gates late Thaumaturge researches behind nine Twilight studies (Naga, Lich, Minoshroom, Hydra, Knight Phantoms, Ur-Ghast, Alpha Yeti, Snow Queen, Troll). Each study needs its boss defeated, Thaumometer scans and a little Twilight theory. Known research is never locked. Changes balance.
+	crossGating = true
+	#Study gates used while crossGating is on, as 'thaumaturge:research=thaumictwilight:study_id'. The research unlocks only after that study is completed. Malformed entries and unknown ids are logged and skipped.
+	crossGatingStudies = ["thaumaturge:golem_combat_adv=thaumictwilight:study_naga", "thaumaturge:mind_biothaumic=thaumictwilight:study_naga", "thaumaturge:outer_revelations=thaumictwilight:study_lich", "thaumaturge:infusion_eldritch=thaumictwilight:study_lich", "thaumaturge:advanced_alchemical_furnace=thaumictwilight:study_hydra", "thaumaturge:essentia_smelter_void=thaumictwilight:study_hydra", "thaumaturge:staff_primal=thaumictwilight:study_ur_ghast", "thaumaturge:node_transducer=thaumictwilight:study_ur_ghast", "thaumaturge:focus_greater=thaumictwilight:study_hydra", "thaumaturge:focus_primal=thaumictwilight:study_snow_queen", "thaumaturge:infusion_boost=thaumictwilight:study_minoshroom", "thaumaturge:centrifuge=thaumictwilight:study_minoshroom", "thaumaturge:armor_fortress=thaumictwilight:study_knights", "thaumaturge:runic_shielding=thaumictwilight:study_knights", "thaumaturge:thaumostatic_harness=thaumictwilight:study_yeti", "thaumaturge:cloud_ring=thaumictwilight:study_yeti", "thaumaturge:primal_crusher=thaumictwilight:study_troll", "thaumaturge:void_siphon=thaumictwilight:study_troll"]
+	#Harder recipes: the Blank Greater Focus also takes Arctic Fur, and the crucible recipes for Carminite and Fiery Blood need the Ur-Ghast and Hydra studies. Needs crossGating on. Applies at startup, so restart after changing it.
+	crossGatingRecipes = true
+	#Twilight Forest's biome locks also need a completed Thaumonomicon study: Dark Forest and Snowy Forest need the Lich study, Dark Forest Center the Knights study, Glacier the Yeti study, Highlands the Hydra, Ur-Ghast and Snow Queen studies, Thornlands and Final Plateau the Troll study. Needs Twilight Forest's enforced progression game rule. Applies at startup, so restart the game after changing it.
+	researchLocksBiomes = false
+	#The Twilight Forest portal is lit with a Twilight Crystal, made in the Arcane Workbench, instead of a diamond. Applies at startup, so restart after changing it.
+	twilightCrystalPortal = true
+	#Alternative Twilight recipes for Thaumaturge items (the Twilight Routes page). Applies on world load or /reload.
+	thaumaturgeRouteRecipes = true
+	#Crafts for Twilight Forest gear that is normally only found: Minotaur Axes, Mazebreaker, Glass Sword, bows, Phantom armour and Charm of Life I. Off keeps exploring worthwhile. Applies on world load or /reload.
+	lootGearRecipes = false
+	#Recipes that make forest materials renewable: saplings, plants, Arctic Fur, Raven Feathers, Magic Beans, Ice Bombs, Amber and Quicksilver. Applies on world load or /reload.
+	farmingRecipes = true
+	#Thaumaturge materials on the Twilight Forest Drying Rack and in scepter repair. Applies on world load or /reload.
+	stationRecipes = true
+	#Sneak-using a Twilight Forest boss trophy (Naga, Lich, Minoshroom, Hydra, Knight Phantoms, Ur-Ghast, Alpha Yeti, Snow Queen) inside that boss arena calls the boss back and consumes the trophy. Only works in the Twilight Forest and not on Peaceful.
+	bossRituals = true
+	#The Twilight Crown's four active powers (Telekinesis, Aurora Step, Directed Blast, Soul Return), worn on the head or in a Curios head slot. Off turns the powers off only; the crown still wears, crafts and keeps its Vis discount.
+	twilightCrownBuffs = true
+	#The Crown's Directed Blast (Fury power) breaks soft blocks (hardness 3 or less) in its path, radius 2, up to 60 per blast. Off keeps the blast to damage and particles. Needs twilightCrownBuffs and mob griefing.
+	crownBlastBreaksBlocks = true
+	#Scales the Vis and flux cost of every Twilight Crown power. 1.0 is the default, 0 makes the powers free. Needs twilightCrownBuffs.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	crownVisMultiplier = 1.0
+	#Whether the Crown's Directed Blast (Fury power) hurts players other than the wearer. Off: the blast never hurts players. Needs twilightCrownBuffs.
+	crownPvp = false
+	#Particles and sounds of the four Twilight crystals: light columns and chimes for dropped crystals, motes for held ones, the orbiting motes of a worn Twilight Crown. Visual only. Off hides them.
+	crystalEffects = true
+	#Master switch for world taint growth. The first taint outbreak fires once a player enters the Twilight Forest. Later outbreaks grow with Twilight boss kills and in-game days, and toughen tainted creatures. Off stops everything and removes the creature boosts; taint already in the world is not removed. Changes balance.
+	taintGrowth = true
+	#Scales how often new taint outbreaks appear. 0 stops new outbreaks, the first one included. Needs taintGrowth.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	outbreakFrequency = 1.0
+	#Scales the radius of new taint outbreaks. Outbreaks already in the world keep their size.
+	# Default: 1.0
+	# Range: 0.5 ~ 2.0
+	outbreakSize = 1.0
+	#Outbreak Compasses carried in the Twilight Forest point to the nearest uncleansed taint outbreak. Off leaves the needle spinning. Needs taintGrowth to make outbreaks.
+	outbreakCompass = true
+	#New outbreaks plant a Taint Seed, which converts blocks and spreads until it is killed. Off leaves outbreaks mostly as discoloured land that does not eat builds.
+	outbreakSeed = true
+	#Taint level gained the first time each Twilight boss dies.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	taintFirstKillGrowth = 1.0
+	#Taint level gained for each repeat boss kill, including bosses summoned by boss idols.
+	# Default: 0.25
+	# Range: 0.0 ~ 10.0
+	taintRepeatKillGrowth = 0.25
+	#Highest taint level the world can reach. Outbreaks grow with the level, and creature boosts stop at +50% however high it goes.
+	# Default: 10.0
+	# Range: 0.0 ~ 100.0
+	taintMaxLevel = 10.0
+	#Players can cleanse a taint outbreak by clearing nearly all of its Tainted Lands. Cleansing gives nearby players Twilight research points, two Ethereal Blooms and the Taint Cleansed advancement. Each natural outbreak counts once. Needs taintGrowth.
+	taintCleansing = true
+	#Taint level removed by each cleansed outbreak, never going below zero. Only the stored level drops: time growth still adds to the effective level afterwards.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	taintCleansingReduction = 1.0
+	#Twilight Forest mobs that stay in Thaumaturge tainted land for about 30 seconds turn tainted. Bosses, tamed or owned animals and name-tagged mobs never do. Thaumaturge's own taint conversion settings still apply.
+	taintMobConversion = true
+	#Each mob that turns tainted grows the taint into up to three clean columns beside existing tainted land, away from spawn, players and Twilight structures. Capped per world. Needs taintMobConversion.
+	taintConversionGrowth = true
+	#Tainted Twilight creatures appear naturally in large stretches of Tainted Lands (about 16x16 blocks or more) in the Twilight Forest. Needs taintGrowth.
+	taintSpawns = true
+	#Share of tainted creature spawns taken by creatures that no biome lists (dungeon dwellers), which could otherwise never appear. Needs taintSpawns.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	rareTaintSpawnChance = 0.1
+	#Standing on tainted Twilight Forest ground seeps a little temporary Warp in: one point per two minutes there, at most five per Minecraft day. Not in creative or spectator, not wearing a Twilight Amulet with the Taint ward, and not in wuss mode.
+	taintWarp = true
+	#The title screen shows a slideshow of Thaumic Twilight book artwork instead of the vanilla panorama. Client only; read when the title screen opens.
+	menuSlideshow = true
+	#The title screen shows a TT button under Options and Quit that opens the Bug Hunter links: the bug report form, support and CurseForge. Client only; read when the title screen opens.
+	bugHunterButton = true
+	#Furious Skeletons spawn naturally in the Overworld and in the dark Twilight Forest biomes. Off stops natural spawns; spawn eggs and spawners still work.
+	furiousSkeletonSpawns = true
+	#The Twilight Cult (Frost Shooters, Plague Readers, Cult Knights and Priests) spawns naturally in the dark Twilight Forest biomes. Off stops natural spawns; spawn eggs and spawners still work.
+	twilightCultSpawns = true
+	#Chance in percent that, about every 10 to 11 minutes in the Twilight Forest from day 5 on, a Twilight Cult gate opens 24 to 48 blocks from a random player. 0 turns invasions off. Not on peaceful, and not while doMobSpawning is off.
+	# Default: 50
+	# Range: 0 ~ 100
+	twilightCultInvasionChance = 50
+	#Particles and sounds of the Fiery, Knightmetal and Lich wand rods (Fiery embers and bursts, Knightmetal sparks and rings, Lich flames and soul bursts). Knightmetal recharging is not affected.
+	rodEffects = true
+	#Scales the vis capacity of the Ironwood, Fiery, Knightmetal and Lich wand rods. Read when the rods are registered, so a restart applies a change.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	rodCapacityMultiplier = 1.0
+	#Builds the Twilight Hut once per world: at world origin when its chunk is new, otherwise in the next new chunk. Never built again in the same world.
+	twilightHut = true
+
+#Hardmode: after enough Twilight Forest bosses die, the world changes for good
+[hardmode]
+	#Master switch. Off: boss kills are not counted and nothing treats the world as hardmode.
+	hardmode = true
+	#Boss kills needed to start hardmode. Checked on the next counted kill after a change.
+	# Default: 4
+	# Range: 1 ~ 64
+	hardmodeBossesRequired = 4
+	#Entity ids that count towards hardmode. Bosses of other mods may be added.
+	hardmodeBosses = ["twilightforest:naga", "twilightforest:lich", "twilightforest:minoshroom", "twilightforest:hydra", "twilightforest:knight_phantom", "twilightforest:ur_ghast", "twilightforest:alpha_yeti", "twilightforest:snow_queen"]
+	#true: only different bosses count. false: every kill counts, repeats included.
+	hardmodeDistinctBosses = true
+	#Whether bosses called back with their trophy count.
+	hardmodeCountResummonedBosses = false
+	#Own chat message for the start of hardmode. Empty: the translated default.
+	hardmodeMessage = ""
+	#Colour of that message as RRGGBB. The default is Terraria's green.
+	hardmodeMessageColor = "32FF82"
+	#Play a sound to everyone when hardmode starts.
+	hardmodeSound = true
+	#Show each player a window explaining hardmode when it starts.
+	hardmodeScreen = true
+	#Damage multiplier for hits on players by mobs during hardmode. Other players and the environment are not scaled.
+	# Default: 1.25
+	# Range: 1.0 ~ 10.0
+	hardmodeMobDamageMultiplier = 1.25
+	#Invasion chance in percent used during hardmode instead of twilightCultInvasionChance. If twilightCultInvasionChance is 0, invasions stay off.
+	# Default: 65
+	# Range: 0 ~ 100
+	hardmodeInvasionChance = 65
+	#Extra cultists a Twilight Cult gate keeps alive at once during hardmode, with up to two knights and two priests among them.
+	# Default: 3
+	# Range: 0 ~ 20
+	hardmodeGateExtraCultists = 3
+	#Chance from 0 to 100 that a Twilight Cult patrol appears during hardmode instead of cultPatrolChance. If cultPatrolChance is 0, patrols stay off.
+	# Default: 25.0
+	# Range: 0.0 ~ 100.0
+	hardmodePatrolChance = 25.0
+	#Extra followers in a Twilight Cult patrol during hardmode. Patrol members then have 50% more max health and there is always a priest.
+	# Default: 2
+	# Range: 0 ~ 10
+	hardmodePatrolExtraMembers = 2
+	#During hardmode cult gates also open in the Overworld, and cultists there attack every living thing except the undead. If twilightCultInvasionChance is 0, invasions stay off.
+	hardmodeOverworldInvasions = true
+	#Invasion chance in percent in the Overworld during hardmode, tried as often as in the Twilight Forest (which uses hardmodeInvasionChance).
+	# Default: 15
+	# Range: 0 ~ 100
+	hardmodeOverworldInvasionChance = 15
+	#How many times more often taint outbreaks happen during hardmode.
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	hardmodeTaintFrequencyMultiplier = 1.5
+	#How many times wider taint outbreaks are during hardmode.
+	# Default: 1.5
+	# Range: 1.0 ~ 3.0
+	hardmodeTaintSizeMultiplier = 1.5
+	#Percent chance that a cult gate plants a Taint Seed beside itself when it opens during hardmode.
+	# Default: 25
+	# Range: 0 ~ 100
+	hardmodeGateTaintChance = 25
+	#Late items (the Twilight Crown, the Gelum and Ignis Gems, the Undead Ur-Ghast Heart and the Snow Queen's Crown) cannot be used until hardmode starts.
+	hardmodeLockItems = true
+	#Where hardmode reaches until the world picks a scope in the hardmode window or with /thaumictwilight hardmode scope. twilight: only the Twilight Forest. world: everywhere.
+	hardmodeScope = "twilight"

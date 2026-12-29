@@ -1,0 +1,8 @@
+name = "Create Big Cannons: Going Ballistic"
+filename = "cbc_going_ballistic-0.3.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a1021fea8e742b073d96489c4db62de9a98e5fc0f6c0889a01b4cdb3b66ce1d9"
+url = "https://cdn.modrinth.com/data/xxaCKdq3/versions/2UBNqCiE/cbc_going_ballistic-0.3.4.jar"

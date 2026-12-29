@@ -1,0 +1,32 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:floodplain",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:fungal_jungle",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:rainforest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:rocky_rainforest",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:crag_gardens",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:jacaranda_jungle",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_jungle",
+   "required": false
+  }
+ ]
+}

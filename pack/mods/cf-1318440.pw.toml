@@ -1,0 +1,8 @@
+name = "Farmer's Delight: Extended"
+filename = "farmersdelight_extended-1.21.1-0.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "945a30d613fdcfb207fce86904f7befb563f4673cc4039bf9d41812bd15f996a"
+url = "https://cdn.modrinth.com/data/CxjQ2P6f/versions/3zUEyjxn/farmersdelight_extended-1.21.1-0.2.2.jar"

@@ -1,0 +1,8 @@
+name = "The Bumblezone (NeoForge/Forge)"
+filename = "the_bumblezone-7.20.5-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "8ed6f613cba7342c5152d8cc467969b0685c54be0636e7eedc92d17382a1ebc2"
+url = "https://cdn.modrinth.com/data/38tpSycf/versions/vFO7yT81/the_bumblezone-7.20.5%2B1.21.1-neoforge.jar"

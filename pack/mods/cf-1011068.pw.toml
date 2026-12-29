@@ -1,0 +1,8 @@
+name = "Epic Fight - Sword Soaring"
+filename = "sword_soaring-21.14.2.5-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "427d97cf4d5f9fca85caa387ec139209a1dc293b0fbaf91535d2e25ab81435a9"
+url = "https://cdn.modrinth.com/data/oP1of4Wn/versions/IUHijzQc/sword_soaring-21.14.2.5-mc1.21.1-neoforge.jar"

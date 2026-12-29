@@ -1,0 +1,8 @@
+name = "HPSlib"
+filename = "hpslib-1.21.1-neoforge-1.12.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "acc570483b2a64bf2269f3f73f9fdd6a5b4db296b41ee3718009fe1f7d4cecac"
+url = "https://edge.forgecdn.net/files/10591/4/hpslib-1.21.1-neoforge-1.12.0.jar"

@@ -1,0 +1,18 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/starlight_water",
+ "spawners": [
+  {
+   "type": "eternal_starlight:rookfish",
+   "weight": 16,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "eternal_starlight:coniceras",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

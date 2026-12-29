@@ -1,0 +1,4635 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "exploration"
+	group: "15B3B370CF1D47D8"
+	icon: {
+		id: "minecraft:filled_map"
+	}
+	id: "1919E8DB2CA350FA"
+	images: [
+		{
+			id: "39BE199DECA67124"
+			x: 2.22d
+			y: 0.0d
+			width: 5.44d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "1FC877F0718EF92D"
+			x: 2.56d
+			y: 9.5d
+			width: 6.12d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "30DC2D0CF6362A9C"
+			x: 9.620000000000001d
+			y: 0.0d
+			width: 4.0d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "3319D4876AB8ABB3"
+			x: 10.510000000000002d
+			y: 9.5d
+			width: 5.78d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "1AB8BDA59CF7E05B"
+			x: 22.68d
+			y: 0.0d
+			width: 6.12d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "17F99304D4423A97"
+			x: 21.66d
+			y: 9.5d
+			width: 4.08d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "15A910702407AC55"
+			x: 24.04d
+			y: 14.5d
+			width: 8.84d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "1634F4D798895C48"
+			x: 34.03d
+			y: 0.0d
+			width: 7.140000000000001d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "1F833A6738132E50"
+			x: 34.54d
+			y: 11.0d
+			width: 8.16d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "36545E19C72EAEFD"
+			x: 42.620000000000005d
+			y: 0.0d
+			width: 4.0d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "11C9D2A71DE737F5"
+			x: 43.68000000000001d
+			y: 8.0d
+			width: 6.12d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "17C6CF57F52A65BB"
+			x: 44.7d
+			y: 13.0d
+			width: 8.16d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+	]
+	order_index: 18
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1ECDD15226F02B4F"
+			x: 0.0d
+			y: 4.875d
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "150430AE3D773F2D"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:compass"
+					}
+				}
+				{
+					id: "1D29F58A63041A67"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:shield"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "37CB1B47EA3090A0"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3FDB0F4418B56226"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:bread"
+					}
+					count: 16
+				}
+				{
+					id: "1969610086222C88"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "135E68F3EC39D6CE"
+			x: 1.5d
+			y: 2.25d
+			dependencies: [
+				"1ECDD15226F02B4F"
+			]
+			tasks: [
+				{
+					id: "3025BA17ADFDEAEB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "35999F5F0AAE48FE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3A118814DDF7A6D5"
+					type: "random"
+					table_id: 3579820835840404850L
+				}
+			]
+		}
+		{
+			id: "3B3043D668039BDA"
+			x: 3.0d
+			y: 1.5d
+			dependencies: [
+				"135E68F3EC39D6CE"
+			]
+			tasks: [
+				{
+					id: "32F328DBF45AFB9B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "sophisticatedbackpacks:backpack"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "381DA9C7B07939EC"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "1FF8FDEC0C05AFDA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:leather"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3417D16075147679"
+			x: 1.5d
+			y: 4.5d
+			dependencies: [
+				"1ECDD15226F02B4F"
+			]
+			tasks: [
+				{
+					id: "3D32A84026F1E94E"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:spyglass"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "149D8DEE7B1E0A89"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3F3A6CA5840CC397"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3427334BFC52BE70"
+			x: 1.5d
+			y: 6.0d
+			dependencies: [
+				"1ECDD15226F02B4F"
+			]
+			tasks: [
+				{
+					id: "3CBF55321CE266DC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "38A8C535D383DDB0"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "356567F14CED1220"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "13C25CEBD60420D6"
+			x: 3.0d
+			y: 3.0d
+			dependencies: [
+				"135E68F3EC39D6CE"
+			]
+			tasks: [
+				{
+					id: "1CC8FDCC124436A1"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "supplementaries:rope"
+					}
+					count: 8L
+				}
+				{
+					id: "3014E56C4D6F40A9"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "quark:torch_arrow"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "380338D23C5447D2"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3C9CE5E91E1A336B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "supplementaries:rope"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "30708C57500C7755"
+			x: 4.5d
+			y: 1.5d
+			dependencies: [
+				"3B3043D668039BDA"
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "32611068BABA68DB"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "ars_nouveau:warp_scroll"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1AEAADD666CB71A1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1DC7714018E4A1CC"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3F8203B090012C3B"
+			x: 1.5d
+			y: 7.5d
+			dependencies: [
+				"1ECDD15226F02B4F"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "36458A914065F114"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:lodestone"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "33E135DDF796553E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "111C846BF9EF90BE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:compass"
+					}
+				}
+			]
+		}
+		{
+			id: "1C222FC583D63131"
+			x: 0.0d
+			y: 14.0d
+			tags: [
+				"any_task"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:bell"
+			}
+			tasks: [
+				{
+					id: "3B9EB9F86B3C43D4"
+					type: "structure"
+					structure: "minecraft:village_plains"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "357BC49B7EC61706"
+					type: "structure"
+					structure: "minecraft:village_desert"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3E57D3C409BF46F1"
+					type: "structure"
+					structure: "minecraft:village_savanna"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "35FDB84A8A9302D5"
+					type: "structure"
+					structure: "minecraft:village_snowy"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "153346C15AAFC664"
+					type: "structure"
+					structure: "minecraft:village_taiga"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3D17664C923A5080"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3D9B9F98014FED90"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:emerald"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "192357D9858B2BC3"
+			x: 1.5d
+			y: 11.0d
+			dependencies: [
+				"1C222FC583D63131"
+			]
+			icon: {
+				id: "minecraft:map"
+			}
+			tasks: [
+				{
+					id: "327636FEA8F26201"
+					type: "advancement"
+					advancement: "minecraft:adventure/trade"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "19EDD71684EBDBDE"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1ACE76C14091E9AE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:emerald"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3E7A5714EFFC7CC3"
+			x: 1.5d
+			y: 12.5d
+			dependencies: [
+				"1C222FC583D63131"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:pumpkin"
+			}
+			tasks: [
+				{
+					id: "11D411798DEA8C90"
+					type: "structure"
+					structure: "biomeswevegone:village/forgotten"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1BC2C42525F96AE8"
+					type: "structure"
+					structure: "biomeswevegone:village/pumpkin_patch"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1A219689B6017329"
+					type: "structure"
+					structure: "biomeswevegone:village/red_rock"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3B34A293D4EF8CD7"
+					type: "structure"
+					structure: "biomeswevegone:village/salem"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "347478E6B68E15BF"
+					type: "structure"
+					structure: "biomeswevegone:village/skyris"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1171B9E6181A1CAA"
+					type: "structure"
+					structure: "biomeswevegone:village/swamp"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3737A0177B6F7DE9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "192C512A87ECE426"
+					type: "random"
+					table_id: 3579820835840404850L
+				}
+			]
+		}
+		{
+			id: "30367430462BA194"
+			x: 1.5d
+			y: 14.0d
+			dependencies: [
+				"1C222FC583D63131"
+			]
+			icon: {
+				id: "minecraft:oak_boat"
+			}
+			tasks: [
+				{
+					id: "34AFA06C7CD30E2E"
+					type: "structure"
+					structure: "joshie:village_ocean"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "13FA422ECAABD111"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "16E206364BDD9AEA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cooked_cod"
+					}
+					count: 16
+				}
+				{
+					id: "3D94876D53711587"
+					type: "random"
+					table_id: 3579820835840404850L
+				}
+			]
+		}
+		{
+			id: "32B8AEB63966E3CD"
+			x: 1.5d
+			y: 15.5d
+			dependencies: [
+				"1C222FC583D63131"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:lantern"
+			}
+			tasks: [
+				{
+					id: "15353959632917C7"
+					type: "structure"
+					structure: "underground_villages:underground_village"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "389EE7869C46700D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1B747ED184A83A81"
+					type: "random"
+					table_id: 3579820835840404850L
+				}
+			]
+		}
+		{
+			id: "141109931DCC7BF8"
+			x: 3.0d
+			y: 11.0d
+			dependencies: [
+				"192357D9858B2BC3"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:apple"
+			}
+			tasks: [
+				{
+					id: "1D02154D5EC9E9B7"
+					icon: {
+						id: "goblintraders:goblin_trader_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "goblintraders:goblin_trader"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "133E3E04DCCA237A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1DD5FDB8B4B83648"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:apple"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "37DAF0F42EC83A93"
+			x: 4.5d
+			y: 11.0d
+			dependencies: [
+				"141109931DCC7BF8"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3DEE41E45CAEA37B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:emerald"
+					}
+					count: 8L
+				}
+				{
+					id: "3714E31019EAB117"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3902E9ACE7400ED8"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "120D45AC1A93F6A5"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:emerald"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1B91EF083A399393"
+			x: 1.5d
+			y: 17.0d
+			dependencies: [
+				"1C222FC583D63131"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:red_banner"
+			}
+			tasks: [
+				{
+					id: "1CCCB3B30832D33A"
+					type: "structure"
+					structure: "chinese:chinese_temple"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "35F17109B2F8C6D2"
+					type: "structure"
+					structure: "chinese:chinese_pagoda"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "13664619CDAA7502"
+					type: "structure"
+					structure: "chinese:chinese_fort"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "14B0A41C9541F0B7"
+					type: "structure"
+					structure: "chinese:tulou"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "11D8703CF8395754"
+					type: "structure"
+					structure: "chinese:chinese_ricefarm"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "13344D7E32CBC345"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "18164548EDE56E5B"
+					type: "random"
+					table_id: 3579820835840404850L
+				}
+			]
+		}
+		{
+			id: "324EB5912472CDCB"
+			x: 3.0d
+			y: 17.0d
+			dependencies: [
+				"1B91EF083A399393"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:cherry_sapling"
+			}
+			tasks: [
+				{
+					id: "14A8FEBFE9D230C4"
+					type: "structure"
+					structure: "edo_japan:buddhist_temple"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "347866CE9B02662A"
+					type: "structure"
+					structure: "edo_japan:grand_buddha"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "37EFFFDBCEE88DD3"
+					type: "structure"
+					structure: "edo_japan:samurai_house"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3D1C5AC03BBCD886"
+					type: "structure"
+					structure: "edo_japan:lg_shrine"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "30DC5E539112E597"
+					type: "structure"
+					structure: "edo_japan:mini_fort"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3149D9824D413D32"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "37E66FB4E568AE43"
+					type: "random"
+					table_id: 3579820835840404850L
+				}
+			]
+		}
+		{
+			id: "1A98172FA51F7373"
+			x: 3.0d
+			y: 12.5d
+			dependencies: [
+				"3E7A5714EFFC7CC3"
+			]
+			tags: [
+				"any_task"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:mossy_cobblestone"
+			}
+			tasks: [
+				{
+					id: "173EB515E118D748"
+					type: "structure"
+					structure: "minecolonies:colonial_colony"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "176FA7E8CFAF89CB"
+					type: "structure"
+					structure: "minecolonies:asian_colony"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3C5C885D277F74E7"
+					type: "structure"
+					structure: "minecolonies:caledonia_colony"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1EF424D5206749B3"
+					type: "structure"
+					structure: "minecolonies:incan_colony"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "13ABDF07E3A1D77C"
+					type: "structure"
+					structure: "minecolonies:desertoasis_colony"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "105DC4E21BAFF933"
+					type: "structure"
+					structure: "minecolonies:lostmesacity_colony"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3CE563D6038E8F51"
+					type: "structure"
+					structure: "minecolonies:shire_colony"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3A3AB7D00C3AFF16"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3394EB89802AC692"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1FAFFABD27FDEBC9"
+			x: 3.0d
+			y: 14.0d
+			dependencies: [
+				"30367430462BA194"
+			]
+			tags: [
+				"any_task"
+			]
+			shape: "octagon"
+			icon: {
+				id: "create:propeller"
+			}
+			tasks: [
+				{
+					id: "325E66F007235BA1"
+					type: "structure"
+					structure: "create_sky_village:skyvillage"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1EC082DF24DDE309"
+					type: "structure"
+					structure: "create_sky_village:highwind_village"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1E171E80BBC61F91"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3E6EF3E2413BC0D3"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "189EA5ADD1ED7C6D"
+			x: 8.120000000000001d
+			y: 5.0625d
+			icon: {
+				id: "supplementaries:way_sign_oak"
+			}
+			tasks: [
+				{
+					id: "174CD3A51991BAF8"
+					type: "structure"
+					structure: "supplementaries:road_sign"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "17954417019BE6EE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "119A8CDC52FDF6D0"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1F31C70A5FEB3896"
+			x: 9.620000000000001d
+			y: 5.0625d
+			dependencies: [
+				"189EA5ADD1ED7C6D"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:campfire"
+			}
+			tasks: [
+				{
+					id: "17D05BDD40473938"
+					type: "structure"
+					structure: "minecraft:pillager_outpost"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1806322A111B81AE"
+					type: "structure"
+					structure: "minecraft:ruined_portal"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1EEDA6E19352CD38"
+					type: "structure"
+					structure: "minecraft:desert_pyramid"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1A4F6E8BD14A5D5A"
+					type: "structure"
+					structure: "minecraft:jungle_pyramid"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "18FE6ABEFC9BFF91"
+					type: "structure"
+					structure: "minecraft:igloo"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "330CDD3303079DA5"
+					type: "structure"
+					structure: "minecraft:swamp_hut"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3870093AFE38A944"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "36DB7F25BA0A7C29"
+					type: "random"
+					table_id: 3579820835840404850L
+				}
+			]
+		}
+		{
+			id: "37106500193061DD"
+			x: 11.120000000000001d
+			y: 2.625d
+			dependencies: [
+				"1F31C70A5FEB3896"
+			]
+			tags: [
+				"any_task"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:chiseled_sandstone"
+			}
+			tasks: [
+				{
+					id: "3E6F3831D5FBFD55"
+					type: "structure"
+					structure: "ancientstructures:mayan_temple"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "384BB454080D831E"
+					type: "structure"
+					structure: "ancientstructures:mayan_temple2"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1DC10ECE95578A9F"
+					type: "structure"
+					structure: "ancientstructures:mayan_temple3"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1524817146266DE0"
+					type: "structure"
+					structure: "ancientstructures:mayan_temple4"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3E08D0A6D13B3F25"
+					type: "structure"
+					structure: "ancientstructures:mayan_ruins"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "341F245755E2B705"
+					type: "structure"
+					structure: "ancientstructures:mayan_village"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1A9221483C254F78"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1539DB5EB6978D7C"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "30E0772C9F9DFEED"
+			x: 12.620000000000001d
+			y: 2.625d
+			dependencies: [
+				"37106500193061DD"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:quartz_pillar"
+			}
+			tasks: [
+				{
+					id: "34BADBA17FA426DB"
+					type: "structure"
+					structure: "ancientstructures:roman_temple"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "10A51B5C9AB16F41"
+					type: "structure"
+					structure: "ancientstructures:roman_ruined_temple"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1B3EAB1D5E066B34"
+					type: "structure"
+					structure: "ancientstructures:roman_bath"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3F5189E9BE21CA85"
+					type: "structure"
+					structure: "ancientstructures:roman_house"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "12B97677C420D5DB"
+					type: "structure"
+					structure: "ancientstructures:roman_tombstone"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C5C85033F68E341"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3065B822B600E7EE"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "196C0BE22D4921FA"
+			x: 14.120000000000001d
+			y: 1.5d
+			dependencies: [
+				"30E0772C9F9DFEED"
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "31284D0E21A7C5DD"
+					type: "advancement"
+					advancement: "ancientstructures:roman_explorer"
+					criterion: ""
+				}
+				{
+					id: "39EEEB0F20FE0BFD"
+					type: "advancement"
+					advancement: "ancientstructures:maya_explorer"
+					criterion: ""
+				}
+				{
+					id: "34D15567649790BA"
+					type: "advancement"
+					advancement: "ancientstructures:japanese_explorer"
+					criterion: ""
+				}
+				{
+					id: "17EF2CF6BE97E11E"
+					type: "advancement"
+					advancement: "ancientstructures:germanic_explorer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "150A30A4DF22E3F7"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "17BCFDFEC0D0702B"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "3308A8687711712F"
+			x: 11.120000000000001d
+			y: 6.0d
+			dependencies: [
+				"1F31C70A5FEB3896"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:terracotta"
+			}
+			tasks: [
+				{
+					id: "122876ADEE6D278A"
+					type: "structure"
+					structure: "chinese:chinese_emperor_tomb"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "39F1DA18ECDCE25D"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3F854FBD7A534EE8"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3DEA149FA1D44AD7"
+			x: 12.620000000000001d
+			y: 6.0d
+			dependencies: [
+				"3308A8687711712F"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			tasks: [
+				{
+					id: "32E173213F96B54E"
+					type: "structure"
+					structure: "edo_japan:kofun"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "36141790C3EC88DD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3B8AEC6511884C63"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3D847D5D1A7894A2"
+			x: 11.120000000000001d
+			y: 7.5d
+			dependencies: [
+				"1F31C70A5FEB3896"
+			]
+			tags: [
+				"any_task"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:red_wool"
+			}
+			tasks: [
+				{
+					id: "16373FF2593D6328"
+					type: "structure"
+					structure: "born_in_chaos_v1:clown_caravan_plains"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "181BB9D8DD89EF20"
+					type: "structure"
+					structure: "born_in_chaos_v1:clown_caravan_taiga"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "38FDBC8047C7E8B3"
+					type: "structure"
+					structure: "born_in_chaos_v1:clown_caravan_savanna"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1405745EE598CC7F"
+					type: "structure"
+					structure: "born_in_chaos_v1:infernal_pumpkin"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "19D1DA00F6BFFF63"
+					type: "structure"
+					structure: "born_in_chaos_v1:firewell"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3F98367C412FAA27"
+					type: "structure"
+					structure: "born_in_chaos_v1:farm"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "18C672347ABDB6E4"
+					type: "structure"
+					structure: "born_in_chaos_v1:mound_of_hounds"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3F65C7A73F8CDFD6"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1A11EC48F40E45E3"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "173CE547133399F3"
+			x: 14.120000000000001d
+			y: 3.75d
+			dependencies: [
+				"30E0772C9F9DFEED"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			tasks: [
+				{
+					id: "3D4ECC52045586A5"
+					type: "structure"
+					structure: "minecraft:mansion"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1768D1B92B03935D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1CEB46343EA3C3FE"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "1CECDCA9476F1350"
+			x: 15.620000000000001d
+			y: 3.0d
+			dependencies: [
+				"173CE547133399F3"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			tasks: [
+				{
+					id: "353667693EF90FC6"
+					type: "structure"
+					structure: "block_factorys_bosses:dragon_tower"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35EE15B91C952D64"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3BC5D6A08A06F9D3"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "1B4117ABBBBED6A8"
+			x: 17.12d
+			y: 3.0d
+			dependencies: [
+				"1CECDCA9476F1350"
+			]
+			tags: [
+				"any_task"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:cracked_stone_bricks"
+			}
+			tasks: [
+				{
+					id: "39060AFDF293494C"
+					type: "structure"
+					structure: "legendary_monsters:collapsed_kingdom"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "19B1E7B27185F3C9"
+					type: "structure"
+					structure: "legendary_monsters:ancient_stronghold"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3D2144EF7864C807"
+					type: "structure"
+					structure: "cataclysm:acropolis"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3D447BAD282DE647"
+					type: "structure"
+					structure: "cataclysm:cursed_pyramid"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "15BEBDD96D748C9C"
+					type: "structure"
+					structure: "cataclysm:ancient_factory"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3887C0133E971AE7"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "30AC4551A69812F5"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "3CE3F65DFCFC331E"
+			x: 15.620000000000001d
+			y: 4.5d
+			dependencies: [
+				"173CE547133399F3"
+			]
+			shape: "octagon"
+			size: 1.5d
+			icon: {
+				id: "minecraft:sculk_shrieker"
+			}
+			tasks: [
+				{
+					id: "162A451C6768AE36"
+					type: "structure"
+					structure: "minecraft:ancient_city"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1476C2FD7978420D"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F43DBFC04F2CF45"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:white_wool"
+					}
+					count: 32
+				}
+				{
+					id: "1197D5EF116F9331"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "3DD8D0FF1679C741"
+			x: 8.120000000000001d
+			y: 11.75d
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "13067994A4AF93A2"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:brush"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "17A0C95A48F9AC75"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "1966EAA3D1D7B837"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:copper_ingot"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3008FF4276EC3DF3"
+			x: 9.620000000000001d
+			y: 11.0d
+			dependencies: [
+				"3DD8D0FF1679C741"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:suspicious_sand"
+			}
+			tasks: [
+				{
+					id: "3978D0A3278E3A7E"
+					type: "structure"
+					structure: "minecraft:desert_pyramid"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1AD080F49BBAFCCB"
+					type: "structure"
+					structure: "ecologics:desert_ruin"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "39FEB3A308F80AD1"
+					type: "structure"
+					structure: "minecraft:ocean_ruin_warm"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1BD78D808895768C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "35B9E4853408B962"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:emerald"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "3960A37FB2E93459"
+			x: 11.120000000000001d
+			y: 11.0d
+			dependencies: [
+				"3008FF4276EC3DF3"
+			]
+			tasks: [
+				{
+					id: "18549688A61BBF67"
+					type: "advancement"
+					advancement: "minecraft:adventure/salvage_sherd"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3C1AF71AFEE75A11"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1632C72EE211378B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:brick"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "10492436F9ED5022"
+			x: 12.620000000000001d
+			y: 11.0d
+			dependencies: [
+				"3960A37FB2E93459"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:suspicious_gravel"
+			}
+			tasks: [
+				{
+					id: "37637BBD803E1E67"
+					type: "structure"
+					structure: "minecraft:trail_ruins"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1118D1CD9797EC5A"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3745A653EB4743D8"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "11EC92E0AC7C6308"
+			x: 9.620000000000001d
+			y: 12.5d
+			dependencies: [
+				"3DD8D0FF1679C741"
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3217BFDCA24B245D"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "echo_warrior:echo_compass"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "124295AA84D29DA1"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1E4AA6904F7DE96A"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:amethyst_shard"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "171D2C841ED2D3B2"
+			x: 11.120000000000001d
+			y: 12.5d
+			dependencies: [
+				"11EC92E0AC7C6308"
+			]
+			icon: {
+				id: "echo_warrior:knowledge_fragment"
+			}
+			tasks: [
+				{
+					id: "18C03A3A7E9D0623"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "echo_warrior:knowledge_fragment"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "36ED96E9A1CF0B62"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "361965257D8F5347"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1A0E19415CA68B55"
+			x: 12.620000000000001d
+			y: 12.5d
+			dependencies: [
+				"171D2C841ED2D3B2"
+			]
+			tags: [
+				"any_task"
+			]
+			tasks: [
+				{
+					id: "33758ECEAD670357"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "echo_warrior:roman_legionary_relic"
+					}
+				}
+				{
+					id: "1AE43FB1FF10D7EF"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "echo_warrior:aztec_warrior_relic"
+					}
+				}
+				{
+					id: "30BF8A29C00DA395"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "echo_warrior:egyptian_archer_relic"
+					}
+				}
+				{
+					id: "3368442CF0A5CDD7"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "echo_warrior:guandao_warrior_relic"
+					}
+				}
+				{
+					id: "30BF7E72DD1A778C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "echo_warrior:japanese_samurai_relic"
+					}
+				}
+				{
+					id: "1B679EC5C9EF1E42"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "echo_warrior:viking_berserker_relic"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1806DB3D8C99D51C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3171CD969C545518"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "130F47404250C751"
+			x: 14.120000000000001d
+			y: 12.5d
+			dependencies: [
+				"1A0E19415CA68B55"
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1E422234AE13BC2D"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "echo_warrior:test_echo_summoner"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "196620A534D24DD9"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "37D07007E3A3D9AC"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3FCEDE50F5A5D532"
+			x: 20.12d
+			y: 4.125d
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1C120ADC8636615C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquaculture:iron_fishing_rod"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1728EB16799D6B6C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "136E279D997455E1"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquaculture:worm"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1A43AC05FA177B31"
+			x: 21.62d
+			y: 2.25d
+			dependencies: [
+				"3FCEDE50F5A5D532"
+			]
+			tags: [
+				"any_task"
+			]
+			tasks: [
+				{
+					id: "172210E0C7655BEB"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquaculture:iron_hook"
+					}
+				}
+				{
+					id: "3164C6456089A6D0"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquaculture:gold_hook"
+					}
+				}
+				{
+					id: "384B63E77AC3F3C6"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquaculture:redstone_hook"
+					}
+				}
+				{
+					id: "3C6D0BC29DBF9858"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquaculture:note_hook"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "11C29BEDCC6747A8"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "12C5D10D87EED6AE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquaculture:worm"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3BD7E613A7119E1C"
+			x: 23.12d
+			y: 1.5d
+			dependencies: [
+				"1A43AC05FA177B31"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "3528FADE0E16D435"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquaculture:message_in_a_bottle"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3ABEFC94B994A7AB"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1909413E0C53A285"
+					type: "random"
+					table_id: 3579820835840404850L
+				}
+			]
+		}
+		{
+			id: "1601F3D218D0DF2F"
+			x: 23.12d
+			y: 3.0d
+			dependencies: [
+				"1A43AC05FA177B31"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "3AA520819F5AE259"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquaculture:neptunium_ingot"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35658662C876FFFE"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1653401396F08A72"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "1ED22E7A3D4B2573"
+			x: 24.62d
+			y: 3.0d
+			dependencies: [
+				"1601F3D218D0DF2F"
+			]
+			tags: [
+				"any_task"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "30CC6322E94FC48C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquaculture:neptunium_fishing_rod"
+					}
+				}
+				{
+					id: "3F9394F6CB48F964"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquaculture:neptunium_helmet"
+					}
+				}
+				{
+					id: "367CA3F0F0375065"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquaculture:neptunium_sword"
+					}
+				}
+				{
+					id: "1B5D27715AF4351C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquaculture:neptunium_boots"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1EFC693F5741F7DC"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "383D544EED03737A"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "12257CD241696CA1"
+			x: 21.62d
+			y: 6.0d
+			dependencies: [
+				"3FCEDE50F5A5D532"
+			]
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			tasks: [
+				{
+					id: "3EE6766982D03514"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:heart_of_the_sea"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "191D6714817498F1"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3A836F70281D7E6C"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3EFE91241D6FF85A"
+			x: 23.12d
+			y: 4.5d
+			dependencies: [
+				"12257CD241696CA1"
+			]
+			shape: "octagon"
+			icon: {
+				id: "supplementaries:cannon"
+			}
+			tasks: [
+				{
+					id: "3F4CACA0D7631221"
+					type: "structure"
+					structure: "supplementaries:galleon"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1E0B30659073DE53"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "364C019499F51DD7"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3C606441CAA4330F"
+			x: 23.12d
+			y: 6.0d
+			dependencies: [
+				"12257CD241696CA1"
+			]
+			optional: true
+			icon: {
+				id: "whaling:whale_oil"
+			}
+			tasks: [
+				{
+					id: "15BC7E13532F8AA3"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "whaling:whale_oil"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "32EB012981D7B9ED"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3AE3E69C495A24FC"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "17627C26FF9F7638"
+			x: 23.12d
+			y: 7.5d
+			dependencies: [
+				"12257CD241696CA1"
+			]
+			tags: [
+				"any_task"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:bookshelf"
+			}
+			tasks: [
+				{
+					id: "1D92D77176E130EF"
+					type: "structure"
+					structure: "underwater_village:library"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "38A9B6663D2BCEC7"
+					type: "structure"
+					structure: "underwater_village:dungeon"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3E1816EBD8285CC4"
+					type: "structure"
+					structure: "underwater_village:temple"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1F268E564E47B20B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "10AC1A43BC7838FE"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1FC898A9D1CDD84C"
+			x: 24.62d
+			y: 4.5d
+			dependencies: [
+				"3EFE91241D6FF85A"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:ink_sac"
+			}
+			tasks: [
+				{
+					id: "18EA829F63F4611C"
+					type: "structure"
+					structure: "block_factorys_bosses:kraken_ship"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "347E4DFEF548B5CF"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "300116F45928B72A"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "1E78BEDAE8EFBE63"
+			x: 20.12d
+			y: 11.75d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:blue_ice"
+			}
+			tasks: [
+				{
+					id: "12F3ABA096B43FC6"
+					type: "advancement"
+					advancement: "aquamirae:adventure/find_ice_maze"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3085C00D564750F7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "106E0AF0456E31C6"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cooked_salmon"
+					}
+					count: 16
+				}
+				{
+					id: "1E71CC10F3B3235B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "151F5E9C343B9838"
+			x: 21.62d
+			y: 11.0d
+			dependencies: [
+				"1E78BEDAE8EFBE63"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "aquamirae:sharp_bones"
+			}
+			tasks: [
+				{
+					id: "1FD00F00EBECFD60"
+					icon: {
+						id: "aquamirae:anglerfish_spawn_egg"
+					}
+					type: "kill"
+					entity: "aquamirae:anglerfish"
+					value: 2L
+				}
+				{
+					id: "1E0C4EDE0644BEC6"
+					icon: {
+						id: "aquamirae:maw_spawn_egg"
+					}
+					type: "kill"
+					entity: "aquamirae:maw"
+					value: 2L
+				}
+				{
+					id: "13BCAA7EE7A33DAB"
+					icon: {
+						id: "aquamirae:tortured_soul_spawn_egg"
+					}
+					type: "kill"
+					entity: "aquamirae:tortured_soul"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "33A2B36666D616C8"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "37ACF85577AF68D3"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1FBAFE52801912E4"
+			x: 23.12d
+			y: 11.0d
+			dependencies: [
+				"151F5E9C343B9838"
+			]
+			tasks: [
+				{
+					id: "12D92BB8D1272388"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquamirae:ship_graveyard_echo"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "34B18D15DDDF8344"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1AEFF730ED89BE37"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3D6022E89A0002AD"
+			x: 24.62d
+			y: 11.0d
+			dependencies: [
+				"1FBAFE52801912E4"
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1C1360D8D14F7D40"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquamirae:salvager_suit"
+					}
+				}
+				{
+					id: "31118B26BBAB2AAB"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquamirae:salvager_waders"
+					}
+				}
+				{
+					id: "1F83F86604AD9C49"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquamirae:salvager_boots"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "161A1196DEE67A67"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F0D481C6BB099D5"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "152DAC7FD37B4A4E"
+			x: 21.62d
+			y: 12.5d
+			dependencies: [
+				"1E78BEDAE8EFBE63"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:ice"
+			}
+			tasks: [
+				{
+					id: "36C35F9143E02E4B"
+					type: "structure"
+					structure: "aquamirae:pirate_ship"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1AFA41AEFF8A6B5F"
+					type: "structure"
+					structure: "aquamirae:pirate_outpost"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3918AE983311B174"
+					type: "structure"
+					structure: "aquamirae:pirate_shelter"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3EC97E2E13FFECEB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "18BA7775BFCFF335"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1CC66E16BBDCF7A9"
+			x: 23.12d
+			y: 12.5d
+			dependencies: [
+				"152DAC7FD37B4A4E"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "3E33A37EB09D28E9"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aquamirae:shell_horn"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1D03D915CC23FD8A"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "32868987345011E0"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "38417064C146D412"
+			x: 20.12d
+			y: 16.0d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:spruce_door"
+			}
+			tasks: [
+				{
+					id: "1509A499102C274E"
+					type: "structure"
+					structure: "alexscaves:underground_cabin"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1734A23824FB9992"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1B8B876F236EEB54"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:paper"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "145C3A74D42ED442"
+			x: 21.62d
+			y: 16.0d
+			dependencies: [
+				"38417064C146D412"
+			]
+			tasks: [
+				{
+					id: "30BB8B3742FE7207"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:cave_tablet"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "32C9B754A7CC2FF1"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3A66E5BB94D90913"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:paper"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "315525073ECA1CB4"
+			x: 23.12d
+			y: 16.0d
+			dependencies: [
+				"145C3A74D42ED442"
+			]
+			tasks: [
+				{
+					id: "1CC932FE6BFB9686"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:cave_codex"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3D45DDBBC9E74EA0"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3E8EE5F5EC68AEA9"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:paper"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "31B906DAF1A152D1"
+			x: 24.62d
+			y: 16.0d
+			dependencies: [
+				"315525073ECA1CB4"
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1988CD4B8D738DE6"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:cave_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "30D95A93D3B643FD"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1FCB37B79D1A5CDD"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3B862657337FD974"
+			x: 26.12d
+			y: 16.0d
+			dependencies: [
+				"31B906DAF1A152D1"
+			]
+			tags: [
+				"any_task"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:amethyst_cluster"
+			}
+			tasks: [
+				{
+					id: "1A5EE673D000243E"
+					type: "biome"
+					biome: "alexscaves:magnetic_caves"
+					icon: {
+						id: "minecraft:grass_block"
+					}
+				}
+				{
+					id: "1655EFC3832D368A"
+					type: "biome"
+					biome: "alexscaves:primordial_caves"
+					icon: {
+						id: "minecraft:grass_block"
+					}
+				}
+				{
+					id: "32172B87542C5608"
+					type: "biome"
+					biome: "alexscaves:toxic_caves"
+					icon: {
+						id: "minecraft:grass_block"
+					}
+				}
+				{
+					id: "1D8371C1FB52A997"
+					type: "biome"
+					biome: "alexscaves:abyssal_chasm"
+					icon: {
+						id: "minecraft:grass_block"
+					}
+				}
+				{
+					id: "107E20DFB41A5736"
+					type: "biome"
+					biome: "alexscaves:forlorn_hollows"
+					icon: {
+						id: "minecraft:grass_block"
+					}
+				}
+				{
+					id: "1CBD7BD02A962737"
+					type: "biome"
+					biome: "alexscaves:candy_cavity"
+					icon: {
+						id: "minecraft:grass_block"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1F0CBBAF971F2726"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "14C72C2DD1247496"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "347364E8D75F408F"
+			x: 27.62d
+			y: 16.0d
+			dependencies: [
+				"3B862657337FD974"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "alexscaves:cave_book"
+			}
+			tasks: [
+				{
+					id: "3431E98D9CB124D4"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/discover_magnetic_caves"
+					criterion: ""
+				}
+				{
+					id: "34B250ABB004AA6B"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/discover_primordial_caves"
+					criterion: ""
+				}
+				{
+					id: "14E18A750A637FA6"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/discover_toxic_caves"
+					criterion: ""
+				}
+				{
+					id: "38194F761F084988"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/discover_abyssal_chasm"
+					criterion: ""
+				}
+				{
+					id: "17CD7EF29C2E75ED"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/discover_forlorn_hollows"
+					criterion: ""
+				}
+				{
+					id: "3DA1E82EB2D57958"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/discover_candy_cavity"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1F7D304C287A1F0A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "34E53C4F15CD28E2"
+					type: "random"
+					table_id: 3761565154341246215L
+				}
+			]
+		}
+		{
+			id: "11FC3F71EBB1F6F1"
+			x: 30.96d
+			y: 1.5d
+			dependencies: [
+				"3B862657337FD974"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "alexscaves:scarlet_neodymium_ingot"
+			}
+			tasks: [
+				{
+					id: "1CFD2473976957DC"
+					type: "biome"
+					biome: "alexscaves:magnetic_caves"
+					icon: {
+						id: "minecraft:grass_block"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1909628C993D70D7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "19350B63DD503EF4"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:leather"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "38D07646C5D01B41"
+			x: 32.46d
+			y: 1.5d
+			dependencies: [
+				"11FC3F71EBB1F6F1"
+			]
+			tasks: [
+				{
+					id: "3ED168031EA9862A"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:telecore"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "18D62A2549980D47"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "133C3CB612D4B3C4"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1DF9EFB0B1A3FF8A"
+			x: 30.96d
+			y: 3.0d
+			dependencies: [
+				"3B862657337FD974"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "alexscaves:serene_salad"
+			}
+			tasks: [
+				{
+					id: "1E154D6ED3C8EFDD"
+					type: "biome"
+					biome: "alexscaves:primordial_caves"
+					icon: {
+						id: "minecraft:grass_block"
+					}
+				}
+				{
+					id: "348614CE39D5135E"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:serene_salad"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3B22E01E5986BE65"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1CBDDE3AD7C02995"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "190FC2D68A0D3619"
+			x: 30.96d
+			y: 4.5d
+			dependencies: [
+				"3B862657337FD974"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "alexscaves:uranium"
+			}
+			tasks: [
+				{
+					id: "166B3DB3CD02867A"
+					type: "biome"
+					biome: "alexscaves:toxic_caves"
+					icon: {
+						id: "minecraft:grass_block"
+					}
+				}
+				{
+					id: "30B28C13DE48B6D1"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:uranium"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "39AD692CD174D5A7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1368C021A73252F3"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "19DC4E0B33ED672C"
+			x: 32.46d
+			y: 4.5d
+			dependencies: [
+				"190FC2D68A0D3619"
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "361D6F71B47A67A0"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:hazmat_mask"
+					}
+				}
+				{
+					id: "1A33A3299A79BE3A"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:hazmat_chestplate"
+					}
+				}
+				{
+					id: "341641715384C6E6"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:hazmat_leggings"
+					}
+				}
+				{
+					id: "3A8BD94BF5B080F0"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:hazmat_boots"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "14F5337A80D84F06"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "372EA490B25DB1B1"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "1814ACF7C7B083D2"
+			x: 30.96d
+			y: 6.0d
+			dependencies: [
+				"3B862657337FD974"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "alexscaves:diving_helmet"
+			}
+			tasks: [
+				{
+					id: "18F34A7743661F6D"
+					type: "biome"
+					biome: "alexscaves:abyssal_chasm"
+					icon: {
+						id: "minecraft:grass_block"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3DBE53DC2CEDA7E6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1C76C3BF2F19DFFE"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1B0B7BDCD2A0FBDD"
+			x: 32.46d
+			y: 6.0d
+			dependencies: [
+				"1814ACF7C7B083D2"
+			]
+			tasks: [
+				{
+					id: "1CC28835A8B6F3D1"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:pearl"
+					}
+				}
+				{
+					id: "163692C49B68C4E9"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "17C0773C5C09CFA3"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "367D2B66259792B0"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "1F0ECA5A9DC51430"
+			x: 30.96d
+			y: 7.5d
+			dependencies: [
+				"3B862657337FD974"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "alexscaves:guano"
+			}
+			tasks: [
+				{
+					id: "3D02C2247E1E49DF"
+					type: "biome"
+					biome: "alexscaves:forlorn_hollows"
+					icon: {
+						id: "minecraft:grass_block"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "37840159DC02A6AF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3058C012750B8637"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3A6D11DEE973E064"
+			x: 32.46d
+			y: 7.5d
+			dependencies: [
+				"1F0ECA5A9DC51430"
+			]
+			tasks: [
+				{
+					id: "3AB68188B0AB2233"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:pure_darkness"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "10901C9B608BC1DC"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "3F292E6166D59376"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "3FBFF5B0E2E326E7"
+			x: 30.96d
+			y: 9.0d
+			dependencies: [
+				"3B862657337FD974"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:sugar"
+			}
+			tasks: [
+				{
+					id: "1DC8ABF5B05A9A74"
+					type: "biome"
+					biome: "alexscaves:candy_cavity"
+					icon: {
+						id: "minecraft:grass_block"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "17AC37FE9A92A1EB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1726A3D375D200A1"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "15060C318B5ABC41"
+			x: 32.46d
+			y: 9.0d
+			dependencies: [
+				"3FBFF5B0E2E326E7"
+			]
+			tasks: [
+				{
+					id: "3BECFD461CD4ECB9"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:sack_of_sating"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "36237E06B3B23C6E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "11E9ACA14BA7793D"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "3B0506F23A5FD042"
+			x: 30.96d
+			y: 14.0d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			tasks: [
+				{
+					id: "3AB1D2131F184C3F"
+					type: "structure"
+					structure: "minecraft:trial_chambers"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "345646D37416BC54"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:trial_key"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3D0439BED08EE0CF"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "39D67DB522F23B6C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "30E0D93A855A285A"
+			x: 32.46d
+			y: 12.5d
+			dependencies: [
+				"3B0506F23A5FD042"
+			]
+			tasks: [
+				{
+					id: "3A471BEB26F5895A"
+					type: "advancement"
+					advancement: "minecraft:adventure/under_lock_and_key"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "37E9D90325236461"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1ABEC42E1845C5CA"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1BC66902849C094A"
+			x: 33.96d
+			y: 12.5d
+			dependencies: [
+				"30E0D93A855A285A"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:copper_bulb"
+			}
+			tasks: [
+				{
+					id: "3E38BB70EFF4174B"
+					type: "structure"
+					structure: "notenoughtrials:vertical_trial_chambers"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3A067AB7BEF30D63"
+					type: "structure"
+					structure: "notenoughtrials:trial_safehouse"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "142CE62F71C4E097"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3A8EA976BA0DD569"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1C6A11F1B0E16233"
+			x: 35.46d
+			y: 12.5d
+			dependencies: [
+				"1BC66902849C094A"
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "15A5646ADA988B17"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:ominous_bottle"
+					}
+				}
+				{
+					id: "321E8A4BE69470DC"
+					type: "advancement"
+					advancement: "minecraft:adventure/revaulting"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "17A74D0459D669BD"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3B2EB08714A18CF1"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "37BBBA15B5FD80C0"
+			x: 32.46d
+			y: 14.0d
+			dependencies: [
+				"3B0506F23A5FD042"
+			]
+			icon: {
+				id: "minecraft:crossbow"
+			}
+			tasks: [
+				{
+					id: "30BC2551AD2BFC28"
+					type: "advancement"
+					advancement: "minecraft:adventure/hero_of_the_village"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "13C840098DD4256E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "30A495292DA95FA8"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "18529CCAA156106D"
+			x: 32.46d
+			y: 15.5d
+			dependencies: [
+				"3B0506F23A5FD042"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:rotten_flesh"
+			}
+			tasks: [
+				{
+					id: "1E39A556302D20CC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3DAED1369305F4D5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "39A551DB9C97CE96"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "11DECA45E0737FCB"
+			x: 33.96d
+			y: 15.5d
+			dependencies: [
+				"18529CCAA156106D"
+			]
+			icon: {
+				id: "minecraft:shield"
+			}
+			tasks: [
+				{
+					id: "18A0EE4183235671"
+					icon: {
+						id: "minecraft:zombie_spawn_egg"
+					}
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 50L
+				}
+			]
+			rewards: [
+				{
+					id: "3C19708E5C344237"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3DCD83D5960D7BA2"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_carrot"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1168C86ACA5A96C7"
+			x: 35.46d
+			y: 15.5d
+			dependencies: [
+				"11DECA45E0737FCB"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			tasks: [
+				{
+					id: "10A835AA0C46411F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1BA9714BC998C81B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "36CAA45E588F85FB"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "3345E43358C4716D"
+			x: 41.120000000000005d
+			y: 4.125d
+			tags: [
+				"any_task"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:chiseled_stone_bricks"
+			}
+			tasks: [
+				{
+					id: "1407113147501C13"
+					type: "structure"
+					structure: "hollowmarch:traveler_obelisk"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "37DA303EFAC95D25"
+					type: "structure"
+					structure: "hollowmarch:desert_obelisk"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3AEAE382009DF586"
+					type: "structure"
+					structure: "hollowmarch:jungle_obelisk"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "36D8085EC48BFBF1"
+					type: "structure"
+					structure: "hollowmarch:sea_obelisk"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3E4D9F92D6267602"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1D51B5D181295E38"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1B2DAE8AD0C49C0E"
+			x: 42.620000000000005d
+			y: 2.25d
+			dependencies: [
+				"3345E43358C4716D"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:iron_axe"
+			}
+			tasks: [
+				{
+					id: "17A30D2638E1D060"
+					type: "structure"
+					structure: "hollowmarch:stone_spire"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "33CC0862B1302184"
+					type: "structure"
+					structure: "hollowmarch:raid_camp"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "39BA1995E2958B4D"
+					type: "structure"
+					structure: "hollowmarch:pirates_fall"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "388BED208C64E56E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "32BD8C1C2AFB5F03"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "128951CB0BD3E58E"
+			x: 42.620000000000005d
+			y: 4.5d
+			dependencies: [
+				"3345E43358C4716D"
+			]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			tasks: [
+				{
+					id: "3C63D92B7FDCA9A0"
+					type: "structure"
+					structure: "hollowmarch:sultans_bazaar"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3EB9A99BC23760E9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "129120416A386B4C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:emerald"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "144B90D3A5B84A76"
+			x: 44.120000000000005d
+			y: 4.5d
+			dependencies: [
+				"128951CB0BD3E58E"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "13F5A85F77C6F4CB"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hollowmarch:mirage_lens"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1664212B1DFA54B9"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1DE587C89A019191"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3FD54079E6D7A749"
+			x: 42.620000000000005d
+			y: 6.0d
+			dependencies: [
+				"3345E43358C4716D"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "37FE0DF927FC3721"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hollowmarch:pearl_of_the_depths"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "38AD0C424A86CEB5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "32C6A5472DED827E"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3ED8FACD50C96BDE"
+			x: 44.120000000000005d
+			y: 1.5d
+			dependencies: [
+				"1B2DAE8AD0C49C0E"
+			]
+			tasks: [
+				{
+					id: "3D2C8339962E279C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hollowmarch:phantomite"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "380D5C4FB540FB92"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3DDBC0BAA14635C4"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1CEA0558B3630DCF"
+			x: 44.120000000000005d
+			y: 3.0d
+			dependencies: [
+				"1B2DAE8AD0C49C0E"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:snow_block"
+			}
+			tasks: [
+				{
+					id: "349A0C002B478303"
+					type: "structure"
+					structure: "hollowmarch:twin_keep"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "373FFC92AF00E576"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "39A2F5A568502B0E"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "11824C8D0426C501"
+			x: 45.620000000000005d
+			y: 3.0d
+			dependencies: [
+				"1CEA0558B3630DCF"
+			]
+			shape: "octagon"
+			size: 1.5d
+			icon: {
+				id: "minecraft:phantom_membrane"
+			}
+			tasks: [
+				{
+					id: "3F65B33DAC4A3C06"
+					type: "structure"
+					structure: "hollowmarch:cloudbreaker"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "153B61096EA6E60F"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "114AE02F769E7680"
+					type: "random"
+					table_id: 3761565154341246215L
+				}
+			]
+		}
+		{
+			id: "1439AFA2E549EF3C"
+			x: 41.120000000000005d
+			y: 10.25d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:feather"
+			}
+			tasks: [
+				{
+					id: "3101370B076EC7E7"
+					icon: {
+						id: "olympusmythology:harpy_spawn_egg"
+					}
+					type: "kill"
+					entity: "olympusmythology:harpy"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "32563E3F2589944C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3E249D4636A03B96"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "327D43E1B1C701A9"
+			x: 42.620000000000005d
+			y: 9.5d
+			dependencies: [
+				"1439AFA2E549EF3C"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:quartz_pillar"
+			}
+			tasks: [
+				{
+					id: "36075D207DD94470"
+					type: "structure"
+					structure: "olympusmythology:celestial_parthenon"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "37991D39E2BBA9F2"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "19147ADEEB2AAB5C"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "38BF57FFB7BC37B8"
+			x: 44.120000000000005d
+			y: 9.5d
+			dependencies: [
+				"327D43E1B1C701A9"
+			]
+			shape: "gear"
+			size: 1.5d
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3806040F50BEE3F0"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "olympusmythology:parthenon_key"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "34BE684D8BB21BA6"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3AA92D7A0FB0A66F"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1F564CFB6E0BF219"
+			x: 45.620000000000005d
+			y: 9.5d
+			dependencies: [
+				"38BF57FFB7BC37B8"
+			]
+			shape: "gear"
+			size: 1.5d
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1E347FC222E2E2C5"
+					type: "advancement"
+					advancement: "olympusmythology:olympus/first_artifact"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1A1C5737A77997EA"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1C03834BCD03247D"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "1A5B19E51DB20B28"
+			x: 42.620000000000005d
+			y: 11.0d
+			dependencies: [
+				"1439AFA2E549EF3C"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			tasks: [
+				{
+					id: "1CE11E4200C876A8"
+					type: "structure"
+					structure: "laputa:observatory"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "15A38F00A5F750AB"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1C5B46E4E2C227B5"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:emerald"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1E417FB2BCF710EC"
+			x: 44.120000000000005d
+			y: 11.0d
+			dependencies: [
+				"1A5B19E51DB20B28"
+			]
+			tasks: [
+				{
+					id: "18696861C255C78E"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "laputa:old_parchment"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "12DE668454B30040"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3CFBFD3369880560"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:firework_rocket"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "1D40701F269E0DF4"
+			x: 45.620000000000005d
+			y: 11.0d
+			dependencies: [
+				"1E417FB2BCF710EC"
+			]
+			shape: "octagon"
+			size: 1.5d
+			icon: {
+				id: "laputa:aerium_ingot"
+			}
+			tasks: [
+				{
+					id: "1A910F6B8CEDC6FB"
+					type: "biome"
+					biome: "laputa:laputas_heavens"
+					icon: {
+						id: "minecraft:grass_block"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1F5B611795B5FD5A"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "17E2FBC02E1E1430"
+					type: "random"
+					table_id: 3761565154341246215L
+				}
+			]
+		}
+		{
+			id: "10AF478153367032"
+			x: 47.120000000000005d
+			y: 11.0d
+			dependencies: [
+				"1D40701F269E0DF4"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3687E9FEF6ECABF2"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "laputa:aerium_ingot"
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "308565808FCDEA2E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3B435B341E360C44"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "14B5E4DE17D0375B"
+			x: 41.120000000000005d
+			y: 15.25d
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3C58D4E53064E4F2"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "mothlight:moth_journal"
+					}
+				}
+				{
+					id: "119D4C2A0C098609"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "mothlight:moth_net"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "31A2D42DA3DDBAF1"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "31B7CBEB9C541324"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:glow_berries"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "34B84F207693E582"
+			x: 42.620000000000005d
+			y: 15.25d
+			dependencies: [
+				"14B5E4DE17D0375B"
+			]
+			icon: {
+				id: "mothlight:moth_jar"
+			}
+			tasks: [
+				{
+					id: "355454D67AFE1566"
+					type: "advancement"
+					advancement: "mothlight:catch_moth"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "11068FAA67336F0D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "10682342119DC12F"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:glass"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "111C6F86DCDBBA81"
+			x: 44.120000000000005d
+			y: 15.25d
+			dependencies: [
+				"34B84F207693E582"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:glow_berries"
+			}
+			tasks: [
+				{
+					id: "312CF87109065996"
+					type: "advancement"
+					advancement: "mothlight:tame_lumen"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "13394A7F49350C9C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1926B94641DDC7AA"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1DDB14CCFA95625E"
+			x: 45.620000000000005d
+			y: 14.5d
+			dependencies: [
+				"111C6F86DCDBBA81"
+			]
+			icon: {
+				id: "mothlight:silk_saddle"
+			}
+			tasks: [
+				{
+					id: "13C9C706D022C53C"
+					type: "advancement"
+					advancement: "mothlight:ride_great_lumen"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1B10821D081AF102"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "1CB1CB0CB6752D0C"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "3E6F44E045D44267"
+			x: 45.620000000000005d
+			y: 16.0d
+			dependencies: [
+				"111C6F86DCDBBA81"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			tasks: [
+				{
+					id: "327CC2E23A6109EE"
+					type: "advancement"
+					advancement: "mothlight:tame_vesper"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3979F747E4558768"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "3C6B8E4AD8A36AD3"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "34626F238B343E46"
+			x: 41.120000000000005d
+			y: 17.5d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "hedges_bestiary:plain_treat"
+			}
+			tasks: [
+				{
+					id: "34C24E2A49FBF776"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hedges_bestiary:plain_treat"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "165E5E7294A2DA4F"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "15872A3374425D4B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:sugar"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1AB090CD08C14C1B"
+			x: 42.620000000000005d
+			y: 17.5d
+			dependencies: [
+				"34626F238B343E46"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			tasks: [
+				{
+					id: "358E084B2CBB72EA"
+					icon: {
+						id: "hedges_bestiary:gurk_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "hedges_bestiary:gurk"
+					timer: 10L
+				}
+				{
+					id: "3CF75FD1EA9592AE"
+					icon: {
+						id: "hedges_bestiary:goph_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "hedges_bestiary:goph"
+					timer: 10L
+				}
+				{
+					id: "1DDF1E540666BD97"
+					icon: {
+						id: "hedges_bestiary:burodon_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "hedges_bestiary:burodon"
+					timer: 10L
+				}
+				{
+					id: "18E4AB8E69F80BF2"
+					icon: {
+						id: "hedges_bestiary:blurpum_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "hedges_bestiary:blurpum"
+					timer: 10L
+				}
+				{
+					id: "3AF38CDF60ADC13C"
+					icon: {
+						id: "hedges_bestiary:gawk_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "hedges_bestiary:gawk"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "10FA703B39A09140"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "341B597BAC0AE9D0"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:honey_bottle"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3232B10BA37E9280"
+			x: 44.120000000000005d
+			y: 17.5d
+			dependencies: [
+				"1AB090CD08C14C1B"
+			]
+			tags: [
+				"any_task"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:egg"
+			}
+			tasks: [
+				{
+					id: "3D6E105AE823FE4A"
+					type: "structure"
+					structure: "hedges_bestiary:plombo_territory"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3014689C344CC4F3"
+					type: "structure"
+					structure: "hedges_bestiary:zappet_roost"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "15F23D067AA007BD"
+					type: "structure"
+					structure: "hedges_bestiary:dawn_dove_nest"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1981D22D74B663DF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1274ABC2882122D1"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+	]
+}

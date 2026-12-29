@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "croptopiadelight:milk"
+    },
+    {
+      "item": "expandeddelight:salt"
+    }
+  ],
+  "result": {
+    "id": "croptopia:butter",
+    "count": 1
+  }
+}

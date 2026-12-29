@@ -1,0 +1,48 @@
+{
+ "values": [
+  {
+   "id": "aether:skyroot_forest",
+   "required": false
+  },
+  {
+   "id": "aether:skyroot_grove",
+   "required": false
+  },
+  {
+   "id": "aether:skyroot_woodland",
+   "required": false
+  },
+  {
+   "id": "altered_aether:nurselog_hollow",
+   "required": false
+  },
+  {
+   "id": "altered_aether:shrouded_forest",
+   "required": false
+  },
+  {
+   "id": "altered_aether:skyroot_cathedral",
+   "required": false
+  },
+  {
+   "id": "deep_aether:aerglow_forest",
+   "required": false
+  },
+  {
+   "id": "deep_aether:blue_aerglow_forest",
+   "required": false
+  },
+  {
+   "id": "deep_aether:golden_grove",
+   "required": false
+  },
+  {
+   "id": "deep_aether:luminescent_forest",
+   "required": false
+  },
+  {
+   "id": "deep_aether:mystic_aerglow_forest",
+   "required": false
+  }
+ ]
+}

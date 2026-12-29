@@ -1,0 +1,8 @@
+name = "Talking Colonists Expanded"
+filename = "colony_personalities-0.4.2-neoforge+1.21.1-SNAPSHOT.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "88cb58d53c112adca6815b886a27df7d6b1919818a95f3d3877d5cfb348f0e57"
+url = "https://edge.forgecdn.net/files/9150/728/colony_personalities-0.4.2-neoforge%2B1.21.1-SNAPSHOT.jar"

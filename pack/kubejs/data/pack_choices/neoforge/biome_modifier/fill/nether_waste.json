@@ -1,0 +1,108 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/nether_waste",
+ "spawners": [
+  {
+   "type": "minecraft:enderman",
+   "weight": 1,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "mothlight:wild_moth",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "minecraft:magma_cube",
+   "weight": 2,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "betternether:naga",
+   "weight": 8,
+   "minCount": 3,
+   "maxCount": 5
+  },
+  {
+   "type": "born_in_chaos_v1:bone_imp",
+   "weight": 25,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "notsoshrimple:crayfish",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "moremonstersanimals:magma_spitter",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "betternether:firefly",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "betternether:hydrogen_jellyfish",
+   "weight": 5,
+   "minCount": 2,
+   "maxCount": 6
+  },
+  {
+   "type": "netherdepthsupgrade:glowdine",
+   "weight": 8,
+   "minCount": 4,
+   "maxCount": 6
+  },
+  {
+   "type": "minecraft:piglin",
+   "weight": 15,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "moremonstersanimals:gold_eater",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "moremonstersanimals:vault_lurker",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "born_in_chaos_v1:firelight",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "fangs_n_claws:imp",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "fangs_n_claws:nether_scorpion",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "alexsmobs:dropbear",
+   "weight": 19,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

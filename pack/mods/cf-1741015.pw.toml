@@ -1,0 +1,8 @@
+name = "Create: Thaumaturgy"
+filename = "create_thaumaturgy-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f6e0481260e83897b716513104c89b03c7d4ea9fd90710fb6417057d59a23176"
+url = "https://edge.forgecdn.net/files/10464/646/create_thaumaturgy-1.21.1-1.0.0.jar"

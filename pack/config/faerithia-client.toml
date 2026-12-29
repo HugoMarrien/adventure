@@ -1,0 +1,10 @@
+#Enable heavy visual effects (custom sky, screen shake, screen overlays). Turn off on slow PCs.
+heavyEffects = true
+#Show a big title when entering a Faerithia biome.
+biomeTitles = true
+#How long the biome title stays on screen, in seconds.
+# Default: 4.0
+# Range: 1.0 ~ 15.0
+biomeTitleSeconds = 4.0
+#Extra decorative particles from glowing blocks, gear and Champions.
+ambientParticles = true

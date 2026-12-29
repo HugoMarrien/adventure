@@ -1,0 +1,176 @@
+{
+  "_guide": "Percent values are 0-100. Mystery weights only affect NEW colonies. playerExtras is OFF by default; enable a profile and assign ambientColonyIds to allow player-specific local gossip. Gossip positioning is not implemented yet.",
+  "general": {
+    "enabled": true,
+    "personalitiesEnabled": true,
+    "debugLogging": false
+  },
+  "conversations": {
+    "ambientEnabled": true,
+    "ambientFlavorPercent": 65.0,
+    "directPracticalPercent": 95.0
+  },
+  "mysteries": {
+    "enabled": true,
+    "weights": {
+      "secretCommittee": 50.0,
+      "spirits": 25.0,
+      "strangePatterns": 25.0
+    },
+    "daysPerStage": 3,
+    "mentionPercent": 35.0
+  },
+  "relationships": {
+    "affinityEnabled": true,
+    "happinessEffectsEnabled": true,
+    "happinessEffectPercent": 45.0,
+    "persuasionDifficulty": "normal",
+    "affinityDailyLimit": 6,
+    "happinessDailyLimit": 2,
+    "happinessCooldownTicks": 2400
+  },
+  "gossip": {
+    "positioningRequested": true
+  },
+  "playerExtras": {
+    "_guide": "Optional. Direct jokes occur only inside the existing casual small-talk window (5% by default), then use directAsidePercent. Ambient gossip needs an explicit ambientColonyIds list; it does NOT detect who\u0027s nearby. Never put private usernames in public defaults.",
+    "enabled": false,
+    "allowDirectAsides": true,
+    "allowAmbientGossip": false,
+    "profiles": [
+      {
+        "enabled": false,
+        "username": "YOUR_USERNAME_HERE",
+        "uuid": "",
+        "directAsidePercent": 100.0,
+        "ambientMentionPercent": 15.0,
+        "ambientColonyIds": [],
+        "prompts": [
+          "Playfully suggest the named player has an amusing reputation for unconventional architecture, without claiming a real event.",
+          "Make a brief, affectionate inside joke about the named player\u0027s fictional building habits."
+        ]
+      }
+    ]
+  },
+  "ambientTopics": {
+    "enabledThemes": [
+      "daily_life",
+      "workplace_banter",
+      "town_gossip",
+      "neighborly_favors",
+      "food_and_traditions",
+      "market_and_trade",
+      "weather_and_seasons",
+      "craftsmanship",
+      "personal_habits",
+      "local_opinions",
+      "friendships_and_rivalries",
+      "guard_and_safety",
+      "hobbies_and_rest",
+      "old_sayings"
+    ],
+    "pools": {
+      "daily_life": [
+        "Chat about a small chore that went surprisingly well; be concise.",
+        "Tell a modest story about losing track of time during ordinary errands.",
+        "Discuss a comfortable corner of town without claiming specific buildings exist.",
+        "Complain lightly about muddy paths or untidy boots, without inventing damage.",
+        "Share an unremarkable piece of local good news.",
+        "Talk about what makes an ordinary day satisfying."
+      ],
+      "workplace_banter": [
+        "Tease a colleague gently about how different jobs approach the same problem.",
+        "Compare a carpenter\u0027s patience and a courier\u0027s haste with friendly humor.",
+        "Discuss taking pride in a finished shift, not imaginary completed projects.",
+        "Debate whose work makes everyone else\u0027s day easier, without rankings.",
+        "Describe an amusing, plausible misunderstanding at work.",
+        "Mention a harmless workplace habit that coworkers find funny."
+      ],
+      "town_gossip": [
+        "Share an obviously playful rumor about a market misunderstanding, not verified news.",
+        "Wonder why one neighbor always has an oddly specific saying.",
+        "Debate a harmless, invented nickname for the village square.",
+        "Discuss a silly argument over who makes the best stew.",
+        "Share a funny overheard opinion about local manners.",
+        "Speculate lightly about a harmless, fictional rivalry between craftspeople."
+      ],
+      "neighborly_favors": [
+        "Talk about returning a borrowed tool and forgetting whose it was.",
+        "Thank someone for a small favor without inventing important player actions.",
+        "Discuss why sharing food makes a hard day easier.",
+        "Joke about the informal favors neighbors owe one another.",
+        "Compare different ways people show friendship."
+      ],
+      "food_and_traditions": [
+        "Mention a favorite meal without a long rant about shortages.",
+        "Disagree playfully over how to season stew.",
+        "Recall a humble recipe learned long ago; keep it believable.",
+        "Discuss whether breakfast tastes better after a morning\u0027s work.",
+        "Talk about an unofficial village food tradition."
+      ],
+      "market_and_trade": [
+        "Debate which everyday item is most useful to keep on hand.",
+        "Tell a funny story about trying to bargain badly.",
+        "Discuss the difference between a bargain and a poor-quality purchase.",
+        "Mention a small market-day custom without asserting specific trades happened.",
+        "Joke about how some people can haggle over anything."
+      ],
+      "weather_and_seasons": [
+        "Discuss how the day feels outdoors without inventing dangerous weather.",
+        "Compare what different professions enjoy about a cool morning.",
+        "Complain about muddy boots after rain as a hypothetical.",
+        "Recall an old saying about changing seasons.",
+        "Debate whether a cloudy afternoon is better for work or resting."
+      ],
+      "craftsmanship": [
+        "Discuss why careful work matters more than boasting.",
+        "Compare the satisfying sounds of different crafts.",
+        "Tease a friend who fusses over tiny details.",
+        "Talk about learning from mistakes without inventing a real accident.",
+        "Describe the quiet pride of making something sturdy."
+      ],
+      "personal_habits": [
+        "Chat about a peculiar but harmless daily habit.",
+        "Compare early risers and night owls with gentle humor.",
+        "Mention a favorite place to take a break without pretending to know its location.",
+        "Tell a short story about misplacing an everyday object.",
+        "Discuss what people do to unwind after work."
+      ],
+      "local_opinions": [
+        "Debate whether a village should value quiet evenings or busy markets.",
+        "Discuss whether a little competition improves craftsmanship.",
+        "Disagree kindly over how long a proper lunch break should be.",
+        "Compare practical and decorative architecture without criticizing actual buildings.",
+        "Joke about the difficulty of agreeing on any small town decision."
+      ],
+      "friendships_and_rivalries": [
+        "Tease a friend about a harmless habit while staying affectionate.",
+        "Describe how old coworkers come to understand one another.",
+        "Discuss the kind of person you trust with a small favor.",
+        "Mention a friendly rivalry without asserting real relationships not known to you.",
+        "Talk about what makes a good neighbor."
+      ],
+      "guard_and_safety": [
+        "Trade a harmless joke about staying alert on long shifts.",
+        "Discuss how watching out for neighbors is everyone\u0027s job.",
+        "Compare the patience of guards and other workers, without inventing a raid.",
+        "Talk about quiet evenings and peace of mind.",
+        "Mention a comically overcautious safety tip."
+      ],
+      "hobbies_and_rest": [
+        "Discuss a simple pastime after a busy shift.",
+        "Chat about a tune that gets stuck in people\u0027s heads.",
+        "Debate whether a short walk or a warm meal is the best way to relax.",
+        "Mention an everyday skill someone enjoys practicing.",
+        "Talk about the pleasure of a day without surprises."
+      ],
+      "old_sayings": [
+        "Share an ordinary village proverb with different possible meanings.",
+        "Debate whether advice from elders still makes sense.",
+        "Invent a harmless proverb about patience and tools.",
+        "Compare different interpretations of a folk saying.",
+        "Joke about someone always quoting wisdom at the wrong moment."
+      ]
+    }
+  }
+}

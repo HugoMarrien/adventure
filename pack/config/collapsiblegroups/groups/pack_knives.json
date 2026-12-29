@@ -1,0 +1,15 @@
+{
+    "schema_version":  1,
+    "id":  "pack_knives",
+    "name":  "Knives",
+    "enabled":  true,
+    "priority":  -11,
+    "icon":  "minecraft:iron_sword",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_ends_with":  "_knife"
+                               }
+                           ]
+               }
+}

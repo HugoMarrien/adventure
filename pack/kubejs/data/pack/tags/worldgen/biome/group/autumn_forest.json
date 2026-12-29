@@ -1,0 +1,44 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:aspen_glade",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:maple_woods",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:pumpkin_patch",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:seasonal_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowy_maple_woods",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:aspen_boreal",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:maple_taiga",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:pumpkin_valley",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:zelkova_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:dappled_forest",
+   "required": false
+  }
+ ]
+}

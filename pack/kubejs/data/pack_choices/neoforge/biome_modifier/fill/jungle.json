@@ -1,0 +1,162 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/jungle",
+ "spawners": [
+  {
+   "type": "minecraft:glow_squid",
+   "weight": 10,
+   "minCount": 4,
+   "maxCount": 6
+  },
+  {
+   "type": "alexsmobs:centipede_head",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "alexsmobs:murmur",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "royalvariations:royal_zombie",
+   "weight": 9,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "royalvariations:royal_skeleton",
+   "weight": 9,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "royalvariations:royal_creeper",
+   "weight": 9,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "royalvariations:royal_enderman",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "mowziesmobs:grottol",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "minecraft:sheep",
+   "weight": 12,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:pig",
+   "weight": 10,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:chicken",
+   "weight": 10,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:cow",
+   "weight": 8,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "alexsmobs:cockroach",
+   "weight": 4,
+   "minCount": 5,
+   "maxCount": 5
+  },
+  {
+   "type": "iceandfire:troll",
+   "weight": 60,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "frenchdelight:snail",
+   "weight": 50,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "mothlight:wild_moth",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "moremonstersanimals:wandering_totem",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "minecraft:parrot",
+   "weight": 40,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "minecraft:panda",
+   "weight": 40,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "naturalist:capybara",
+   "weight": 10,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "gardentrails:quetzal",
+   "weight": 40,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "alexsmobs:gorilla",
+   "weight": 25,
+   "minCount": 7,
+   "maxCount": 7
+  },
+  {
+   "type": "alexsmobs:capuchin_monkey",
+   "weight": 28,
+   "minCount": 9,
+   "maxCount": 16
+  },
+  {
+   "type": "alexsmobs:toucan",
+   "weight": 23,
+   "minCount": 5,
+   "maxCount": 5
+  },
+  {
+   "type": "alexsmobs:anteater",
+   "weight": 7,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "moremonstersanimals:sloth",
+   "weight": 16,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

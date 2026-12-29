@@ -1,0 +1,8 @@
+#Adds Weapons to Weapon Category, that fixes that you could break blocks with weapons(Default: true)
+auto_categorize_weapons = true
+#BLADE HIT Particles has now random rotation (Default: true)
+random_cut_particle_rotation = true
+#Disable Epic Fights shitty Red Outline by default (Default: true)
+disable_target_outliner = true
+#Is for disable_target_outliner if you turn it back on, do not touch this
+target_outliner_handled = true

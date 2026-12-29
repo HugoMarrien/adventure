@@ -1,0 +1,8 @@
+name = "Chunk Activity Tracker"
+filename = "chunkactivitytracker-2.0.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a7024b0cddebedefb30244f26f69aa0399aed719ad7dca3e4539925a98bbdae0"
+url = "https://cdn.modrinth.com/data/BNuR43mM/versions/Iv5iScR1/chunkactivitytracker-2.0.0%2B1.21.1-neoforge.jar"

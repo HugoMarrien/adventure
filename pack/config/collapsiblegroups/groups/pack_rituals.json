@@ -1,0 +1,25 @@
+{
+    "schema_version":  1,
+    "id":  "pack_rituals",
+    "name":  "Ars Nouveau Rituals",
+    "enabled":  true,
+    "priority":  20,
+    "icon":  "ars_nouveau:ritual_brazier",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "all":  [
+                                               {
+                                                   "item_path_starts_with":  "ritual_"
+                                               },
+                                               {
+                                                   "not":  {
+                                                               "type":  "item",
+                                                               "id":  "ars_nouveau:ritual_brazier"
+                                                           }
+                                               }
+                                           ]
+                               }
+                           ]
+               }
+}

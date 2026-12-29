@@ -1,0 +1,244 @@
+{
+ "values": [
+  {
+   "id": "altered_aether:frozen_crags",
+   "required": false
+  },
+  {
+   "id": "altered_aether:shattered_rift",
+   "required": false
+  },
+  {
+   "id": "altered_aether:shrouded_forest",
+   "required": false
+  },
+  {
+   "id": "altered_aether:sky_tundra",
+   "required": false
+  },
+  {
+   "id": "altered_aether:skyroot_cathedral",
+   "required": false
+  },
+  {
+   "id": "altered_aether:tempest_peaks",
+   "required": false
+  },
+  {
+   "id": "altered_aether:windswept_dunes",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:vexing_caves",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:glowing_grotto",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:old_growth_dead_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:ominous_woods",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:volcanic_plains",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:wasteland",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:basalt_barrera",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:black_forest",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:dead_sea",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:eroded_borealis",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:shattered_glacier",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:weeping_witch_forest",
+   "required": false
+  },
+  {
+   "id": "deep_aether:golden_heights",
+   "required": false
+  },
+  {
+   "id": "deep_aether:luminescent_forest",
+   "required": false
+  },
+  {
+   "id": "deep_aether:sacred_lands",
+   "required": false
+  },
+  {
+   "id": "deep_aether:yagroot_swamp",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:ether_river",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:glimmer_scrubland",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:grim_shore",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:icy_sea",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:lucent_mycelium_isle",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:lush_shallow_sea",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:scarlet_forest",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:shimmer_river",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:solaris_isles",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:spiral_kelp_forest",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:starlight_dense_forest",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:starlight_forest",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:starlight_permafrost_forest",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:starlight_taiga",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:starlit_sea",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:starlit_sky",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:torreya_forest",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:warm_shore",
+   "required": false
+  },
+  {
+   "id": "faerithia:amethyst_highlands",
+   "required": false
+  },
+  {
+   "id": "faerithia:moonlit_marsh",
+   "required": false
+  },
+  {
+   "id": "faerithia:skybloom_isles",
+   "required": false
+  },
+  {
+   "id": "faerithia:tidehaven_shores",
+   "required": false
+  },
+  {
+   "id": "minecraft:deep_frozen_ocean",
+   "required": false
+  },
+  {
+   "id": "minecraft:dripstone_caves",
+   "required": false
+  },
+  {
+   "id": "minecraft:eroded_badlands",
+   "required": false
+  },
+  {
+   "id": "minecraft:frozen_peaks",
+   "required": false
+  },
+  {
+   "id": "minecraft:ice_spikes",
+   "required": false
+  },
+  {
+   "id": "minecraft:jagged_peaks",
+   "required": false
+  },
+  {
+   "id": "minecraft:pale_garden",
+   "required": false
+  },
+  {
+   "id": "minecraft:sulfur_caves",
+   "required": false
+  },
+  {
+   "id": "thaumaturge_tinkerer:bedrock",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:crystal_canyon",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:howling_constructs",
+   "required": false
+  },
+  {
+   "id": "twilightforest:spooky_forest",
+   "required": false
+  },
+  {
+   "id": "twilightforest:swamp",
+   "required": false
+  },
+  {
+   "id": "twilightforest:underground",
+   "required": false
+  },
+  {
+   "id": "voidinspire:dream_highlands",
+   "required": false
+  }
+ ]
+}

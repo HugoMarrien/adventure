@@ -1,0 +1,8 @@
+name = "Create X Not Enough Trials"
+filename = "CreateXNET-1.21-v2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f250fe2a6216e7549d638248b68913316f0a0310e8a0613f500b50d3f0a62a92"
+url = "https://edge.forgecdn.net/files/9930/908/CreateXNET-1.21-v2.0.jar"

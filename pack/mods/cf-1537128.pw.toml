@@ -1,0 +1,8 @@
+name = "MineColonies: Jade crops addon"
+filename = "mcjadecrops-1.1.1300.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "26c6cecbbb21dfe02b32be26300b793ad39e5d786e3f646f50a34fa818607127"
+url = "https://cdn.modrinth.com/data/UXA4S4VR/versions/XaTfkhAN/mcjadecrops-1.1.1300.jar"

@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_stairs",
+    "name":  "Stairs",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:oak_stairs",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:stairs"
+                               },
+                               {
+                                   "item_path_ends_with":  "_stairs"
+                               }
+                           ]
+               }
+}

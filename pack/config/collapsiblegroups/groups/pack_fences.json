@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_fences",
+    "name":  "Fences",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:oak_fence",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:fences"
+                               },
+                               {
+                                   "item_path_ends_with":  "_fence"
+                               }
+                           ]
+               }
+}

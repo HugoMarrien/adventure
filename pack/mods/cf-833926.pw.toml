@@ -1,0 +1,8 @@
+name = "KubeJS Ars Nouveau"
+filename = "kubejsarsnouveau-1.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5beedb785fc0a5f07ecff20645131d2cbf02d1c946a4ebb0657d9e2cbb8248cf"
+url = "https://edge.forgecdn.net/files/7181/937/kubejsarsnouveau-1.3.2.jar"

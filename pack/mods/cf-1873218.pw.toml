@@ -1,0 +1,12 @@
+name = "MineColonies: Fantasy Races & Raids"
+filename = "colonyraces-1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d1ba8d31fae22a80007d2f4a99a5cf631e0afaeb333676fb61d54ee77b544695"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10523663
+project-id = 1873218

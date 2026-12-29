@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_deco_dawn",
+    "name":  "Dawn of Time",
+    "enabled":  true,
+    "priority":  -30,
+    "icon":  "minecraft:bricks",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "namespace":  "dawnoftimebuilder"
+                               }
+                           ]
+               }
+}

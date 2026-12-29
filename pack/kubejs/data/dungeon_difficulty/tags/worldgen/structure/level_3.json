@@ -1,0 +1,232 @@
+{
+ "values": [
+  {
+   "id": "aether:silver_dungeon",
+   "required": false
+  },
+  {
+   "id": "alexscaves:abyssal_ruins",
+   "required": false
+  },
+  {
+   "id": "alexscaves:licowitch_tower",
+   "required": false
+  },
+  {
+   "id": "aquamirae:pirate_shelter",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:dragon_tower",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:kraken_ship",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:sandworm_nest",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:yeti_hideout",
+   "required": false
+  },
+  {
+   "id": "cataclysm:abandoned_spire",
+   "required": false
+  },
+  {
+   "id": "cataclysm:abandoned_village",
+   "required": false
+  },
+  {
+   "id": "cataclysm:desert_occupied_village",
+   "required": false
+  },
+  {
+   "id": "cataclysm:desert_temple",
+   "required": false
+  },
+  {
+   "id": "create_thaumaturgy:colossus_foundry",
+   "required": false
+  },
+  {
+   "id": "edo_japan:mini_fort",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:cursed_garden",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:stranghoul_den",
+   "required": false
+  },
+  {
+   "id": "explore_ruins_aether:small_hellfire_dungeon",
+   "required": false
+  },
+  {
+   "id": "faerithia:dragon_spine_fortress",
+   "required": false
+  },
+  {
+   "id": "faerithia:hags_hollow",
+   "required": false
+  },
+  {
+   "id": "faerithia:heartwood_grove",
+   "required": false
+  },
+  {
+   "id": "faerithia:shard_cathedral",
+   "required": false
+  },
+  {
+   "id": "faerithia:sky_sanctum",
+   "required": false
+  },
+  {
+   "id": "faerithia:sunken_temple",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:cloudbreaker",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:cursed_mansion",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:twin_keep",
+   "required": false
+  },
+  {
+   "id": "iceandfire:gorgon_temple",
+   "required": false
+  },
+  {
+   "id": "iceandfire:hydra_cave",
+   "required": false
+  },
+  {
+   "id": "iceandfire:mausoleum",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:ancient_stronghold",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:cloudy_temple",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:frostbitten_temple",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:mossy_temple",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:ruined_pyramid",
+   "required": false
+  },
+  {
+   "id": "minecraft:ancient_city",
+   "required": false
+  },
+  {
+   "id": "minecraft:monument",
+   "required": false
+  },
+  {
+   "id": "minecraft:stronghold",
+   "required": false
+  },
+  {
+   "id": "minecraft:trial_chambers",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:frostmaw_spawn",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:monastery",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:umvuthana_grove",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:wrought_chamber",
+   "required": false
+  },
+  {
+   "id": "notenoughtrials:vertical_trial_chambers",
+   "required": false
+  },
+  {
+   "id": "tf_dnv:dungeon_hedge",
+   "required": false
+  },
+  {
+   "id": "tfascension:gravewood_chapel",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:cell_maze",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:mite_fortress",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:sempiternal_sanctum_blue",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:sempiternal_sanctum_green",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:sempiternal_sanctum_purple",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:sempiternal_sanctum_red",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:sempiternal_sanctum_white",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:sempiternal_sanctum_yellow",
+   "required": false
+  },
+  {
+   "id": "twilightforest:labyrinth",
+   "required": false
+  },
+  {
+   "id": "twilightforest:lich_tower",
+   "required": false
+  },
+  {
+   "id": "twilightforest:medium_hollow_hill",
+   "required": false
+  },
+  {
+   "id": "underwater_village:dungeon",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "values": [
+  {
+   "id": "betterend:blossoming_spires",
+   "required": false
+  },
+  {
+   "id": "betterend:crystal_mountains",
+   "required": false
+  },
+  {
+   "id": "betterend:dragon_graveyards",
+   "required": false
+  },
+  {
+   "id": "betterend:dust_wastelands",
+   "required": false
+  },
+  {
+   "id": "betterend:flower_islets",
+   "required": false
+  },
+  {
+   "id": "betterend:ice_starfield",
+   "required": false
+  },
+  {
+   "id": "betterend:painted_mountains",
+   "required": false
+  },
+  {
+   "id": "betterend:sulphur_springs",
+   "required": false
+  },
+  {
+   "id": "betterend:umbra_valley",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_barrens",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+name = "Aquamirae & Nouveau"
+filename = "aquamirae-nouveau-0.1.4-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "54505052889e15f8ed84c5d171cc6f02d2a586533379c5d3cf8ee0ddc9cfda53"
+url = "https://edge.forgecdn.net/files/10212/459/aquamirae-nouveau-0.1.4-mc1.21.1-neoforge.jar"

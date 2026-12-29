@@ -1,0 +1,8 @@
+name = "S'nS Arsenal"
+filename = "snsarsenal-0.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "319aa4865160da9ce1dcbdcb0e4c4237bf0a8fc509d4bdac16f4ae32875d119b"
+url = "https://edge.forgecdn.net/files/10404/523/snsarsenal-0.2.2.jar"

@@ -1,0 +1,8 @@
+name = "BetterNether: New Dawn"
+filename = "BetterNether-21.0.36.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f57729231356913a2d60a4e181d845e529cfc4e37f932c101cb5a2e0066025d6"
+url = "https://cdn.modrinth.com/data/fxX3RlL5/versions/md82DfXx/BetterNether-21.0.36.jar"

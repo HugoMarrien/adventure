@@ -1,0 +1,18 @@
+#Limits apply on both ends. Increase client and server limits together for larger structures.
+[structures]
+	# Default: 128
+	# Range: 1 ~ 512
+	maxDimension = 128
+	# Default: 262144
+	# Range: 1 ~ 16777216
+	maxVolume = 262144
+	# Default: 65536
+	# Range: 1 ~ 1048576
+	maxBlocks = 65536
+	#Maximum compressed NBT size. Network replies are split into bounded chunks.
+	# Default: 2097152
+	# Range: 1024 ~ 8388608
+	maxCompressedBytes = 2097152
+	# Default: 32
+	# Range: 1 ~ 128
+	clientCacheEntries = 32

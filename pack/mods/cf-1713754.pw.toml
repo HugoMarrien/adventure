@@ -1,0 +1,12 @@
+name = "Polymorphic Delight"
+filename = "polymorphic_delight-1.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ce0939c82e34292dde56b9920d9b840c5cfae01c0a6f63d864869390e7d6cf73"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9920866
+project-id = 1713754

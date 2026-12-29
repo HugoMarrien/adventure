@@ -1,0 +1,8 @@
+name = "Olympus!"
+filename = "olympusmythology-neoforge-1.21.1-1.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "383a4d78e6482768dde4a50985a59fef499451c1f4259a3c51548243bf9bca03"
+url = "https://cdn.modrinth.com/data/27dey9Ta/versions/mAsIyPTw/olympusmythology-neoforge-1.21.1-1.1.4.jar"

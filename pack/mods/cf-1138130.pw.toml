@@ -1,0 +1,8 @@
+name = "Corpse x Curios API Compat"
+filename = "corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "0236bda4df5f57e708431278b355034f8f318492909809bd20945c393f5fc918"
+url = "https://cdn.modrinth.com/data/pJGcKPh1/versions/hTWoiitP/corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar"

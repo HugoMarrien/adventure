@@ -1,0 +1,8 @@
+name = "Epic Fight FPS Optimizer"
+filename = "EpicFight-FPS-Optimizer-1.21.1-NeoForge-v1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c9d1e045cb6cb29d3601c22493b8abbcf25c85450825e401bff5611e4f9baa7c"
+url = "https://edge.forgecdn.net/files/8876/879/EpicFight-FPS-Optimizer-1.21.1-NeoForge-v1.0.3.jar"

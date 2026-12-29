@@ -1,0 +1,24 @@
+{
+ "values": [
+  {
+   "id": "biomeswevegone:howling_peaks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:shattered_glacier",
+   "required": false
+  },
+  {
+   "id": "minecraft:frozen_peaks",
+   "required": false
+  },
+  {
+   "id": "minecraft:jagged_peaks",
+   "required": false
+  },
+  {
+   "id": "minecraft:snowy_slopes",
+   "required": false
+  }
+ ]
+}

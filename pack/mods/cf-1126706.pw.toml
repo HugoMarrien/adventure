@@ -1,0 +1,8 @@
+name = "Not Enough Trials"
+filename = "NotEnoughTrials-1.21-v7.1-Neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7fdb3194aec7221f9d377485f3bc3236bff91f081bf736444cc711ce0b779ae2"
+url = "https://cdn.modrinth.com/data/1W5PhsYU/versions/YXrXQ5N9/NotEnoughTrials-1.21-v7.1-Neoforge.jar"

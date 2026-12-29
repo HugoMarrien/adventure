@@ -1,0 +1,8 @@
+name = "Pathfinding Edition For MineColonies -  MineColonies Worker Behavior Optimization"
+filename = "colonypathingedition-1.21.1-1.0.5-fix-7.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b0a19fded21c9201ac89233df5a62cefd8f50bca556b8f939e3232e13a5642fd"
+url = "https://cdn.modrinth.com/data/UFGyxCZm/versions/iPZFlJ3o/colonypathingedition-1.21.1-1.0.5-fix-7.2.jar"

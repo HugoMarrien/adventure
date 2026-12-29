@@ -1,0 +1,8 @@
+name = "Create Aeronautics x Curios API Compat"
+filename = "createaeronauticscurios-neoforge-1.21.1-2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9d8e112ec7d8d90fff211d9e182f12bae3ab097e3de377301fbd0f94694c1b45"
+url = "https://edge.forgecdn.net/files/10353/413/createaeronauticscurios-neoforge-1.21.1-2.4.jar"

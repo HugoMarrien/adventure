@@ -1,0 +1,8 @@
+name = "Thaumic Twilight"
+filename = "thaumictwilight-0.6.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e9fd2e5c6a602d0401518f3aa2243682995b42e091a88907e2970ef56039e87c"
+url = "https://edge.forgecdn.net/files/10309/752/thaumictwilight-0.6.2-neoforge-1.21.1.jar"

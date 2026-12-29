@@ -1,0 +1,8 @@
+name = "Aether Addon: Treasure Reforging"
+filename = "aether_treasure_reforging-1.21.1-1.0.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "025ed8a3f22ec50e112e9a2d422f7d25394b313949f78cb535290345217c0533"
+url = "https://edge.forgecdn.net/files/6040/710/aether_treasure_reforging-1.21.1-1.0.1-neoforge.jar"

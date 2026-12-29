@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  I",
+    " s ",
+    "s  "
+  ],
+  "key": {
+    "s": {
+      "item": "minecraft:stick"
+    },
+    "I": {
+      "item": "battle_arts:golden_taijian"
+    }
+  },
+  "result": {
+    "id": "battle_arts:golden_guandao",
+    "count": 1
+  }
+}

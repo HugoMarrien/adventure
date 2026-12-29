@@ -1,0 +1,20 @@
+{
+    "schema_version":  1,
+    "id":  "pack_ancient_tomes",
+    "name":  "Ancient Tomes and Quills",
+    "enabled":  true,
+    "priority":  30,
+    "icon":  "quark:ancient_tome",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "id":  "quark:ancient_tome"
+                               },
+                               {
+                                   "type":  "item",
+                                   "id":  "quark:pathfinders_quill"
+                               }
+                           ]
+               }
+}

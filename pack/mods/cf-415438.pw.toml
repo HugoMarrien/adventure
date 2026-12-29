@@ -1,0 +1,8 @@
+name = "Croptopia"
+filename = "croptopia-neoforge-1.21.1-4.2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6bbca7da92548a727abd29bc04fbd659dff87718ae24a1558d8ae83f654c6574"
+url = "https://edge.forgecdn.net/files/7958/876/croptopia-neoforge-1.21.1-4.2.4.jar"

@@ -1,0 +1,8 @@
+name = "Create: Design n' Decor - Aeronautics Compat"
+filename = "dnd_aero_compat-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "694e2386456fb1e9615aaf889425ade17821cc51b786630b10e47b48c1150419"
+url = "https://cdn.modrinth.com/data/KhnOEVjA/versions/ueEhANHz/dnd_aero_compat-1.1.1.jar"

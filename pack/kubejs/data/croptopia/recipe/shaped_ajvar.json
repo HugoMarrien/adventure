@@ -1,0 +1,33 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl"
+  },
+  "recipe_book_tab": "meals",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "croptopia:pepper"
+    },
+    {
+      "item": "croptopia:olive_oil"
+    },
+    {
+      "item": "expandeddelight:salt"
+    },
+    {
+      "tag": "croptopiadelight:bellpepper"
+    },
+    {
+      "tag": "croptopiadelight:eggplant"
+    },
+    {
+      "tag": "croptopiadelight:garlic"
+    }
+  ],
+  "result": {
+    "id": "croptopia:ajvar",
+    "count": 1
+  }
+}

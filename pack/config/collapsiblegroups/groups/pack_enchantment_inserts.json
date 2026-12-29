@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_enchantment_inserts",
+    "name":  "Enchantment Inserts",
+    "enabled":  true,
+    "priority":  30,
+    "icon":  "voidinspire:enchantment_insert",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "id":  "voidinspire:enchantment_insert"
+                               }
+                           ]
+               }
+}

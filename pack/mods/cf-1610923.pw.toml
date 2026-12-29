@@ -1,0 +1,8 @@
+name = "Minecolonies: Epicfied (Epic Colonies)"
+filename = "EpicColonies-NeoForge-1.21.1-EFM-21.16.4-21.3.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "8400baed4d7f20560c60c99dde5ab7a26c8ca706d4cb8d6f038773d86469318d"
+url = "https://edge.forgecdn.net/files/10213/953/EpicColonies-NeoForge-1.21.1-EFM-21.16.4-21.3.1.jar"

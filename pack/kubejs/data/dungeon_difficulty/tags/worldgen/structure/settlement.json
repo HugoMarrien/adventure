@@ -1,0 +1,253 @@
+{
+ "values": [
+  "#minecraft:village",
+  {
+   "id": "aether_villages:olympic_citadel",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:german_farm",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:german_town",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:lone_german_farmer",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:lone_german_house",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:lone_school",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:mayan_village",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:roman_house",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:windmill",
+   "required": false
+  },
+  {
+   "id": "beautify:botanist_house_desert",
+   "required": false
+  },
+  {
+   "id": "beautify:botanist_house_plains",
+   "required": false
+  },
+  {
+   "id": "beautify:botanist_house_savanna",
+   "required": false
+  },
+  {
+   "id": "beautify:botanist_house_snowy",
+   "required": false
+  },
+  {
+   "id": "beautify:botanist_house_taiga",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:prairie_house",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:village/forgotten",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:village/pumpkin_patch",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:village/red_rock",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:village/salem",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:village/skyris",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:village/swamp",
+   "required": false
+  },
+  {
+   "id": "chinese:apothecary_house",
+   "required": false
+  },
+  {
+   "id": "chinese:chinese_ricefarm",
+   "required": false
+  },
+  {
+   "id": "chinese:small_house",
+   "required": false
+  },
+  {
+   "id": "chinese:tulou",
+   "required": false
+  },
+  {
+   "id": "create_sky_village:highwind_village",
+   "required": false
+  },
+  {
+   "id": "create_sky_village:skyvillage",
+   "required": false
+  },
+  {
+   "id": "edo_japan:samurai_house",
+   "required": false
+  },
+  {
+   "id": "faerithia:ash_village",
+   "required": false
+  },
+  {
+   "id": "faerithia:merfolk_village",
+   "required": false
+  },
+  {
+   "id": "faerithia:mushroom_village",
+   "required": false
+  },
+  {
+   "id": "faerithia:treehouse_village",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:frozen_igloo",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:lighthouse",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:palm_haven",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:shell_house",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:sultans_bazaar",
+   "required": false
+  },
+  {
+   "id": "joshie:village_ocean",
+   "required": false
+  },
+  {
+   "id": "minecolonies:asian_colony",
+   "required": false
+  },
+  {
+   "id": "minecolonies:caledonia_colony",
+   "required": false
+  },
+  {
+   "id": "minecolonies:colonial_colony",
+   "required": false
+  },
+  {
+   "id": "minecolonies:desertoasis_colony",
+   "required": false
+  },
+  {
+   "id": "minecolonies:incan_colony",
+   "required": false
+  },
+  {
+   "id": "minecolonies:lostmesacity_colony",
+   "required": false
+  },
+  {
+   "id": "minecolonies:medieval_birch_colony",
+   "required": false
+  },
+  {
+   "id": "minecolonies:medieval_dark_oak_colony",
+   "required": false
+  },
+  {
+   "id": "minecolonies:medieval_oak_colony",
+   "required": false
+  },
+  {
+   "id": "minecolonies:medieval_spruce_colony",
+   "required": false
+  },
+  {
+   "id": "minecolonies:shire_colony",
+   "required": false
+  },
+  {
+   "id": "minecraft:village_desert",
+   "required": false
+  },
+  {
+   "id": "minecraft:village_plains",
+   "required": false
+  },
+  {
+   "id": "minecraft:village_savanna",
+   "required": false
+  },
+  {
+   "id": "minecraft:village_snowy",
+   "required": false
+  },
+  {
+   "id": "minecraft:village_taiga",
+   "required": false
+  },
+  {
+   "id": "tf_dnv:twilight_village",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:bee_house",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:bumbling_beepartments",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:dance_floor",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:gazebuzz_cluster",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:honey_slime_ranch",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:honitel",
+   "required": false
+  },
+  {
+   "id": "underground_villages:underground_village",
+   "required": false
+  }
+ ]
+}

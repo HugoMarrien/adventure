@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  I",
+    " s ",
+    "s  "
+  ],
+  "key": {
+    "s": {
+      "item": "minecraft:stick"
+    },
+    "I": {
+      "item": "epicfight:iron_tachi"
+    }
+  },
+  "result": {
+    "id": "battle_arts:iron_naginata",
+    "count": 1
+  }
+}

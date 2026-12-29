@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "betternether:nether_jungle",
+   "required": false
+  },
+  {
+   "id": "betternether:nether_swampland",
+   "required": false
+  },
+  {
+   "id": "betternether:nether_swampland_terraces",
+   "required": false
+  },
+  {
+   "id": "betternether:old_swampland",
+   "required": false
+  }
+ ]
+}

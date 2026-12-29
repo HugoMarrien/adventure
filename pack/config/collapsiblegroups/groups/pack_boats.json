@@ -1,0 +1,22 @@
+{
+    "schema_version":  1,
+    "id":  "pack_boats",
+    "name":  "Boats",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:oak_boat",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:boats"
+                               },
+                               {
+                                   "item_path_ends_with":  "_boat"
+                               },
+                               {
+                                   "item_path_ends_with":  "_raft"
+                               }
+                           ]
+               }
+}

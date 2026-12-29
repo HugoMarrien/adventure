@@ -1,0 +1,8 @@
+name = "Create Additions - Sable Compat"
+filename = "sable_createaddition_compat-0.1.13.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "67f1d87010c41b06dc280437b82dc7da85ffba03fa7d602b582565097be2259c"
+url = "https://cdn.modrinth.com/data/5njdnAZ8/versions/x7OaOLDX/sable_createaddition_compat-0.1.13.jar"

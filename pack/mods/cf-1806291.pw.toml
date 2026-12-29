@@ -1,0 +1,8 @@
+name = "Lazy Cat"
+filename = "lazycat-1.4.5-NeoForge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "17ea8974d07f455969a91ddd5ec180ca536d2b3aefd1ea07c9bcc70df1f0c378"
+url = "https://cdn.modrinth.com/data/EXgu3Zk0/versions/vvx2vXhn/lazycat-1.4.5-NeoForge-1.21.1.jar"

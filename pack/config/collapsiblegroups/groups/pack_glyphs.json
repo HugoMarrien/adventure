@@ -1,0 +1,15 @@
+{
+    "schema_version":  1,
+    "id":  "pack_glyphs",
+    "name":  "Ars Nouveau Glyphs",
+    "enabled":  true,
+    "priority":  20,
+    "icon":  "ars_nouveau:novice_spell_book",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_starts_with":  "glyph_"
+                               }
+                           ]
+               }
+}

@@ -1,0 +1,12 @@
+name = "Create: Oh The Biomes We've Gone Compat"
+filename = "create-otbwg-compat-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "aa10666f2f0812d8af419ce60f80f8cf2629f065cb07bdfd15443d168471997c"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 6645097
+project-id = 1285600

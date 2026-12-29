@@ -1,0 +1,8 @@
+name = "Archie's Dinosaurs"
+filename = "ec_ad-neoforge-1.21.1-1.0.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e5b5f9ba69e9b2377c7f06d2bfae7d7df15ff295a9ddf8b49f87da610e8d9586"
+url = "https://cdn.modrinth.com/data/RQU6eQq9/versions/KRv9a1y2/ec_ad-neoforge-1.21.1-1.0.10.jar"

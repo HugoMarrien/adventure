@@ -1,0 +1,8 @@
+name = "Create: Hostile Skies"
+filename = "hostile_skies-0.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6bb4d1a95feac31e199e8f93f4fc2c8868afec9feab02017415c732204d2c266"
+url = "https://cdn.modrinth.com/data/78hqRjWm/versions/4ksgKq8K/hostile_skies-0.3.0.jar"

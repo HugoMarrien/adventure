@@ -1,0 +1,8 @@
+name = "Almost Unified"
+filename = "almostunified-neoforge-1.21.1-1.5.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "dde5092445b2e1b93cd700036aa7fd81679b4157d4a661006ae96514cd8e2988"
+url = "https://cdn.modrinth.com/data/sdaSaQEz/versions/SVYZZ9Ia/almostunified-neoforge-1.21.1-1.5.1.jar"

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:book" },
+    { "item": "minecraft:nether_star" }
+  ],
+  "result": {
+    "id": "epicfight:skillbook",
+    "count": 1,
+    "components": { "epicfight:skill": "epicfightx:combat_mastery_i" }
+  }
+}

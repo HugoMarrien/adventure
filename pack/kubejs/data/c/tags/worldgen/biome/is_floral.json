@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:jacaranda_glade",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:lavender_field",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowblossom_grove",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:rose_fields",
+   "required": false
+  }
+ ]
+}

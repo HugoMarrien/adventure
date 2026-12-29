@@ -1,0 +1,8 @@
+name = "Ars Artillery"
+filename = "Ars Artillery 1.21.1-1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d2d915c83e09ac415963f494416de75caec4856df8e03c45b58a6f22cceecac6"
+url = "https://cdn.modrinth.com/data/65NbZTp2/versions/oIIBEnSK/Ars%20Artillery%201.21.1-1.1.jar"

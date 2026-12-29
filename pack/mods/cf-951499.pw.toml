@@ -1,0 +1,8 @@
+name = "Fast Async World Save[Forge/Neo/Fabric]"
+filename = "fastasyncworldsave-1.21.1-2.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c4e97ef52f7988a6350d19a60d1b99691ba9bcd033ef142b8038af91c24b4f56"
+url = "https://edge.forgecdn.net/files/10220/664/fastasyncworldsave-1.21.1-2.7.jar"

@@ -1,0 +1,12 @@
+name = "Farmer's O' Plenty (Farmer's Delight x Biome's O' Plenty Compat)"
+filename = "farmersoplenty-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "2c8c7946c582a82ffab25bbb67385d15864093aaf5958f430398ce339f26d54c"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9173642
+project-id = 1744742

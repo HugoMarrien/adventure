@@ -1,0 +1,8 @@
+name = "Create: Chimneys"
+filename = "create_chimneys-1.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "03e9af361f7060890dbc06b4870726ecb16906f67b0b1e789f3c93cea8029b5d"
+url = "https://edge.forgecdn.net/files/6948/669/create_chimneys-1.4.1.jar"

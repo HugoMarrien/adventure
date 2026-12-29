@@ -1,0 +1,37 @@
+{
+    "schema_version":  1,
+    "id":  "pack_spawn_eggs",
+    "name":  "Spawn Eggs",
+    "enabled":  true,
+    "priority":  30,
+    "icon":  "minecraft:creeper_spawn_egg",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_contains":  "spawn_egg"
+                               },
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "minecolonies"
+                                               },
+                                               {
+                                                   "item_path_ends_with":  "egg"
+                                               }
+                                           ]
+                               },
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "ars_nouveau"
+                                               },
+                                               {
+                                                   "item_path_ends_with":  "_se"
+                                               }
+                                           ]
+                               }
+                           ]
+               }
+}

@@ -1,0 +1,5641 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "tameables"
+	group: "14582732BB21732D"
+	icon: {
+		id: "minecraft:lead"
+	}
+	id: "1EEB7F9082E8511B"
+	images: [
+		{
+			id: "3CD1D7989BF2A5F1"
+			x: 1.5d
+			y: 0.0d
+			width: 4.0d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "30F0349131B94626"
+			x: 2.56d
+			y: 5.0d
+			width: 6.12d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "30356A875FED9C7B"
+			x: 10.850000000000001d
+			y: 0.0d
+			width: 6.460000000000001d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "3E3EC4321F87BFDF"
+			x: 19.68d
+			y: 0.0d
+			width: 6.12d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "1DE739226D385AC1"
+			x: 28.34d
+			y: 0.0d
+			width: 5.44d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "381E2E6B753FBF49"
+			x: 27.62d
+			y: 15.5d
+			width: 4.0d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "1A741B5487D8213D"
+			x: 39.21000000000001d
+			y: 0.0d
+			width: 9.180000000000001d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "3686878A06F1FE18"
+			x: 38.36000000000001d
+			y: 12.5d
+			width: 7.48d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "3E94E35017E3EBD0"
+			x: 47.800000000000004d
+			y: 0.0d
+			width: 4.0d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "122B67D405AEF5B0"
+			x: 50.220000000000006d
+			y: 8.0d
+			width: 8.84d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "136F64438CF72897"
+			x: 49.03d
+			y: 14.5d
+			width: 6.460000000000001d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "15BB71D97D4ACD20"
+			x: 59.800000000000004d
+			y: 0.0d
+			width: 4.0d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "1A4CBC1594B55C58"
+			x: 59.84d
+			y: 5.0d
+			width: 4.08d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "183ECF6937F84ECA"
+			x: 62.220000000000006d
+			y: 13.0d
+			width: 8.84d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "387821186F01AAB3"
+			x: 60.18000000000001d
+			y: 18.0d
+			width: 4.760000000000001d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+	]
+	order_index: 6
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "12944BD2A190502A"
+			x: 0.0d
+			y: 2.25d
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1DC937261656693A"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:lead"
+					}
+				}
+				{
+					id: "14732BEBF0A1E485"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:hay_block"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "10BE39147CE479A8"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "36F6E413FBD00A18"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:bone"
+					}
+					count: 8
+				}
+				{
+					id: "3C19F2B57FDFCC87"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cod"
+					}
+					count: 8
+				}
+				{
+					id: "1A4F2A441D5A66EE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:name_tag"
+					}
+				}
+			]
+		}
+		{
+			id: "188B2756CDDB4C70"
+			x: 1.5d
+			y: 1.5d
+			dependencies: [
+				"12944BD2A190502A"
+			]
+			tasks: [
+				{
+					id: "19BE9B1047797DB8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "11D928B4F30FC07C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "382C4E5762E43280"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "3EB3EB519D3FE4EF"
+			x: 3.0d
+			y: 1.5d
+			dependencies: [
+				"188B2756CDDB4C70"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3D68CB3B064E4A5A"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "ascensionpets:pet_core_1"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "13CB497594F733E7"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "119BDEE044E2D8C8"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "3F42C87312D9AD9D"
+			x: 1.5d
+			y: 3.0d
+			dependencies: [
+				"12944BD2A190502A"
+			]
+			tasks: [
+				{
+					id: "32BCFC9E46F329EE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:name_tag"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3899AA1ABED1C8FA"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "1DE5E1929EAADDDF"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:string"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3C5257F21DD2A5CD"
+			x: 0.0d
+			y: 9.5d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:cod"
+			}
+			tasks: [
+				{
+					id: "33DFDB7D1591E588"
+					icon: {
+						id: "minecraft:cat_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_minecraft__cat"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1DABDDD0DBF19A27"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "113A998C40AE5A0A"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cod"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "361AEF16446580A5"
+			x: 1.5d
+			y: 6.5d
+			dependencies: [
+				"3C5257F21DD2A5CD"
+			]
+			tasks: [
+				{
+					id: "173EE67913CF9900"
+					icon: {
+						id: "minecraft:wolf_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_minecraft__wolf"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1C8410725629E3BB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B214B49ED6780F6"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "31BDB69F4A1E7F3D"
+			x: 1.5d
+			y: 8.0d
+			dependencies: [
+				"3C5257F21DD2A5CD"
+			]
+			tasks: [
+				{
+					id: "122ADA5A7703BBEE"
+					icon: {
+						id: "minecraft:parrot_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_minecraft__parrot"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "190FD071F00E6CBE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14A0BAAE6B2600BA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:wheat_seeds"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "39361D33CD39DF3A"
+			x: 1.5d
+			y: 10.25d
+			dependencies: [
+				"3C5257F21DD2A5CD"
+			]
+			tasks: [
+				{
+					id: "36AE775DF6D4589A"
+					icon: {
+						id: "minecraft:horse_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_minecraft__horse"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3E308E85F6B66F41"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "369968846D3AB63D"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:saddle"
+					}
+				}
+				{
+					id: "35357911D6F368DE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_carrot"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "303EA403130B04E3"
+			x: 3.0d
+			y: 9.5d
+			dependencies: [
+				"39361D33CD39DF3A"
+			]
+			tasks: [
+				{
+					id: "1E44986AE2C08A44"
+					icon: {
+						id: "minecraft:donkey_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_minecraft__donkey"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3F7454F59055D012"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1C337709CAD8015F"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:chest"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1CFCBD2795D20D9F"
+			x: 4.5d
+			y: 9.5d
+			dependencies: [
+				"303EA403130B04E3"
+			]
+			tasks: [
+				{
+					id: "13E367B80D82B1FE"
+					icon: {
+						id: "minecraft:mule_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_minecraft__mule"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "159EC4A7D7DE9C0F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "19008E376E5FA1AE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_carrot"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "3260041FC851D3C5"
+			x: 3.0d
+			y: 11.0d
+			dependencies: [
+				"39361D33CD39DF3A"
+			]
+			tasks: [
+				{
+					id: "1586B66537FAC6F9"
+					icon: {
+						id: "minecraft:llama_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_minecraft__llama"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "137543142E839FF8"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1460E41697094B6A"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:hay_block"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1D3A35B9DA0F12A7"
+			x: 1.5d
+			y: 12.5d
+			dependencies: [
+				"3C5257F21DD2A5CD"
+			]
+			tasks: [
+				{
+					id: "1D39AC7034ED36F8"
+					icon: {
+						id: "naturalist:rat_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__rat"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "369986CE8FF1AC23"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10EEC57704E1014D"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:bread"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "1EBC302FB8431BFF"
+			x: 8.120000000000001d
+			y: 6.75d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:sweet_berries"
+			}
+			tasks: [
+				{
+					id: "3AA365AA94F945FC"
+					icon: {
+						id: "naturalist:hedgehog_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__hedgehog"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3ECB0FEFCD14D420"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3F916C8D18B2D04B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:sweet_berries"
+					}
+					count: 12
+				}
+			]
+		}
+		{
+			id: "16A6C177A0563518"
+			x: 9.620000000000001d
+			y: 1.5d
+			dependencies: [
+				"1EBC302FB8431BFF"
+			]
+			tasks: [
+				{
+					id: "141B8BA774D556D0"
+					icon: {
+						id: "naturalist:bird_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__bird"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "306F2E53A3608568"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C074B33EF6DE0E2"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:wheat_seeds"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1EE9571BAF0A4C6D"
+			x: 11.120000000000001d
+			y: 1.5d
+			dependencies: [
+				"16A6C177A0563518"
+			]
+			tasks: [
+				{
+					id: "11F256E0F55B32E8"
+					icon: {
+						id: "alexsmobs:spawn_egg_crow"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__crow"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "112313988866DA57"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1FEBE265AB284DC0"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:pumpkin_seeds"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "33A65BC9043AD5A3"
+			x: 9.620000000000001d
+			y: 3.0d
+			dependencies: [
+				"1EBC302FB8431BFF"
+			]
+			tasks: [
+				{
+					id: "3ECB4134EC9D8F87"
+					icon: {
+						id: "alexsmobs:spawn_egg_raccoon"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__raccoon"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3FCF2EEFDF85FFE2"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "11842652EB0D7B61"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:egg"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "34D2A60FAA6DBF9A"
+			x: 9.620000000000001d
+			y: 4.5d
+			dependencies: [
+				"1EBC302FB8431BFF"
+			]
+			tasks: [
+				{
+					id: "128118F351C0A727"
+					icon: {
+						id: "alexsmobs:spawn_egg_sugar_glider"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__sugar_glider"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3B2C38E0B5BF540B"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "3CA2B1CF03CA8856"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:honeycomb"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "3C84AE8317FB19EC"
+			x: 9.620000000000001d
+			y: 6.0d
+			dependencies: [
+				"1EBC302FB8431BFF"
+			]
+			tasks: [
+				{
+					id: "1CFD18F465B25EC4"
+					icon: {
+						id: "quark:shiba_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_quark__shiba"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "19622E1D0AD8FA7F"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1B058AA3CD84FC65"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:bone"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3B437493BC6B2AB9"
+			x: 9.620000000000001d
+			y: 8.25d
+			dependencies: [
+				"1EBC302FB8431BFF"
+			]
+			tasks: [
+				{
+					id: "35796637EFCC9B3E"
+					icon: {
+						id: "naturalist:deer_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__deer"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "371C606747F4B6B5"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "354C71F7B6FF7433"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:apple"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "11403CFC5A9E0328"
+			x: 11.120000000000001d
+			y: 8.25d
+			dependencies: [
+				"3B437493BC6B2AB9"
+			]
+			tasks: [
+				{
+					id: "38F4EF5EAF0CD395"
+					icon: {
+						id: "naturalist:bear_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__bear"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1B4A78DED41CBC38"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1FAB04846C3BE800"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:honeycomb"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "10AD0CB247D426D9"
+			x: 12.620000000000001d
+			y: 7.5d
+			dependencies: [
+				"11403CFC5A9E0328"
+			]
+			tasks: [
+				{
+					id: "349035280297BF1F"
+					icon: {
+						id: "naturalist:black_bear_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__black_bear"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "34176F4F4FE34612"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "12B56AFBF57407FC"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:sweet_berries"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "346891629BD6862C"
+			x: 9.620000000000001d
+			y: 10.5d
+			dependencies: [
+				"1EBC302FB8431BFF"
+			]
+			tasks: [
+				{
+					id: "101018D77759327D"
+					icon: {
+						id: "naturalist:snake_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__snake"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3F58D13339C79C89"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "152F943E6DF5F783"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:spider_eye"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1D929BAA488D31F1"
+			x: 11.120000000000001d
+			y: 10.5d
+			dependencies: [
+				"346891629BD6862C"
+			]
+			tasks: [
+				{
+					id: "11E39ED2B33BFB7F"
+					icon: {
+						id: "naturalist:lizard_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__lizard"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "14AD2E17B80CD7AD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1081C9AB0A74CECC"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:spider_eye"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "3AC5B3198E8BB4EC"
+			x: 11.120000000000001d
+			y: 6.0d
+			dependencies: [
+				"3C84AE8317FB19EC"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "178C45B4519F154F"
+					icon: {
+						id: "alexsmobs:spawn_egg_bald_eagle"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "alexsmobs:bald_eagle"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "1D80AEF9D5B9F817"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1C219519D5CD8CF1"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:leather"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "3C4997B45FB8414D"
+			x: 12.620000000000001d
+			y: 6.0d
+			dependencies: [
+				"3AC5B3198E8BB4EC"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "14A49CB7BDFA68D0"
+					icon: {
+						id: "alexsmobs:spawn_egg_bald_eagle"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__bald_eagle"
+					]
+				}
+				{
+					id: "13B923F8AA97CC00"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexsmobs:falconry_glove"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "14AC2F70A1C6C7EF"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3AA9F14C49DCF4FC"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "37B5FF9DD7C97ECA"
+			x: 12.620000000000001d
+			y: 9.0d
+			dependencies: [
+				"11403CFC5A9E0328"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "39804A97E9EEEE2B"
+					icon: {
+						id: "fangs_n_claws:owlbear_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "fangs_n_claws:owlbear"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "132FB3C02B2156F3"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1A00C0428807B0A2"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "15B32BC3F421A690"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:salmon"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "17EC439ECB39BE85"
+			x: 14.120000000000001d
+			y: 9.0d
+			dependencies: [
+				"37B5FF9DD7C97ECA"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1C4B44E17F24EFC1"
+					type: "custom"
+					tags: [
+						"own_fangs_n_claws__baby_owlbear"
+					]
+					icon: {
+						id: "minecraft:lead"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1B4D14EF25A27A6B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1F1622CDA22AFA60"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "fangs_n_claws:heavy_claw"
+					}
+					count: 3
+				}
+				{
+					id: "15A94C9C9FB50CD8"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "1E9EE77CE31E6E30"
+			x: 11.120000000000001d
+			y: 12.0d
+			dependencies: [
+				"3ACEA75E2FC6D64B"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "1994AA09DF07F2D2"
+					icon: {
+						id: "fangs_n_claws:wild_wolf_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "fangs_n_claws:wild_wolf"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "33CA6A773025204C"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "105841B18BB09B55"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cooked_beef"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "3FD089279D4B8157"
+			x: 12.620000000000001d
+			y: 12.0d
+			dependencies: [
+				"1E9EE77CE31E6E30"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3AE81EA80E1574A7"
+					type: "custom"
+					tags: [
+						"own_fangs_n_claws__baby_wild_wolf"
+					]
+					icon: {
+						id: "minecraft:lead"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "39594CB2CFDBE883"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1B06436194DFFDFC"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "3ACEA75E2FC6D64B"
+			x: 9.620000000000001d
+			y: 12.0d
+			dependencies: [
+				"1EBC302FB8431BFF"
+			]
+			tasks: [
+				{
+					id: "12D6F5C83BB515BA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:bone"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "1D8740E9D4E6F034"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "38CFAE18A8510FCD"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:shield"
+					}
+				}
+			]
+		}
+		{
+			id: "1167D3DC3A487661"
+			x: 17.12d
+			y: 6.0d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:golden_carrot"
+			}
+			tasks: [
+				{
+					id: "1CFA3527EB2A2D19"
+					icon: {
+						id: "naturalist:zebra_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__zebra"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3A2683DF8C306232"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "191A43B4AD2CB2EA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_carrot"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1A41A554F565BFB6"
+			x: 18.62d
+			y: 1.5d
+			dependencies: [
+				"1167D3DC3A487661"
+			]
+			tasks: [
+				{
+					id: "3510BA770CE3E593"
+					icon: {
+						id: "alexsmobs:spawn_egg_kangaroo"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__kangaroo"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1BDA5512AC1331C9"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "34EB9CF3909B01C5"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:carrot"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3EA01F7E3E65DF54"
+			x: 18.62d
+			y: 3.0d
+			dependencies: [
+				"1167D3DC3A487661"
+			]
+			tasks: [
+				{
+					id: "312EB3A115ED29A8"
+					icon: {
+						id: "naturalist:ostrich_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__ostrich"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1ABE0D9B25988A1F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1AD9DA71150A2AEF"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:saddle"
+					}
+				}
+			]
+		}
+		{
+			id: "3FECD5A22333ACEE"
+			x: 18.62d
+			y: 4.5d
+			dependencies: [
+				"1167D3DC3A487661"
+			]
+			tasks: [
+				{
+					id: "3256FCE527BF0BA0"
+					icon: {
+						id: "naturalist:giraffe_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__giraffe"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "13B8599E25F4E706"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1B963900B775704C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:apple"
+					}
+					count: 10
+				}
+			]
+		}
+		{
+			id: "1BE22CC23C180E40"
+			x: 18.62d
+			y: 6.0d
+			dependencies: [
+				"1167D3DC3A487661"
+			]
+			tasks: [
+				{
+					id: "3174ABDAFC19D1F0"
+					icon: {
+						id: "naturalist:elephant_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__elephant"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "336B0CF2A16D3BB4"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "160028782CCFB3FD"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:melon_slice"
+					}
+					count: 24
+				}
+			]
+		}
+		{
+			id: "1B1BFD187D68136D"
+			x: 18.62d
+			y: 7.5d
+			dependencies: [
+				"1167D3DC3A487661"
+			]
+			tasks: [
+				{
+					id: "3ED20466B2A5684A"
+					icon: {
+						id: "naturalist:lion_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__lion"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3B6FE864E5EB3DC1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "15B99AB552659CCB"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cooked_beef"
+					}
+					count: 12
+				}
+			]
+		}
+		{
+			id: "333CA29D53952E3E"
+			x: 18.62d
+			y: 10.5d
+			dependencies: [
+				"1167D3DC3A487661"
+			]
+			tasks: [
+				{
+					id: "11777D505AA30963"
+					icon: {
+						id: "naturalist:meerkat_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__meerkat"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3052CB2D1515787D"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "31BA1E3B21D5DB82"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "naturalist:grub"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "188CE3B09CF53290"
+			x: 20.12d
+			y: 7.5d
+			dependencies: [
+				"1B1BFD187D68136D"
+			]
+			tasks: [
+				{
+					id: "318F25F693D4C8FE"
+					icon: {
+						id: "naturalist:vulture_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__vulture"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3DB95072C112FD8F"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "114241874D5FFA84"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:rotten_flesh"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1F5C71BC4D5B8F0F"
+			x: 20.12d
+			y: 9.0d
+			dependencies: [
+				"333CA29D53952E3E"
+			]
+			tasks: [
+				{
+					id: "1349240D90BC1187"
+					icon: {
+						id: "naturalist:tortoise_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__tortoise"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3E7AAAD8ACA8467B"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "3B05462283262D98"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:sugar_cane"
+					}
+					count: 12
+				}
+			]
+		}
+		{
+			id: "33867F9B7AF5E816"
+			x: 20.12d
+			y: 10.5d
+			dependencies: [
+				"333CA29D53952E3E"
+			]
+			tasks: [
+				{
+					id: "3CB63F1B5257D7D3"
+					icon: {
+						id: "moremonstersanimals:fennec_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_moremonstersanimals__fennec"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "378F97CA83F6D0E0"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "1813E048F0DD5BC7"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:sweet_berries"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3BD9C04A154CA843"
+			x: 20.12d
+			y: 12.0d
+			dependencies: [
+				"333CA29D53952E3E"
+			]
+			tasks: [
+				{
+					id: "1A1CBAD4284631AF"
+					icon: {
+						id: "hedges_bestiary:goph_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_hedges_bestiary__goph"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "13BD630FD9E545AD"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "3BD3D6CF112DC6E2"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hedges_bestiary:plain_treat"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "30E11029F902D640"
+			x: 21.62d
+			y: 7.5d
+			dependencies: [
+				"188CE3B09CF53290"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "3DB5393AF2361B24"
+					icon: {
+						id: "fangs_n_claws:hyena_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "fangs_n_claws:hyena"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "3152CCA24685313A"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "383BFFEDFE934A6D"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:rotten_flesh"
+					}
+					count: 12
+				}
+			]
+		}
+		{
+			id: "3DF46B1E9F3F50A3"
+			x: 23.12d
+			y: 7.5d
+			dependencies: [
+				"30E11029F902D640"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1F051C9B2A8F5605"
+					type: "custom"
+					tags: [
+						"own_fangs_n_claws__baby_hyena"
+					]
+					icon: {
+						id: "minecraft:lead"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "18A09DE5A281CD2C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "13427872B85E6CB4"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "3C05D1FAB010F336"
+			x: 20.12d
+			y: 4.5d
+			dependencies: [
+				"3FECD5A22333ACEE"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "33D0BDA2A666B572"
+					type: "structure"
+					structure: "hedges_bestiary:dawn_dove_nest"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "305F0ED2B93AD5F3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "30B4ED9D0DDD247C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hedges_bestiary:seasoned_treat"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "39974FF45D11160C"
+			x: 21.62d
+			y: 4.5d
+			dependencies: [
+				"3C05D1FAB010F336"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3C597D6D9380FF66"
+					icon: {
+						id: "hedges_bestiary:dawn_dove_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_hedges_bestiary__dawn_dove"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1C4E05B16970BFAC"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "146CDA4FA4C7457C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hedges_bestiary:hearty_treat"
+					}
+					count: 3
+				}
+				{
+					id: "34EE3BDA079650A9"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "1D50093CFA2A96FF"
+			x: 21.62d
+			y: 12.0d
+			dependencies: [
+				"3BD9C04A154CA843"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "15AAC0BAC48BCF9D"
+					type: "structure"
+					structure: "hedges_bestiary:zappet_roost"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "157CC6492FB2A7FE"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1FA82343492A36AA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hedges_bestiary:plain_treat"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "1943A7BDEFC994B0"
+			x: 23.12d
+			y: 12.0d
+			dependencies: [
+				"1D50093CFA2A96FF"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "34C4889792B7B127"
+					icon: {
+						id: "hedges_bestiary:zappet_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_hedges_bestiary__zappet"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "15E8044C23B5192B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1901A004501ECD74"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "321C1CE897077266"
+			x: 26.12d
+			y: 6.75d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:melon_slice"
+			}
+			tasks: [
+				{
+					id: "3EEC748C0283FF17"
+					icon: {
+						id: "naturalist:capybara_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__capybara"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1542BEC3B49EA79F"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "10C7BA7A1C804FE8"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:melon_slice"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "315AA6B7001308BB"
+			x: 27.62d
+			y: 3.0d
+			dependencies: [
+				"321C1CE897077266"
+			]
+			tasks: [
+				{
+					id: "1509B466CE209DE6"
+					icon: {
+						id: "alexsmobs:spawn_egg_capuchin_monkey"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__capuchin_monkey"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "19969818AAA69A68"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "37D4951947AD16EA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexsmobs:banana"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1E2BDBA7630C7CA4"
+			x: 29.12d
+			y: 1.5d
+			dependencies: [
+				"315AA6B7001308BB"
+			]
+			tasks: [
+				{
+					id: "3E9CDC1B3BB588A4"
+					icon: {
+						id: "alexsmobs:spawn_egg_gorilla"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__gorilla"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "185811D19D7D35FB"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1D0467E918BCBEA8"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexsmobs:banana"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3EA07787135BE46F"
+			x: 27.62d
+			y: 6.0d
+			dependencies: [
+				"321C1CE897077266"
+			]
+			tasks: [
+				{
+					id: "3F262482522689AB"
+					icon: {
+						id: "naturalist:tiger_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__tiger"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1208A850BD485EE6"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "125B471799840E2C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cooked_beef"
+					}
+					count: 12
+				}
+			]
+		}
+		{
+			id: "34A70C491A7CE465"
+			x: 27.62d
+			y: 7.5d
+			dependencies: [
+				"321C1CE897077266"
+			]
+			tasks: [
+				{
+					id: "37CF4A6B601D162E"
+					icon: {
+						id: "alexsmobs:spawn_egg_komodo_dragon"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__komodo_dragon"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "11479C363513FD55"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "325513521A107A49"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:rotten_flesh"
+					}
+					count: 24
+				}
+			]
+		}
+		{
+			id: "366BDEEBD61AF7DC"
+			x: 29.12d
+			y: 3.0d
+			dependencies: [
+				"315AA6B7001308BB"
+			]
+			tasks: [
+				{
+					id: "1B5799994FC7DEBC"
+					icon: {
+						id: "moremonstersanimals:sloth_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_moremonstersanimals__sloth"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1C7FE4D0464D42D8"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "3A593E91D80739E7"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:jungle_leaves"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "12D1F4D0C2E6C48B"
+			x: 27.62d
+			y: 9.0d
+			dependencies: [
+				"321C1CE897077266"
+			]
+			tasks: [
+				{
+					id: "143F6EDB61FC393C"
+					icon: {
+						id: "alexsmobs:spawn_egg_crocodile"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__crocodile"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "183B0121F4970989"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1C608A488B57CD96"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:rotten_flesh"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "154DB7ADE948F86C"
+			x: 29.12d
+			y: 9.0d
+			dependencies: [
+				"12D1F4D0C2E6C48B"
+			]
+			tasks: [
+				{
+					id: "1E099C1DE39BE22B"
+					icon: {
+						id: "alexsmobs:spawn_egg_caiman"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__caiman"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3C6CDFC0004B2258"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1C4BEAC59744982E"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cod"
+					}
+					count: 12
+				}
+			]
+		}
+		{
+			id: "116EFA8AB9FA8877"
+			x: 30.62d
+			y: 9.0d
+			dependencies: [
+				"154DB7ADE948F86C"
+			]
+			tasks: [
+				{
+					id: "152E12832A26FB43"
+					icon: {
+						id: "alexsmobs:spawn_egg_mudskipper"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__mudskipper"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3F80D5A90406C794"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "133A4AB99085FA7E"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexsmobs:lobster_tail"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "375B47FBA749E522"
+			x: 32.120000000000005d
+			y: 9.0d
+			dependencies: [
+				"116EFA8AB9FA8877"
+			]
+			tasks: [
+				{
+					id: "3C5942FD53B889F8"
+					icon: {
+						id: "alexsmobs:spawn_egg_mantis_shrimp"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__mantis_shrimp"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1FD66BDF93758878"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3C476483C637B259"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:tropical_fish"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3F28552863052433"
+			x: 27.62d
+			y: 10.5d
+			dependencies: [
+				"321C1CE897077266"
+			]
+			tasks: [
+				{
+					id: "10AA7DFF4B035342"
+					icon: {
+						id: "hedges_bestiary:gurk_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_hedges_bestiary__gurk"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1715ABF5AE4D2A64"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "1C8E8EE0281C19BF"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hedges_bestiary:plain_treat"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "1EE7C29029381FDF"
+			x: 29.12d
+			y: 10.5d
+			dependencies: [
+				"3F28552863052433"
+			]
+			tasks: [
+				{
+					id: "3423C3E155881837"
+					icon: {
+						id: "hedges_bestiary:blurpum_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_hedges_bestiary__blurpum"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "14A5A84536679005"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "1C1AE2D432C5A91B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hedges_bestiary:seasoned_treat"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "149D756598EF407E"
+			x: 29.12d
+			y: 4.5d
+			dependencies: [
+				"315AA6B7001308BB"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "11D6BC27CCA38BFD"
+					icon: {
+						id: "gardentrails:quetzal_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "gardentrails:quetzal"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "168F95AC5241AEE4"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "16739D9A43E1D425"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:amethyst_shard"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "389DF451FB038837"
+			x: 30.62d
+			y: 4.5d
+			dependencies: [
+				"149D756598EF407E"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "15B79B861275B670"
+					icon: {
+						id: "gardentrails:quetzal_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_gardentrails__quetzal"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "12F3EF6C6A68E175"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "14C36357DBC6CFE4"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "35F826BA9233CCD5"
+			x: 29.12d
+			y: 6.0d
+			dependencies: [
+				"3EA07787135BE46F"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "10FBED4A75EE0715"
+					icon: {
+						id: "iceandfire:spawn_egg_amphithere"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "iceandfire:amphithere"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "318B16F230EF51F9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1EE465AF7BB417FE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "115BA9B756FEF5C6"
+			x: 30.62d
+			y: 6.0d
+			dependencies: [
+				"35F826BA9233CCD5"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1D87AD1062CA0759"
+					icon: {
+						id: "iceandfire:spawn_egg_amphithere"
+					}
+					type: "custom"
+					tags: [
+						"own_iceandfire__amphithere"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3842AF64E7D0D65B"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "16E0867C1A90FA48"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "320DB22E409F5D8E"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "192DCF72C765CFEF"
+			x: 26.12d
+			y: 12.75d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:glow_berries"
+			}
+			tasks: [
+				{
+					id: "3BB22FF1498B3A6D"
+					icon: {
+						id: "mothlight:lumen_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_mothlight__lumen"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "18EA09BE95CA1543"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "10B6422CB7AFF809"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:glow_berries"
+					}
+					count: 12
+				}
+			]
+		}
+		{
+			id: "1E47A96484125AAF"
+			x: 27.62d
+			y: 12.0d
+			dependencies: [
+				"192DCF72C765CFEF"
+			]
+			icon: {
+				id: "mothlight:lantern_nectar"
+			}
+			tasks: [
+				{
+					id: "1DC9F132661931BD"
+					icon: {
+						id: "mothlight:lumen_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"ride_mothlight__lumen"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3618F3FCE8C554A8"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3B8119EE47E185B1"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "mothlight:lantern_nectar"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1236AB7CC1BBF609"
+			x: 27.62d
+			y: 13.5d
+			dependencies: [
+				"192DCF72C765CFEF"
+			]
+			icon: {
+				id: "minecraft:honey_bottle"
+			}
+			tasks: [
+				{
+					id: "1D8B02EADF62770C"
+					icon: {
+						id: "mothlight:dawnwing_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_mothlight__dawnwing"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "154F91DC3377D05E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "12B46421BE7BF3A8"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:honey_bottle"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3DBB41A1EACDE6FB"
+			x: 29.12d
+			y: 12.0d
+			dependencies: [
+				"1E47A96484125AAF"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "mothlight:moth_journal"
+			}
+			tasks: [
+				{
+					id: "12770DF6C83A8AEA"
+					type: "advancement"
+					advancement: "mothlight:tame_vesper"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3B813A2886F725FA"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1D952E6EC5A4E702"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "3EEC0D7414D308D3"
+			x: 26.12d
+			y: 18.5d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "hedges_bestiary:seasoned_treat"
+			}
+			tasks: [
+				{
+					id: "1B965AF0F1CCA088"
+					icon: {
+						id: "hedges_bestiary:gawk_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_hedges_bestiary__gawk"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "31AA99CFD0E43A18"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "12DB0374D700981A"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hedges_bestiary:seasoned_treat"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "12AE91D59F4FAE12"
+			x: 27.62d
+			y: 17.0d
+			dependencies: [
+				"3EEC0D7414D308D3"
+			]
+			tasks: [
+				{
+					id: "16EE6EFEEA7AB50D"
+					icon: {
+						id: "naturalist:mammoth_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__mammoth"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "15696066BD2303D3"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "1242B841F52F43F6"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:pumpkin"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "1A0149A70727E510"
+			x: 27.62d
+			y: 18.5d
+			dependencies: [
+				"3EEC0D7414D308D3"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "1C2C90B1640E7098"
+					icon: {
+						id: "hedges_bestiary:burodon_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "hedges_bestiary:burodon"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "37E3863146BF5480"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "36641C4D51D6A88C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hedges_bestiary:seasoned_treat"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1DDEC93454867E4C"
+			x: 29.12d
+			y: 18.5d
+			dependencies: [
+				"1A0149A70727E510"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3DA4C9E26692B53E"
+					icon: {
+						id: "hedges_bestiary:burodon_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_hedges_bestiary__burodon"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3038AAA47F4F79F6"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "31904602BE20F96E"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "14771259CAB087A5"
+			x: 27.62d
+			y: 20.0d
+			dependencies: [
+				"3EEC0D7414D308D3"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "3C8F8872FBA337FD"
+					icon: {
+						id: "fangs_n_claws:shrike_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "fangs_n_claws:shrike"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "18CB83E27C1564A6"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3616387E0E5E0A06"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "303C1C21107ACA46"
+			x: 29.12d
+			y: 20.0d
+			dependencies: [
+				"14771259CAB087A5"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1A9848792DC2F940"
+					type: "custom"
+					tags: [
+						"own_fangs_n_claws__baby_shrike"
+					]
+					icon: {
+						id: "minecraft:lead"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "36CF0073CCF620DA"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "1BEB4B3D5B7726AF"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+				{
+					id: "3123D9C0C0FC76A7"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "fangs_n_claws:heavy_claw"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "30BBE4534D03BF67"
+			x: 35.120000000000005d
+			y: 7.875d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:tropical_fish"
+			}
+			tasks: [
+				{
+					id: "3AC11B000DDB2635"
+					icon: {
+						id: "naturalist:duck_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_naturalist__duck"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "14AD78D239717DA8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10DD9F8438BCCABF"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cod"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3AE62E880A402AB0"
+			x: 36.620000000000005d
+			y: 5.25d
+			dependencies: [
+				"30BBE4534D03BF67"
+			]
+			tasks: [
+				{
+					id: "19E1BC0CACA65C04"
+					icon: {
+						id: "minecraft:nautilus_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_minecraft__nautilus"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3136ACBEE03DDB7F"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "14C2A85AC7C377C9"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:saddle"
+					}
+				}
+				{
+					id: "161C5EEB7BE80E47"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:nautilus_shell"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3510F7E15E9A7133"
+			x: 38.120000000000005d
+			y: 1.5d
+			dependencies: [
+				"3AE62E880A402AB0"
+			]
+			tasks: [
+				{
+					id: "3A0020A1C5756002"
+					icon: {
+						id: "minecraft:zombie_nautilus_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_minecraft__zombie_nautilus"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "10C58F6709B3E21C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3D5ACA9E03FF2F36"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "1F194AC31379AB4B"
+			x: 38.120000000000005d
+			y: 3.0d
+			dependencies: [
+				"3AE62E880A402AB0"
+			]
+			icon: {
+				id: "hedges_bestiary:seasoned_treat"
+			}
+			tasks: [
+				{
+					id: "16A73C474AC41D03"
+					icon: {
+						id: "hedges_bestiary:spotted_striker_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_hedges_bestiary__spotted_striker"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3A1DF5109FE97610"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "358E2DFC73E83A52"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hedges_bestiary:seasoned_treat"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "36DDEFC3F942C79F"
+			x: 38.120000000000005d
+			y: 6.0d
+			dependencies: [
+				"3AE62E880A402AB0"
+			]
+			tasks: [
+				{
+					id: "325028ADBF72F8D2"
+					icon: {
+						id: "hedges_bestiary:zipperling_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_hedges_bestiary__zipperling"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "16AD6E3901295CAA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1C657D8BA47711BB"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hedges_bestiary:seasoned_treat"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "3EA0E19E0BB8DCAA"
+			x: 39.620000000000005d
+			y: 4.5d
+			dependencies: [
+				"36DDEFC3F942C79F"
+			]
+			tasks: [
+				{
+					id: "371924E0FA1AC696"
+					icon: {
+						id: "hedges_bestiary:zippermouth_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_hedges_bestiary__zippermouth"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "315C7F26B0A6252C"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3A78FAE4F55B0DE2"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "161C56996A8021BC"
+			x: 39.620000000000005d
+			y: 6.0d
+			dependencies: [
+				"36DDEFC3F942C79F"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "30C0D37E852BAA0C"
+					icon: {
+						id: "hedges_bestiary:murk_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "hedges_bestiary:murk"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "39D36F7AAF2102FA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1E922066632DF443"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:turtle_helmet"
+					}
+				}
+			]
+		}
+		{
+			id: "10EA5FAA5A386D7D"
+			x: 41.120000000000005d
+			y: 6.0d
+			dependencies: [
+				"161C56996A8021BC"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3D6851B46E4F2C20"
+					icon: {
+						id: "hedges_bestiary:murk_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_hedges_bestiary__murk"
+					]
+				}
+				{
+					id: "13D8E4B757C16DA0"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hedges_bestiary:skib_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3E519749A27151B7"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "3D86525727E8FD18"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+				{
+					id: "13DF73E251E00E9B"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3261D4324E5D92A3"
+			x: 39.620000000000005d
+			y: 7.5d
+			dependencies: [
+				"36DDEFC3F942C79F"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "1DFD56C06262611C"
+					icon: {
+						id: "hedges_bestiary:ferocetus_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "hedges_bestiary:ferocetus"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "1F1A6AEBAB981219"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1C40AA9FAF0499CA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "hedges_bestiary:hearty_treat"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3CFD3935CBFCBC69"
+			x: 41.120000000000005d
+			y: 7.5d
+			dependencies: [
+				"3261D4324E5D92A3"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3C2238CE0DFEC018"
+					icon: {
+						id: "hedges_bestiary:ferocetus_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_hedges_bestiary__ferocetus"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1D69167C76133554"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "1D7DCA247DE71CA8"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "112E7538DDDCFFD2"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "3DCD6654147762DB"
+			x: 38.120000000000005d
+			y: 9.0d
+			dependencies: [
+				"3AE62E880A402AB0"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "1BC03C3B8764620B"
+					icon: {
+						id: "iceandfire:spawn_egg_hippocampus"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "iceandfire:hippocampus"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "3FDF5DD940A04571"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1319821CE18411DE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:kelp"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "11A07D53A77A7DA6"
+			x: 39.620000000000005d
+			y: 9.0d
+			dependencies: [
+				"3DCD6654147762DB"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "16FEDA20184FCD8E"
+					icon: {
+						id: "iceandfire:spawn_egg_hippocampus"
+					}
+					type: "custom"
+					tags: [
+						"own_iceandfire__hippocampus"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "15ED6A3150B78BF2"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3EDDFA1B956F7C47"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:saddle"
+					}
+				}
+				{
+					id: "382B4E687D5A9F9D"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "1387CF6B82D40FF4"
+			x: 36.620000000000005d
+			y: 10.5d
+			dependencies: [
+				"30BBE4534D03BF67"
+			]
+			icon: {
+				id: "notsoshrimple:sea_snack"
+			}
+			tasks: [
+				{
+					id: "1985CD15B8431745"
+					icon: {
+						id: "notsoshrimple:crayfish_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_notsoshrimple__crayfish"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3C122E2090E2C520"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "182A84474E999FA0"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "11E208A9C80C62A7"
+			x: 35.120000000000005d
+			y: 17.0d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:warped_fungus_on_a_stick"
+			}
+			tasks: [
+				{
+					id: "10FE83A69AD9B43F"
+					icon: {
+						id: "minecraft:strider_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"ride_minecraft__strider"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "106E6FF9B925B752"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "37864147080CC620"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:warped_fungus"
+					}
+					count: 4
+				}
+				{
+					id: "165485E8A8B4AB95"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:magma_cream"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1D81B98910AA6AC0"
+			x: 36.620000000000005d
+			y: 14.75d
+			dependencies: [
+				"11E208A9C80C62A7"
+			]
+			tasks: [
+				{
+					id: "1E34B5E0729B9C55"
+					icon: {
+						id: "quark:foxhound_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_quark__foxhound"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "17F03717B2EB4AE7"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "1D14DD83F55928B0"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:coal_block"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "38A87A5149C00FAB"
+			x: 36.620000000000005d
+			y: 17.0d
+			dependencies: [
+				"11E208A9C80C62A7"
+			]
+			tasks: [
+				{
+					id: "3DFFC729CE8F206E"
+					icon: {
+						id: "alexsmobs:spawn_egg_warped_toad"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__warped_toad"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1B2FEA396ED6CE0D"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "15D8C758079C793A"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "39AB9AAEBB26D982"
+			x: 38.120000000000005d
+			y: 14.0d
+			dependencies: [
+				"1D81B98910AA6AC0"
+			]
+			tasks: [
+				{
+					id: "327F14910D218390"
+					icon: {
+						id: "ec_ad:obsidiceratops_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_ec_ad__obsidiceratops"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "373DEAA30718487D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1B9864153E2F8244"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3F23895F3B5A5BD8"
+			x: 38.120000000000005d
+			y: 15.5d
+			dependencies: [
+				"1D81B98910AA6AC0"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "3D0682C25DFEF5DE"
+					icon: {
+						id: "moremonstersanimals:phoenix_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "moremonstersanimals:phoenix"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "1CAEBD32B0A4C2CE"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1455118AA83172A5"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:blaze_powder"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "308CA1B3059ADE87"
+			x: 39.620000000000005d
+			y: 15.5d
+			dependencies: [
+				"3F23895F3B5A5BD8"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1F15DBB207EC07C7"
+					icon: {
+						id: "moremonstersanimals:phoenix_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_moremonstersanimals__phoenix"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "377479820FF04CD1"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "144D06069745857F"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "1FFEAAECB3FC6D98"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:magma_cream"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "17DEC9E7C598E688"
+			x: 36.620000000000005d
+			y: 19.25d
+			dependencies: [
+				"11E208A9C80C62A7"
+			]
+			tasks: [
+				{
+					id: "3B91A23B329FE1A1"
+					icon: {
+						id: "moremonstersanimals:void_cat_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_moremonstersanimals__void_cat"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1465F0D60914FF76"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "37E3397F51DC3D6D"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cod"
+					}
+					count: 12
+				}
+			]
+		}
+		{
+			id: "1FB54D9958E69851"
+			x: 38.120000000000005d
+			y: 18.5d
+			dependencies: [
+				"17DEC9E7C598E688"
+			]
+			tasks: [
+				{
+					id: "1C2CFEEFE5A88EDC"
+					icon: {
+						id: "alexsmobs:spawn_egg_cosmaw"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__cosmaw"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3FE28DE65335E4A1"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "33E50AB347ACD11F"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3AAFAA51EE5EF2F1"
+			x: 38.120000000000005d
+			y: 20.0d
+			dependencies: [
+				"17DEC9E7C598E688"
+			]
+			tasks: [
+				{
+					id: "1EFD1B5AA662C4A0"
+					icon: {
+						id: "ec_ad:chorusoatl_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_ec_ad__chorusoatl"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "142E84CBF85163A1"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "1AA79FE66173FAA6"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:chorus_fruit"
+					}
+					count: 24
+				}
+			]
+		}
+		{
+			id: "162EFBD0F0ABB710"
+			x: 39.620000000000005d
+			y: 18.5d
+			dependencies: [
+				"1FB54D9958E69851"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "1E35AE509192FA5F"
+					icon: {
+						id: "moremonstersanimals:dragonling_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "moremonstersanimals:dragonling"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "1736E9D8A557E73A"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3887556FAB6E87D5"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:ender_pearl"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1B0AADFC0DA746F8"
+			x: 41.120000000000005d
+			y: 18.5d
+			dependencies: [
+				"162EFBD0F0ABB710"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "37E932E4673F5A70"
+					icon: {
+						id: "moremonstersanimals:dragonling_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_moremonstersanimals__dragonling"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1AE3DB23A5B9883A"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "36CEA834F9943AE3"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "38764628D832E077"
+			x: 46.300000000000004d
+			y: 3.75d
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "36096B5CA932B3E4"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "ec_ad:guidebook"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "17CE470C33B1758C"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "3D42AB38EB3E8698"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:glow_berries"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3F496273739E4FAD"
+			x: 47.800000000000004d
+			y: 1.5d
+			dependencies: [
+				"38764628D832E077"
+			]
+			tasks: [
+				{
+					id: "17A163725E5689A9"
+					icon: {
+						id: "ec_ad:lushsaur_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_ec_ad__lushsaur"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "100B5B3831F11C5B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "11D47F8074BAD16F"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:glow_berries"
+					}
+					count: 24
+				}
+			]
+		}
+		{
+			id: "1B6AFB75E117E599"
+			x: 47.800000000000004d
+			y: 3.0d
+			dependencies: [
+				"38764628D832E077"
+			]
+			tasks: [
+				{
+					id: "3DBD669030FC695E"
+					icon: {
+						id: "ec_ad:therimoss_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_ec_ad__therimoss"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "19BF1D9B0F8AB6DE"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "38137637B9E191B2"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "1E275CE160C80CB1"
+			x: 47.800000000000004d
+			y: 4.5d
+			dependencies: [
+				"38764628D832E077"
+			]
+			tasks: [
+				{
+					id: "1F0FA66A9DA1B21F"
+					icon: {
+						id: "ec_ad:coralosaur_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_ec_ad__coralosaur"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1EF0962C443D9C80"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "33A61EF8BF3A88F4"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "35A54D00D5E3F0C0"
+			x: 47.800000000000004d
+			y: 6.0d
+			dependencies: [
+				"38764628D832E077"
+			]
+			tasks: [
+				{
+					id: "1755915F5BFCAA29"
+					icon: {
+						id: "alexscaves:spawn_egg_subterranodon"
+					}
+					type: "custom"
+					tags: [
+						"own_alexscaves__subterranodon"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3A3F3EE9A6F70851"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "110E6F0668846593"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:trilocaris_tail"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "1A42A02EFBA7B767"
+			x: 49.300000000000004d
+			y: 6.0d
+			dependencies: [
+				"35A54D00D5E3F0C0"
+			]
+			tasks: [
+				{
+					id: "108B0A7D008F495D"
+					icon: {
+						id: "alexscaves:spawn_egg_vallumraptor"
+					}
+					type: "custom"
+					tags: [
+						"own_alexscaves__vallumraptor"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3DF3AB8E52DA57FD"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "368A9456B6ED6C21"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:serene_salad"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3AE6B7A0E18CE1F4"
+			x: 50.800000000000004d
+			y: 6.0d
+			dependencies: [
+				"1A42A02EFBA7B767"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "13A32DB78948397E"
+					icon: {
+						id: "alexscaves:spawn_egg_tremorsaurus"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "alexscaves:tremorsaurus"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "3D125541B684BB52"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "18A82C4AF1D70657"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "15FC25378CAAF45B"
+			x: 52.300000000000004d
+			y: 6.0d
+			dependencies: [
+				"3AE6B7A0E18CE1F4"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "14A94F954BC3EEBF"
+					icon: {
+						id: "alexscaves:spawn_egg_tremorsaurus"
+					}
+					type: "custom"
+					tags: [
+						"own_alexscaves__tremorsaurus"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "337FA9808F2DF2FC"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "153B3A30FF8588A9"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "13A634FFF39535CC"
+			x: 53.800000000000004d
+			y: 6.0d
+			dependencies: [
+				"15FC25378CAAF45B"
+			]
+			shape: "octagon"
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "140BF873CF309306"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:tremorzilla_egg"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "335592F1C3569983"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "1735BFB59EB6BFB8"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:uranium"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3313F8DD219B941E"
+			x: 55.300000000000004d
+			y: 6.0d
+			dependencies: [
+				"13A634FFF39535CC"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "34F2A1E1A1808764"
+					icon: {
+						id: "alexscaves:spawn_egg_tremorzilla"
+					}
+					type: "custom"
+					tags: [
+						"own_alexscaves__tremorzilla"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3C740882FF6F4797"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "3C3B3FEB728424A6"
+					type: "random"
+					table_id: 3761565154341246215L
+				}
+			]
+		}
+		{
+			id: "33716DE25AF45BAD"
+			x: 46.300000000000004d
+			y: 11.0d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:flowering_azalea"
+			}
+			tasks: [
+				{
+					id: "3ED5B33E5B298169"
+					icon: {
+						id: "alexsmobs:spawn_egg_flutter"
+					}
+					type: "custom"
+					tags: [
+						"own_alexsmobs__flutter"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "13F5B6B5FB06C104"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "3C122A72CAEBCA4B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:spore_blossom"
+					}
+				}
+			]
+		}
+		{
+			id: "1F52F04E12A29E5A"
+			x: 47.800000000000004d
+			y: 9.5d
+			dependencies: [
+				"33716DE25AF45BAD"
+			]
+			tasks: [
+				{
+					id: "1BF242A42EDF2403"
+					icon: {
+						id: "alexscaves:spawn_egg_candicorn"
+					}
+					type: "custom"
+					tags: [
+						"own_alexscaves__candicorn"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "118863F0A9D281C1"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "19FDA16CEC68AF55"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "alexscaves:caramel_apple"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3AF7B85141B721AF"
+			x: 47.800000000000004d
+			y: 11.0d
+			dependencies: [
+				"33716DE25AF45BAD"
+			]
+			tasks: [
+				{
+					id: "364C6A17E86CB990"
+					icon: {
+						id: "alexscaves:spawn_egg_raycat"
+					}
+					type: "custom"
+					tags: [
+						"own_alexscaves__raycat"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3B4A445D3C5E785D"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1FECB364A9A791D8"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "1B66A2E1018F737E"
+			x: 47.800000000000004d
+			y: 12.5d
+			dependencies: [
+				"33716DE25AF45BAD"
+			]
+			icon: {
+				id: "deeperdarker:gleam_gel"
+			}
+			tasks: [
+				{
+					id: "390ACD32781DB172"
+					icon: {
+						id: "deeperdarker:sculk_snapper_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_deeperdarker__sculk_snapper"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1B21BB389DD089C2"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3E93BC41376B4E41"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "14E3D511186EB08D"
+			x: 49.300000000000004d
+			y: 12.5d
+			dependencies: [
+				"1B66A2E1018F737E"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "1ADF7E415E1AEDAD"
+					icon: {
+						id: "ec_ad:sculkraptor_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "ec_ad:sculkraptor"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "1813042211F8C273"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3F371ACB6BE9B0DB"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:echo_shard"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "140CB1E9A4007A41"
+			x: 50.800000000000004d
+			y: 12.5d
+			dependencies: [
+				"14E3D511186EB08D"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "360F3833BF068F3C"
+					icon: {
+						id: "ec_ad:sculkraptor_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_ec_ad__sculkraptor"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "165E4D33A3E4A45A"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "3A86CE75EE594017"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "321513AB649B0ED5"
+			x: 46.300000000000004d
+			y: 17.875d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "iceandfire:hippogryph_egg"
+			}
+			tasks: [
+				{
+					id: "14895B476EF885BD"
+					icon: {
+						id: "iceandfire:spawn_egg_hippogryph"
+					}
+					type: "custom"
+					tags: [
+						"own_iceandfire__hippogryph"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1B06940DF74E2967"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3B64754266B4B99E"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:saddle"
+					}
+				}
+				{
+					id: "155DAEA1514EE970"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:rabbit_foot"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3BB21C7B8D5F3718"
+			x: 47.800000000000004d
+			y: 16.0d
+			dependencies: [
+				"321513AB649B0ED5"
+			]
+			tasks: [
+				{
+					id: "33272E5074ED3F42"
+					icon: {
+						id: "iceandfire:spawn_egg_pixie"
+					}
+					type: "custom"
+					tags: [
+						"own_iceandfire__pixie"
+					]
+				}
+				{
+					id: "37899C84FF4A32D5"
+					type: "structure"
+					structure: "iceandfire:pixie_village"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "374033D34BAA9A1E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3BBB07B6B2BB078E"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cake"
+					}
+				}
+			]
+		}
+		{
+			id: "34E53DE3B4AA3D33"
+			x: 47.800000000000004d
+			y: 17.5d
+			dependencies: [
+				"321513AB649B0ED5"
+			]
+			tasks: [
+				{
+					id: "1C072915D1A69404"
+					icon: {
+						id: "iceandfire:spawn_egg_cockatrice"
+					}
+					type: "custom"
+					tags: [
+						"own_iceandfire__cockatrice"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3DA879F34FE07F6C"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3BB547CA5FBECC59"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "37967783EBB70BAD"
+			x: 49.300000000000004d
+			y: 17.5d
+			dependencies: [
+				"34E53DE3B4AA3D33"
+			]
+			tasks: [
+				{
+					id: "35DDA5F3F7F16509"
+					type: "custom"
+					tags: [
+						"own_iceandfire__deathworm"
+					]
+					icon: {
+						id: "minecraft:lead"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1BC42B034F31303B"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1D02666213F6890C"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "146EA3F89A651900"
+			x: 47.800000000000004d
+			y: 19.75d
+			dependencies: [
+				"321513AB649B0ED5"
+			]
+			shape: "octagon"
+			icon: {
+				id: "iceandfire:dragonegg_red"
+			}
+			tasks: [
+				{
+					id: "3151B1EC81DC4216"
+					icon: {
+						id: "iceandfire:spawn_egg_fire_dragon"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "iceandfire:fire_dragon"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "1F5147105C3E0AD8"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3782710E7AE2383B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "35330916C7F46097"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:arrow"
+					}
+					count: 64
+				}
+			]
+		}
+		{
+			id: "39EA93C1DB349454"
+			x: 49.300000000000004d
+			y: 19.75d
+			dependencies: [
+				"146EA3F89A651900"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			hide_until_deps_complete: true
+			icon: {
+				id: "iceandfire:dragonegg_green"
+			}
+			tasks: [
+				{
+					id: "313C035BAA319F97"
+					icon: {
+						id: "iceandfire:spawn_egg_fire_dragon"
+					}
+					type: "custom"
+					tags: [
+						"own_iceandfire__fire_dragon"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "37844D8186E83B9F"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "1776FBE431E6B3E6"
+					type: "random"
+					table_id: 3761565154341246215L
+				}
+				{
+					id: "371EF4D0EE1A1B67"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "iceandfire:dragon_horn"
+					}
+				}
+			]
+		}
+		{
+			id: "1BE12236B7B3F6BE"
+			x: 50.800000000000004d
+			y: 19.0d
+			dependencies: [
+				"39EA93C1DB349454"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3C8D3BFBED9612AD"
+					icon: {
+						id: "iceandfire:spawn_egg_ice_dragon"
+					}
+					type: "custom"
+					tags: [
+						"own_iceandfire__ice_dragon"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "14F6125158C4AF54"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "3E1001DAFF73B08F"
+					type: "random"
+					table_id: 3761565154341246215L
+				}
+			]
+		}
+		{
+			id: "3B89169A5032508C"
+			x: 50.800000000000004d
+			y: 20.5d
+			dependencies: [
+				"39EA93C1DB349454"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1FE9A6028164FC71"
+					icon: {
+						id: "iceandfire:spawn_egg_lightning_dragon"
+					}
+					type: "custom"
+					tags: [
+						"own_iceandfire__lightning_dragon"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "330CDB8CD56B6017"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "143209B0B8979D0E"
+					type: "random"
+					table_id: 3761565154341246215L
+				}
+			]
+		}
+		{
+			id: "3A280BB05AFA0458"
+			x: 58.300000000000004d
+			y: 2.25d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "aether:incubator"
+			}
+			tasks: [
+				{
+					id: "1A7A086648D44725"
+					icon: {
+						id: "aether:moa_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_aether__moa"
+					]
+				}
+				{
+					id: "3E9E39ADD8D6FDF7"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aether:incubator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "336AC4F7BAE3DC67"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "39211C116CAA949F"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:saddle"
+					}
+				}
+			]
+		}
+		{
+			id: "19151CBAE738039B"
+			x: 59.800000000000004d
+			y: 1.5d
+			dependencies: [
+				"3A280BB05AFA0458"
+			]
+			tasks: [
+				{
+					id: "3162B35EF204F3B7"
+					icon: {
+						id: "aether:phyg_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"ride_aether__phyg"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3FFE7412053EC272"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "11BCCBACA63481F3"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aether:blue_berry"
+					}
+					count: 12
+				}
+			]
+		}
+		{
+			id: "16E0E65ADB45F67E"
+			x: 61.300000000000004d
+			y: 1.5d
+			dependencies: [
+				"19151CBAE738039B"
+			]
+			tasks: [
+				{
+					id: "3B9D5ECF32A8687D"
+					icon: {
+						id: "aether:flying_cow_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"ride_aether__flying_cow"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "12D6DD0DE7698217"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1346234CE1D18BF5"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "aether:blue_berry"
+					}
+					count: 12
+				}
+			]
+		}
+		{
+			id: "3AB112FA28EC7984"
+			x: 59.800000000000004d
+			y: 3.0d
+			dependencies: [
+				"3A280BB05AFA0458"
+			]
+			tasks: [
+				{
+					id: "1235263AAA1C48E0"
+					type: "custom"
+					tags: [
+						"own_altered_aether__tamed_aerwhale"
+					]
+					icon: {
+						id: "minecraft:lead"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3F737B55A70F7F88"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3BCE8CCF3E0E017E"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "3DBB19FE689C0E68"
+			x: 58.300000000000004d
+			y: 8.1875d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:honey_bottle"
+			}
+			tasks: [
+				{
+					id: "1179214540253258"
+					icon: {
+						id: "the_bumblezone:beehemoth_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_the_bumblezone__beehemoth"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "373D67CF26E3E943"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "34B86DC9F7434768"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:honey_bottle"
+					}
+					count: 8
+				}
+				{
+					id: "131931101EC1037E"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:saddle"
+					}
+				}
+			]
+		}
+		{
+			id: "3CB8E2E9679E1FBE"
+			x: 59.800000000000004d
+			y: 6.5d
+			dependencies: [
+				"3DBB19FE689C0E68"
+			]
+			tasks: [
+				{
+					id: "38FA88D5E372FF9F"
+					icon: {
+						id: "eternal_starlight:crystallized_moth_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_eternal_starlight__crystallized_moth"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "14BE4EEAC8C8DE8E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "14AADD54DA73E461"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "1D9C8F89F8345F2F"
+			x: 59.800000000000004d
+			y: 9.875d
+			dependencies: [
+				"3DBB19FE689C0E68"
+			]
+			tasks: [
+				{
+					id: "3993DC7EB9BF5B5A"
+					icon: {
+						id: "faerithia:honey_fox_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_faerithia__honey_fox"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "11DBD596E9105FDD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "199118505E775098"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:sweet_berries"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "11C95B1D6230E6F6"
+			x: 61.300000000000004d
+			y: 8.75d
+			dependencies: [
+				"1D9C8F89F8345F2F"
+			]
+			tasks: [
+				{
+					id: "154BF9B7C4E462CF"
+					icon: {
+						id: "faerithia:frost_wolf_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_faerithia__frost_wolf"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "357F0D8FEB2397F2"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1EDBC017155B6D2C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:rabbit"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3C7B0852597ABEF4"
+			x: 61.300000000000004d
+			y: 11.0d
+			dependencies: [
+				"1D9C8F89F8345F2F"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "103D85BB85D49AF5"
+					icon: {
+						id: "faerithia:meadow_unicorn_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "faerithia:meadow_unicorn"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "1F5A209023299C2E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1757829D1F47832A"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1DE04DB088E3A94B"
+			x: 62.800000000000004d
+			y: 11.0d
+			dependencies: [
+				"3C7B0852597ABEF4"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1379BDAD913C58DE"
+					icon: {
+						id: "faerithia:meadow_unicorn_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_faerithia__meadow_unicorn"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "314F2F301BEB24ED"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3C46CFE8E7FE08B7"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:saddle"
+					}
+				}
+				{
+					id: "1AF912C23F060DA5"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1147E102050DEDC0"
+			x: 62.800000000000004d
+			y: 8.0d
+			dependencies: [
+				"11C95B1D6230E6F6"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "10CE141EA8F4EDE0"
+					icon: {
+						id: "faerithia:griffin_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "faerithia:griffin"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "141B695CD664F3AE"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "36D6D61FCDE22069"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "30BCFA89C64F9E62"
+			x: 64.30000000000001d
+			y: 8.0d
+			dependencies: [
+				"1147E102050DEDC0"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "32EA58E9E4C99F5F"
+					icon: {
+						id: "faerithia:griffin_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_faerithia__griffin"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "18C6673E1460E550"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1FDC2CB75F20E6E8"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:saddle"
+					}
+				}
+				{
+					id: "36399D4FFC4689C5"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1344FC7215C06E06"
+			x: 62.800000000000004d
+			y: 9.5d
+			dependencies: [
+				"11C95B1D6230E6F6"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "16BBEA4B90110D39"
+					icon: {
+						id: "faerithia:drake_hatchling_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "faerithia:drake_hatchling"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "147028E6B361A02E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1187C2C1F8F0B4C2"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:magma_cream"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3D34D4326520AA67"
+			x: 64.30000000000001d
+			y: 9.5d
+			dependencies: [
+				"1344FC7215C06E06"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "31C09A29F622DAE7"
+					icon: {
+						id: "faerithia:drake_hatchling_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_faerithia__drake_hatchling"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3E7D3EFD014C6DFF"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "33AC60F4202B446D"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "372E1782A0C3773B"
+			x: 58.300000000000004d
+			y: 15.25d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:carrot_on_a_stick"
+			}
+			tasks: [
+				{
+					id: "3FC6FA99BD7C79EF"
+					icon: {
+						id: "minecraft:pig_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"ride_minecraft__pig"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3331ABDFCC168EAD"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "16F746BD52FDC08C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_carrot"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3E5FC22B41CBDBDE"
+			x: 59.800000000000004d
+			y: 15.25d
+			dependencies: [
+				"372E1782A0C3773B"
+			]
+			tasks: [
+				{
+					id: "3CAA17ACBC02A850"
+					icon: {
+						id: "minecraft:camel_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"ride_minecraft__camel"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "356451945CEA791B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "33F9B9FCFC06BD6D"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cactus"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "32389F9BC1998672"
+			x: 61.300000000000004d
+			y: 14.5d
+			dependencies: [
+				"3E5FC22B41CBDBDE"
+			]
+			icon: {
+				id: "minecraft:white_harness"
+			}
+			tasks: [
+				{
+					id: "3DEC08774974BE11"
+					icon: {
+						id: "minecraft:happy_ghast_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"ride_minecraft__happy_ghast"
+					]
+				}
+				{
+					id: "13251FD7F439EE29"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:dried_ghast"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1C5130D9F768605E"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "13269F47A937834E"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "1DAD472D42BA6EA4"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:snowball"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "37A08E6D1CE6EE8F"
+			x: 61.300000000000004d
+			y: 16.0d
+			dependencies: [
+				"3E5FC22B41CBDBDE"
+			]
+			tasks: [
+				{
+					id: "12E4E957DE8B455F"
+					icon: {
+						id: "minecraft:skeleton_horse_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_minecraft__skeleton_horse"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1A070618E1E2781F"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "130267D7C9A659E3"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1F70565CC463FBAF"
+			x: 58.300000000000004d
+			y: 21.75d
+			shape: "octagon"
+			icon: {
+				id: "minecraft:sniffer_egg"
+			}
+			tasks: [
+				{
+					id: "1E7DC62FEC18939F"
+					type: "structure"
+					structure: "cataclysm:cursed_pyramid"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "10D3E03DFF10C767"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "32DB327C75A1C518"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "173AC1FC29E09DF7"
+			x: 59.800000000000004d
+			y: 19.5d
+			dependencies: [
+				"1F70565CC463FBAF"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "341E2304C555904C"
+					icon: {
+						id: "cataclysm:modern_remnant_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_cataclysm__modern_remnant"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "367BA1775B96F132"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "31933C193B7BC9C4"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "1F5A40D892323246"
+			x: 59.800000000000004d
+			y: 21.0d
+			dependencies: [
+				"1F70565CC463FBAF"
+			]
+			shape: "octagon"
+			icon: {
+				id: "cataclysm:abyssal_egg"
+			}
+			tasks: [
+				{
+					id: "18B6CDB4515E02BB"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "cataclysm:abyssal_egg"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "19B8C22BC4C4981F"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "34271E95B5C0ED1A"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:tropical_fish"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "15BDF5A910D51EBF"
+			x: 61.300000000000004d
+			y: 21.0d
+			dependencies: [
+				"1F5A40D892323246"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1D078C25F19838AF"
+					icon: {
+						id: "cataclysm:the_baby_leviathan_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_cataclysm__the_baby_leviathan"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1118EF517830D5AB"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "36EC49B21ED48611"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "1365B50DE0C9D6BE"
+			x: 59.800000000000004d
+			y: 22.5d
+			dependencies: [
+				"1F70565CC463FBAF"
+			]
+			shape: "octagon"
+			icon: {
+				id: "cataclysm:lava_power_cell"
+			}
+			tasks: [
+				{
+					id: "3E4637E42D01C8C7"
+					type: "structure"
+					structure: "cataclysm:soul_black_smith"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "36C5EA141BF8E68D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "13E124A99CFEE96D"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3A1FD33107787BBC"
+			x: 61.300000000000004d
+			y: 22.5d
+			dependencies: [
+				"1365B50DE0C9D6BE"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "326817B2C3825F05"
+					icon: {
+						id: "cataclysm:netherite_ministrosity_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_cataclysm__netherite_ministrosity"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3D0FFF971170C22D"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "314830AF6DB06598"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "33819BB09FBF819C"
+			x: 59.800000000000004d
+			y: 24.0d
+			dependencies: [
+				"1F70565CC463FBAF"
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "1D0D1388F1FCA288"
+					type: "structure"
+					structure: "legendary_monsters:skeletosaurus_nest"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3F9827C1A93C0F79"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3FAA1913FF983630"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "3E0823CA0D63787A"
+			x: 61.300000000000004d
+			y: 24.0d
+			dependencies: [
+				"33819BB09FBF819C"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "33018BC6E9EB657F"
+					icon: {
+						id: "legendary_monsters:skeloraptor_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_legendary_monsters__skeloraptor"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "35A4A565160BB967"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1A4B79BF27D87620"
+					type: "random"
+					table_id: 2190014521323774791L
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,156 @@
+{
+ "values": [
+  {
+   "id": "ancientstructures:japanese_pagoda",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:japanese_temple",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:mayan_ruins",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:mayan_temple",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:mayan_temple2",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:mayan_temple3",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:roman_bath",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:roman_ruined_temple",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:roman_tombstone",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:ruined_german_village",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:aspen_manor_1",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:aspen_manor_2",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:bog_trial",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:clown_caravan_plains",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:clown_caravan_savanna",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:clown_caravan_taiga",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:farm",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:firewell",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:mound_of_hounds",
+   "required": false
+  },
+  {
+   "id": "chinese:chinese_camp",
+   "required": false
+  },
+  {
+   "id": "edo_japan:mini_cemetary",
+   "required": false
+  },
+  {
+   "id": "hedges_bestiary:plombo_territory",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:raid_camp",
+   "required": false
+  },
+  {
+   "id": "iceandfire:graveyard",
+   "required": false
+  },
+  {
+   "id": "laputa:laputas",
+   "required": false
+  },
+  {
+   "id": "laputa:old_research_3",
+   "required": false
+  },
+  {
+   "id": "minecolonies:ship",
+   "required": false
+  },
+  {
+   "id": "minecraft:mineshaft",
+   "required": false
+  },
+  {
+   "id": "minecraft:mineshaft_mesa",
+   "required": false
+  },
+  {
+   "id": "minecraft:ocean_ruin_cold",
+   "required": false
+  },
+  {
+   "id": "minecraft:ocean_ruin_warm",
+   "required": false
+  },
+  {
+   "id": "minecraft:pillager_outpost",
+   "required": false
+  },
+  {
+   "id": "minecraft:swamp_hut",
+   "required": false
+  },
+  {
+   "id": "supplementaries:galleon",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:mound",
+   "required": false
+  },
+  {
+   "id": "thaumictwilight:cult_small_camp",
+   "required": false
+  },
+  {
+   "id": "twilightforest:camp",
+   "required": false
+  },
+  {
+   "id": "voidinspire:abandoned_laboratory",
+   "required": false
+  }
+ ]
+}

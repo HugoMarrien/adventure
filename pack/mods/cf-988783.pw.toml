@@ -1,0 +1,8 @@
+name = "Celestial Core"
+filename = "celestial_core-2.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "632c59ff831e111694dc66129e0226b3dc167c5c0a145713894877b0983c8690"
+url = "https://edge.forgecdn.net/files/8872/40/celestial_core-2.0.2.jar"

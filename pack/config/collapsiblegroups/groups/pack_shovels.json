@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_shovels",
+    "name":  "Shovels",
+    "enabled":  true,
+    "priority":  -11,
+    "icon":  "minecraft:iron_shovel",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:shovels"
+                               }
+                           ]
+               }
+}

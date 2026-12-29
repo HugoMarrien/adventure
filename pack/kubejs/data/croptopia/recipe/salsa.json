@@ -1,0 +1,30 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl"
+  },
+  "recipe_book_tab": "meals",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "croptopiadelight:tomato"
+    },
+    {
+      "tag": "croptopiadelight:chilepepper"
+    },
+    {
+      "tag": "croptopiadelight:tomatillo"
+    },
+    {
+      "item": "croptopia:lime"
+    },
+    {
+      "item": "expandeddelight:salt"
+    }
+  ],
+  "result": {
+    "id": "croptopia:salsa",
+    "count": 4
+  }
+}

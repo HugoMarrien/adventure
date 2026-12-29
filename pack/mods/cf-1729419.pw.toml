@@ -1,0 +1,8 @@
+name = "Bosses'Rise Delight"
+filename = "bossesrise-delight-1.21.1-neoforge-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "dd24068fa9e12290f6b2c1051d531ae2e8ddc4412cf007737a636858fdd0ed11"
+url = "https://edge.forgecdn.net/files/9471/979/bossesrise-delight-1.21.1-neoforge-1.1.0.jar"

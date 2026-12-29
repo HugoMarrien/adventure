@@ -1,0 +1,8 @@
+name = "Farmer's Cutting: BetterNether"
+filename = "farmers-cutting-betternether-1.21.1-1.0-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ffe92d24649efd961547a478ca6efcf6d6af8f225ec38b458fba1806011dffb5"
+url = "https://cdn.modrinth.com/data/RFzQi5Io/versions/9k5240yQ/farmers-cutting-betternether-1.21.1-1.0-neoforge.jar"

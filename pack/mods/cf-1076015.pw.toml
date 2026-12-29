@@ -1,0 +1,8 @@
+name = "Farmer's Cutting: Quark"
+filename = "farmers-cutting-quark-1.21.1-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "cc7bb63dd64289d59c426c8d84694f922c2ce302dc9f3e0ebb28a9ab24c9740e"
+url = "https://cdn.modrinth.com/data/rH2QzhPh/versions/I8fsttD3/farmers-cutting-quark-1.21.1-1.0.jar"

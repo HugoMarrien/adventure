@@ -1,0 +1,8 @@
+name = "Spear Core"
+filename = "spearcore-1.21.1-neo-3.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "74553df7a76704f8c959c5224b725db25c9a834bd20994658473331e33fbd24b"
+url = "https://cdn.modrinth.com/data/V8rh24lv/versions/hZsb8z8L/spearcore-1.21.1-neo-3.3.2.jar"

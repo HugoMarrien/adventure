@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_doors",
+    "name":  "Doors",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:oak_door",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:doors"
+                               },
+                               {
+                                   "item_path_ends_with":  "_door"
+                               }
+                           ]
+               }
+}

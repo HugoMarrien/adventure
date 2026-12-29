@@ -1,0 +1,1205 @@
+{
+  "config_version": "2.0.43",
+  "config_datetime": "2026-12-27_12-00-00",
+  "general": {},
+  "structure_namespaces": [],
+  "structures": [],
+  "structure_sets": [
+    {
+      "name": "aether:bronze_dungeon",
+      "spacing": 9,
+      "separation": 6
+    },
+    {
+      "name": "aether:large_aercloud",
+      "spacing": 9,
+      "separation": 5
+    },
+    {
+      "name": "alexscaves:underground_cabin",
+      "spacing": 20,
+      "separation": 8
+    },
+    {
+      "name": "ancientstructures:german_buildings",
+      "spacing": 162,
+      "separation": 15
+    },
+    {
+      "name": "ancientstructures:japanese_buildings",
+      "spacing": 162,
+      "separation": 14
+    },
+    {
+      "name": "ancientstructures:mayan_buildings",
+      "spacing": 148,
+      "separation": 15
+    },
+    {
+      "name": "ancientstructures:roman_buildings",
+      "spacing": 148,
+      "separation": 15
+    },
+    {
+      "name": "apotheosis:towers",
+      "spacing": 54,
+      "separation": 32
+    },
+    {
+      "name": "aquamirae:shipwreck",
+      "spacing": 12,
+      "separation": 5
+    },
+    {
+      "name": "ars_elemental:starbuncle_shrine",
+      "spacing": 135,
+      "separation": 68
+    },
+    {
+      "name": "ars_nouveau:wilden_den_set",
+      "spacing": 49,
+      "separation": 14
+    },
+    {
+      "name": "ars_zero:necropolis",
+      "spacing": 49,
+      "separation": 19
+    },
+    {
+      "name": "beautify:botanist_house_desert",
+      "spacing": 27,
+      "separation": 8
+    },
+    {
+      "name": "beautify:botanist_house_savanna",
+      "spacing": 27,
+      "separation": 8
+    },
+    {
+      "name": "beautify:botanist_house_taiga",
+      "spacing": 27,
+      "separation": 8
+    },
+    {
+      "name": "betterend:blossoming_spires_house",
+      "spacing": 36,
+      "separation": 13
+    },
+    {
+      "name": "betterend:blossoming_spires_ruins",
+      "spacing": 13,
+      "separation": 5
+    },
+    {
+      "name": "betterend:chorus_forest_fallen_tree",
+      "spacing": 14,
+      "separation": 6
+    },
+    {
+      "name": "betterend:chorus_forest_ruins",
+      "spacing": 16,
+      "separation": 6
+    },
+    {
+      "name": "betterend:chorus_forest_stump",
+      "spacing": 16,
+      "separation": 8
+    },
+    {
+      "name": "betterend:crashed_ship",
+      "spacing": 32,
+      "separation": 14
+    },
+    {
+      "name": "betterend:end_bridge",
+      "spacing": 14,
+      "separation": 5
+    },
+    {
+      "name": "betterend:end_lake",
+      "spacing": 8,
+      "separation": 1
+    },
+    {
+      "name": "betterend:end_lake_normal",
+      "spacing": 6,
+      "separation": 3
+    },
+    {
+      "name": "betterend:end_lake_rare",
+      "spacing": 8,
+      "separation": 3
+    },
+    {
+      "name": "betterend:end_village",
+      "spacing": 44,
+      "separation": 10
+    },
+    {
+      "name": "betterend:eternal_portal",
+      "spacing": 52,
+      "separation": 16
+    },
+    {
+      "name": "betterend:foggy_mushroomland_fallen_tree",
+      "spacing": 16,
+      "separation": 8
+    },
+    {
+      "name": "betterend:foggy_mushroomland_library",
+      "spacing": 21,
+      "separation": 10
+    },
+    {
+      "name": "betterend:foggy_mushroomland_ruins",
+      "spacing": 16,
+      "separation": 6
+    },
+    {
+      "name": "betterend:foggy_mushroomland_stump",
+      "spacing": 16,
+      "separation": 8
+    },
+    {
+      "name": "betterend:foggy_mushroomland_tree_house",
+      "spacing": 21,
+      "separation": 10
+    },
+    {
+      "name": "betterend:giant_ice_star",
+      "spacing": 21,
+      "separation": 10
+    },
+    {
+      "name": "betterend:giant_mossy_glowshroom",
+      "spacing": 21,
+      "separation": 10
+    },
+    {
+      "name": "betterend:lantern_woods_cabin",
+      "spacing": 21,
+      "separation": 10
+    },
+    {
+      "name": "betterend:lantern_woods_light_1",
+      "spacing": 21,
+      "separation": 10
+    },
+    {
+      "name": "betterend:lantern_woods_log",
+      "spacing": 16,
+      "separation": 8
+    },
+    {
+      "name": "betterend:lantern_woods_ruins",
+      "spacing": 18,
+      "separation": 8
+    },
+    {
+      "name": "betterend:lantern_woods_stump",
+      "spacing": 17,
+      "separation": 6
+    },
+    {
+      "name": "betterend:megalake",
+      "spacing": 5,
+      "separation": 1
+    },
+    {
+      "name": "betterend:mountain",
+      "spacing": 4,
+      "separation": 3
+    },
+    {
+      "name": "betterend:shadow_forest_fallen_log",
+      "spacing": 18,
+      "separation": 9
+    },
+    {
+      "name": "betterend:shadow_forest_ruins",
+      "spacing": 14,
+      "separation": 6
+    },
+    {
+      "name": "betterend:shadow_forest_small_mansion",
+      "spacing": 26,
+      "separation": 13
+    },
+    {
+      "name": "betterend:shadow_forest_stump",
+      "spacing": 18,
+      "separation": 9
+    },
+    {
+      "name": "betterend:small_island",
+      "spacing": 6,
+      "separation": 3
+    },
+    {
+      "name": "betterend:sulphuric_cave",
+      "spacing": 16,
+      "separation": 6
+    },
+    {
+      "name": "betterend:umbrella_jungle_house_1",
+      "spacing": 21,
+      "separation": 10
+    },
+    {
+      "name": "betterend:umbrella_jungle_house_2",
+      "spacing": 21,
+      "separation": 10
+    },
+    {
+      "name": "betterend:umbrella_jungle_jellyshroom_cluster",
+      "spacing": 21,
+      "separation": 10
+    },
+    {
+      "name": "betterend:umbrella_jungle_ruins",
+      "spacing": 14,
+      "separation": 6
+    },
+    {
+      "name": "betternether:altars",
+      "spacing": 46,
+      "separation": 18
+    },
+    {
+      "name": "betternether:gardens",
+      "spacing": 57,
+      "separation": 18
+    },
+    {
+      "name": "betternether:ghast_hive",
+      "spacing": 92,
+      "separation": 37
+    },
+    {
+      "name": "betternether:mega_lava_lake",
+      "spacing": 32,
+      "separation": 12
+    },
+    {
+      "name": "betternether:nether_city",
+      "spacing": 74,
+      "separation": 37
+    },
+    {
+      "name": "betternether:pillars",
+      "spacing": 44,
+      "separation": 18
+    },
+    {
+      "name": "betternether:portals",
+      "spacing": 46,
+      "separation": 17
+    },
+    {
+      "name": "betternether:pyramid",
+      "spacing": 51,
+      "separation": 18
+    },
+    {
+      "name": "betternether:respawn_points",
+      "spacing": 51,
+      "separation": 28
+    },
+    {
+      "name": "betternether:spawn_altar_ladder",
+      "spacing": 46,
+      "separation": 23
+    },
+    {
+      "name": "biomeswevegone:aspen_manors",
+      "spacing": 68,
+      "separation": 47
+    },
+    {
+      "name": "biomeswevegone:bog_trial",
+      "spacing": 54,
+      "separation": 40
+    },
+    {
+      "name": "biomeswevegone:dripstone_arches",
+      "spacing": 11,
+      "separation": 3
+    },
+    {
+      "name": "biomeswevegone:ironwood_gour_plateau",
+      "spacing": 5,
+      "separation": 1
+    },
+    {
+      "name": "biomeswevegone:large_cold_lake",
+      "spacing": 43,
+      "separation": 11
+    },
+    {
+      "name": "biomeswevegone:lush_arch",
+      "spacing": 11,
+      "separation": 3
+    },
+    {
+      "name": "biomeswevegone:prairie_houses",
+      "spacing": 51,
+      "separation": 32
+    },
+    {
+      "name": "biomeswevegone:red_rock_arches",
+      "spacing": 22,
+      "separation": 5
+    },
+    {
+      "name": "biomeswevegone:rugged_fossils",
+      "spacing": 11,
+      "separation": 8
+    },
+    {
+      "name": "biomeswevegone:sharpened_rocks",
+      "spacing": 16,
+      "separation": 4
+    },
+    {
+      "name": "biomeswevegone:villages",
+      "spacing": 46,
+      "separation": 11
+    },
+    {
+      "name": "block_factorys_bosses:dragon_tower",
+      "spacing": 130,
+      "separation": 32
+    },
+    {
+      "name": "block_factorys_bosses:kraken_ship",
+      "spacing": 70,
+      "separation": 32
+    },
+    {
+      "name": "block_factorys_bosses:sandworm_nest",
+      "spacing": 61,
+      "separation": 40
+    },
+    {
+      "name": "block_factorys_bosses:underworld_arena",
+      "spacing": 55,
+      "separation": 46
+    },
+    {
+      "name": "block_factorys_bosses:yeti_hideout",
+      "spacing": 49,
+      "separation": 35
+    },
+    {
+      "name": "born_in_chaos_v1:clown_caravan_plains",
+      "spacing": 162,
+      "separation": 11
+    },
+    {
+      "name": "born_in_chaos_v1:clown_caravan_savanna",
+      "spacing": 122,
+      "separation": 14
+    },
+    {
+      "name": "born_in_chaos_v1:clown_caravan_taiga",
+      "spacing": 108,
+      "separation": 11
+    },
+    {
+      "name": "born_in_chaos_v1:dark_tower_forest",
+      "spacing": 101,
+      "separation": 19
+    },
+    {
+      "name": "born_in_chaos_v1:dark_tower_plain",
+      "spacing": 115,
+      "separation": 19
+    },
+    {
+      "name": "born_in_chaos_v1:dark_tower_taiga",
+      "spacing": 101,
+      "separation": 14
+    },
+    {
+      "name": "born_in_chaos_v1:farm",
+      "spacing": 88,
+      "separation": 8
+    },
+    {
+      "name": "born_in_chaos_v1:firewell",
+      "spacing": 88,
+      "separation": 12
+    },
+    {
+      "name": "born_in_chaos_v1:grave_2003wise",
+      "spacing": 192,
+      "separation": 20
+    },
+    {
+      "name": "born_in_chaos_v1:grave_2_dling",
+      "spacing": 194,
+      "separation": 19
+    },
+    {
+      "name": "born_in_chaos_v1:grave_d_4rk_devil_x",
+      "spacing": 122,
+      "separation": 12
+    },
+    {
+      "name": "born_in_chaos_v1:grave_darktitan",
+      "spacing": 213,
+      "separation": 30
+    },
+    {
+      "name": "born_in_chaos_v1:grave_derivas",
+      "spacing": 182,
+      "separation": 20
+    },
+    {
+      "name": "born_in_chaos_v1:grave_euthymia",
+      "spacing": 202,
+      "separation": 20
+    },
+    {
+      "name": "born_in_chaos_v1:grave_feral",
+      "spacing": 192,
+      "separation": 19
+    },
+    {
+      "name": "born_in_chaos_v1:grave_fubuki_banzai",
+      "spacing": 170,
+      "separation": 20
+    },
+    {
+      "name": "born_in_chaos_v1:grave_memesus",
+      "spacing": 205,
+      "separation": 22
+    },
+    {
+      "name": "born_in_chaos_v1:grave_mike_and_rory",
+      "spacing": 173,
+      "separation": 12
+    },
+    {
+      "name": "born_in_chaos_v1:grave_nino_4416",
+      "spacing": 194,
+      "separation": 19
+    },
+    {
+      "name": "born_in_chaos_v1:grave_orion",
+      "spacing": 202,
+      "separation": 24
+    },
+    {
+      "name": "born_in_chaos_v1:grave_petasi",
+      "spacing": 182,
+      "separation": 20
+    },
+    {
+      "name": "born_in_chaos_v1:grave_plug",
+      "spacing": 202,
+      "separation": 20
+    },
+    {
+      "name": "born_in_chaos_v1:grave_rotborne",
+      "spacing": 197,
+      "separation": 14
+    },
+    {
+      "name": "born_in_chaos_v1:grave_somfunambulist",
+      "spacing": 202,
+      "separation": 24
+    },
+    {
+      "name": "born_in_chaos_v1:grave_tem_187",
+      "spacing": 232,
+      "separation": 12
+    },
+    {
+      "name": "born_in_chaos_v1:grave_the_gentleman_frog",
+      "spacing": 132,
+      "separation": 12
+    },
+    {
+      "name": "born_in_chaos_v1:gravecarrionexe",
+      "spacing": 202,
+      "separation": 19
+    },
+    {
+      "name": "born_in_chaos_v1:infernal_pumpkin",
+      "spacing": 49,
+      "separation": 8
+    },
+    {
+      "name": "born_in_chaos_v1:mound_of_hounds",
+      "spacing": 68,
+      "separation": 4
+    },
+    {
+      "name": "born_in_chaos_v1:observation_tower_forest",
+      "spacing": 88,
+      "separation": 16
+    },
+    {
+      "name": "born_in_chaos_v1:observation_tower_plains",
+      "spacing": 270,
+      "separation": 16
+    },
+    {
+      "name": "cataclysm:abandoned_structures",
+      "spacing": 36,
+      "separation": 22
+    },
+    {
+      "name": "cataclysm:amethyst_nest",
+      "spacing": 43,
+      "separation": 11
+    },
+    {
+      "name": "cataclysm:desert_structures",
+      "spacing": 36,
+      "separation": 22
+    },
+    {
+      "name": "cataclysm:ruined_citadel",
+      "spacing": 65,
+      "separation": 32
+    },
+    {
+      "name": "chinese:chinese_buildings",
+      "spacing": 65,
+      "separation": 22
+    },
+    {
+      "name": "create_sky_village:highwind_village",
+      "spacing": 389,
+      "separation": 130
+    },
+    {
+      "name": "create_sky_village:skyvillage",
+      "spacing": 518,
+      "separation": 130
+    },
+    {
+      "name": "createendergateway:abandoned_stations_end",
+      "spacing": 65,
+      "separation": 39
+    },
+    {
+      "name": "createendergateway:abandoned_stations_overworld",
+      "spacing": 101,
+      "separation": 40
+    },
+    {
+      "name": "createmechanicalcompanion:illager_workshop",
+      "spacing": 54,
+      "separation": 14
+    },
+    {
+      "name": "ec_ad:amber_fossil",
+      "spacing": 40,
+      "separation": 19
+    },
+    {
+      "name": "ec_ad:big_crater",
+      "spacing": 49,
+      "separation": 24
+    },
+    {
+      "name": "ec_ad:coralosaur_nest",
+      "spacing": 9,
+      "separation": 7
+    },
+    {
+      "name": "ec_ad:crater",
+      "spacing": 51,
+      "separation": 24
+    },
+    {
+      "name": "ec_ad:lushsaur",
+      "spacing": 8,
+      "separation": 7
+    },
+    {
+      "name": "ec_ad:obsidiceratops",
+      "spacing": 5,
+      "separation": 2
+    },
+    {
+      "name": "ec_ad:therimoss",
+      "spacing": 9,
+      "separation": 8
+    },
+    {
+      "name": "ecologics:desert_ruins",
+      "spacing": 43,
+      "separation": 19
+    },
+    {
+      "name": "edo_japan:edo_dungeon",
+      "spacing": 86,
+      "separation": 22
+    },
+    {
+      "name": "edo_japan:edo_illager",
+      "spacing": 86,
+      "separation": 22
+    },
+    {
+      "name": "edo_japan:edo_player",
+      "spacing": 221,
+      "separation": 43
+    },
+    {
+      "name": "edo_japan:edo_shrine",
+      "spacing": 65,
+      "separation": 22
+    },
+    {
+      "name": "edo_japan:edo_statue",
+      "spacing": 65,
+      "separation": 22
+    },
+    {
+      "name": "edo_japan:edo_temple",
+      "spacing": 86,
+      "separation": 22
+    },
+    {
+      "name": "endersdelight:end_house",
+      "spacing": 32,
+      "separation": 20
+    },
+    {
+      "name": "eternal_starlight:portal_ruins_cold",
+      "spacing": 49,
+      "separation": 40
+    },
+    {
+      "name": "eternal_starlight:portal_ruins_common",
+      "spacing": 49,
+      "separation": 40
+    },
+    {
+      "name": "eternal_starlight:portal_ruins_desert",
+      "spacing": 49,
+      "separation": 40
+    },
+    {
+      "name": "eternal_starlight:portal_ruins_forest",
+      "spacing": 49,
+      "separation": 40
+    },
+    {
+      "name": "eternal_starlight:portal_ruins_jungle",
+      "spacing": 49,
+      "separation": 40
+    },
+    {
+      "name": "faerithia:cinder_watchtower",
+      "spacing": 20,
+      "separation": 8
+    },
+    {
+      "name": "faerithia:cloud_shrine",
+      "spacing": 17,
+      "separation": 7
+    },
+    {
+      "name": "faerithia:crystal_crypt",
+      "spacing": 22,
+      "separation": 9
+    },
+    {
+      "name": "faerithia:crystal_obelisk",
+      "spacing": 16,
+      "separation": 7
+    },
+    {
+      "name": "faerithia:elven_ruins",
+      "spacing": 18,
+      "separation": 8
+    },
+    {
+      "name": "faerithia:ember_beacon",
+      "spacing": 22,
+      "separation": 9
+    },
+    {
+      "name": "faerithia:ember_shrine",
+      "spacing": 17,
+      "separation": 7
+    },
+    {
+      "name": "faerithia:fae_ring",
+      "spacing": 17,
+      "separation": 7
+    },
+    {
+      "name": "faerithia:glow_grotto",
+      "spacing": 20,
+      "separation": 8
+    },
+    {
+      "name": "faerithia:imp_warren",
+      "spacing": 18,
+      "separation": 8
+    },
+    {
+      "name": "faerithia:lurker_den",
+      "spacing": 24,
+      "separation": 10
+    },
+    {
+      "name": "faerithia:obsidian_obelisk",
+      "spacing": 16,
+      "separation": 7
+    },
+    {
+      "name": "faerithia:rift_shrine",
+      "spacing": 49,
+      "separation": 16
+    },
+    {
+      "name": "faerithia:sky_chapel",
+      "spacing": 20,
+      "separation": 8
+    },
+    {
+      "name": "faerithia:star_crater",
+      "spacing": 16,
+      "separation": 7
+    },
+    {
+      "name": "faerithia:tyrant_statue",
+      "spacing": 24,
+      "separation": 10
+    },
+    {
+      "name": "faerithia:waygate_shrine",
+      "spacing": 20,
+      "separation": 8
+    },
+    {
+      "name": "faerithia:wishing_well",
+      "spacing": 22,
+      "separation": 9
+    },
+    {
+      "name": "gardentrails:rotten_trees",
+      "spacing": 27,
+      "separation": 11
+    },
+    {
+      "name": "hedges_bestiary:dawn_dove_nest",
+      "spacing": 43,
+      "separation": 19
+    },
+    {
+      "name": "hedges_bestiary:plombo_territory",
+      "spacing": 43,
+      "separation": 19
+    },
+    {
+      "name": "hedges_bestiary:zappet_roost",
+      "spacing": 43,
+      "separation": 22
+    },
+    {
+      "name": "hellish_trials:minor_structures",
+      "spacing": 52,
+      "separation": 29
+    },
+    {
+      "name": "hollowmarch:air",
+      "spacing": 473,
+      "separation": 297
+    },
+    {
+      "name": "hollowmarch:beach",
+      "spacing": 135,
+      "separation": 54
+    },
+    {
+      "name": "hollowmarch:common_land",
+      "spacing": 124,
+      "separation": 47
+    },
+    {
+      "name": "hollowmarch:dark_forest_taiga",
+      "spacing": 176,
+      "separation": 94
+    },
+    {
+      "name": "hollowmarch:desert",
+      "spacing": 132,
+      "separation": 68
+    },
+    {
+      "name": "hollowmarch:jungle",
+      "spacing": 127,
+      "separation": 61
+    },
+    {
+      "name": "hollowmarch:nether",
+      "spacing": 147,
+      "separation": 63
+    },
+    {
+      "name": "hollowmarch:ocean",
+      "spacing": 124,
+      "separation": 54
+    },
+    {
+      "name": "hollowmarch:winter",
+      "spacing": 151,
+      "separation": 74
+    },
+    {
+      "name": "iceandfire:cyclops_cave",
+      "spacing": 38,
+      "separation": 14
+    },
+    {
+      "name": "iceandfire:dragon_cave",
+      "spacing": 46,
+      "separation": 24
+    },
+    {
+      "name": "iceandfire:dragon_roost",
+      "spacing": 43,
+      "separation": 19
+    },
+    {
+      "name": "iceandfire:gorgon_temple",
+      "spacing": 43,
+      "separation": 16
+    },
+    {
+      "name": "iceandfire:graveyard",
+      "spacing": 54,
+      "separation": 24
+    },
+    {
+      "name": "iceandfire:hydra_cave",
+      "spacing": 43,
+      "separation": 16
+    },
+    {
+      "name": "iceandfire:mausoleum",
+      "spacing": 43,
+      "separation": 16
+    },
+    {
+      "name": "iceandfire:pixie_village",
+      "spacing": 30,
+      "separation": 14
+    },
+    {
+      "name": "iceandfire:siren_island",
+      "spacing": 54,
+      "separation": 22
+    },
+    {
+      "name": "joshie:village_ocean",
+      "spacing": 65,
+      "separation": 16
+    },
+    {
+      "name": "laputa:laputas",
+      "spacing": 1336,
+      "separation": 817
+    },
+    {
+      "name": "laputa:observatory",
+      "spacing": 135,
+      "separation": 62
+    },
+    {
+      "name": "laputa:old_aerium_generator",
+      "spacing": 135,
+      "separation": 94
+    },
+    {
+      "name": "laputa:old_monolith",
+      "spacing": 135,
+      "separation": 47
+    },
+    {
+      "name": "laputa:old_research_3",
+      "spacing": 135,
+      "separation": 108
+    },
+    {
+      "name": "laputa:old_research_5",
+      "spacing": 122,
+      "separation": 115
+    },
+    {
+      "name": "laputa:staircase_to_heaven",
+      "spacing": 128,
+      "separation": 88
+    },
+    {
+      "name": "laputa:staircase_to_heaven_desert",
+      "spacing": 115,
+      "separation": 61
+    },
+    {
+      "name": "legendary_monsters:ancient_stronghold",
+      "spacing": 88,
+      "separation": 47
+    },
+    {
+      "name": "legendary_monsters:ancient_tower_remains",
+      "spacing": 84,
+      "separation": 46
+    },
+    {
+      "name": "legendary_monsters:cloudy_temple",
+      "spacing": 135,
+      "separation": 94
+    },
+    {
+      "name": "legendary_monsters:collapsed_kingdom",
+      "spacing": 148,
+      "separation": 108
+    },
+    {
+      "name": "legendary_monsters:frostbitten_temple",
+      "spacing": 51,
+      "separation": 38
+    },
+    {
+      "name": "legendary_monsters:lava_eater_spawn",
+      "spacing": 41,
+      "separation": 25
+    },
+    {
+      "name": "legendary_monsters:mossy_temple",
+      "spacing": 47,
+      "separation": 32
+    },
+    {
+      "name": "legendary_monsters:ruined_pyramid",
+      "spacing": 54,
+      "separation": 40
+    },
+    {
+      "name": "legendary_monsters:shulker_tower",
+      "spacing": 84,
+      "separation": 46
+    },
+    {
+      "name": "legendary_monsters:skeletosaurus_nest",
+      "spacing": 40,
+      "separation": 26
+    },
+    {
+      "name": "legendary_monsters:soul_fortress_remains",
+      "spacing": 40,
+      "separation": 30
+    },
+    {
+      "name": "legendary_monsters:space_station",
+      "spacing": 143,
+      "separation": 98
+    },
+    {
+      "name": "legendary_monsters:warped_fungussus_nest",
+      "spacing": 23,
+      "separation": 12
+    },
+    {
+      "name": "minecolonies:amazon_camp",
+      "spacing": 74,
+      "separation": 34
+    },
+    {
+      "name": "minecolonies:barbarian_camp",
+      "spacing": 74,
+      "separation": 34
+    },
+    {
+      "name": "minecolonies:desert_camp",
+      "spacing": 74,
+      "separation": 34
+    },
+    {
+      "name": "minecolonies:empty_colony",
+      "spacing": 128,
+      "separation": 61
+    },
+    {
+      "name": "minecolonies:ship",
+      "spacing": 74,
+      "separation": 34
+    },
+    {
+      "name": "mowziesmobs:frostmaw_spawns",
+      "spacing": 49,
+      "separation": 19
+    },
+    {
+      "name": "mowziesmobs:monasteries",
+      "spacing": 49,
+      "separation": 19
+    },
+    {
+      "name": "mowziesmobs:umvuthana_groves",
+      "spacing": 49,
+      "separation": 19
+    },
+    {
+      "name": "mowziesmobs:wrought_chambers",
+      "spacing": 49,
+      "separation": 19
+    },
+    {
+      "name": "netherdepthsupgrade:nether_fotress_piece",
+      "spacing": 51,
+      "separation": 21
+    },
+    {
+      "name": "notenoughtrials:trial_safehouse",
+      "spacing": 59,
+      "separation": 24
+    },
+    {
+      "name": "notenoughtrials:trial_safehouse_nether",
+      "spacing": 51,
+      "separation": 21
+    },
+    {
+      "name": "olympusmythology:celestial_parthenon",
+      "spacing": 40,
+      "separation": 14
+    },
+    {
+      "name": "supplementaries:galleons",
+      "spacing": 62,
+      "separation": 32
+    },
+    {
+      "name": "supplementaries:road_signs",
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "thaumaturge:eldritch_obelisks",
+      "spacing": 51,
+      "separation": 22
+    },
+    {
+      "name": "thaumaturge:mounds",
+      "spacing": 51,
+      "separation": 22
+    },
+    {
+      "name": "the_bumblezone:honey_cave_room",
+      "spacing": 6,
+      "separation": 3
+    },
+    {
+      "name": "twilightforest:fallen_trunk",
+      "spacing": 9,
+      "separation": 6
+    },
+    {
+      "name": "underground_villages:underground_villages",
+      "spacing": 62,
+      "separation": 22
+    },
+    {
+      "name": "underwater_village:cold_big_gate",
+      "spacing": 101,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:cold_broken_house",
+      "spacing": 101,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:cold_fountain",
+      "spacing": 81,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:cold_gate",
+      "spacing": 81,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:dungeon",
+      "spacing": 108,
+      "separation": 61
+    },
+    {
+      "name": "underwater_village:library",
+      "spacing": 101,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:ruins",
+      "spacing": 101,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:shrine",
+      "spacing": 81,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:small_gate",
+      "spacing": 101,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:temple",
+      "spacing": 81,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:temple_broken",
+      "spacing": 81,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:temple_ruins",
+      "spacing": 81,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:tower",
+      "spacing": 101,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:warm_big_gate",
+      "spacing": 101,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:warm_broken_house",
+      "spacing": 81,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:warm_fountain",
+      "spacing": 101,
+      "separation": 40
+    },
+    {
+      "name": "underwater_village:warm_gate",
+      "spacing": 81,
+      "separation": 40
+    },
+    {
+      "name": "voidinspire:abandoned_laboratory",
+      "spacing": 49,
+      "separation": 19
+    }
+  ],
+  "structure_template_pools": []
+}

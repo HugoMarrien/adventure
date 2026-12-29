@@ -1,0 +1,8 @@
+name = "Titam Library"
+filename = "titamlib-neoforge-1.21.1-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "06946193f3f17707eb74608d429e0bc82139306f9d2412db6063295ef1938178"
+url = "https://edge.forgecdn.net/files/10400/882/titamlib-neoforge-1.21.1-1.0.4.jar"

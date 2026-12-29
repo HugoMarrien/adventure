@@ -1,0 +1,8 @@
+name = "SLM: Codex"
+filename = "SLM-Codex-1.5-1.21.1+[NeoForge].jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c6ee4a040a8868910f3e47aad0a27a47cc9bdc1d23d89f2f6b84f6169e1054ed"
+url = "https://edge.forgecdn.net/files/9121/0/SLM-Codex-1.5-1.21.1%2B%5BNeoForge%5D.jar"

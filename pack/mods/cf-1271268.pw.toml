@@ -1,0 +1,8 @@
+name = "Twilight Forest - Dungeons & Villages"
+filename = "tf_dnv-neoforge-2.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "3c403356b1efa7640426039c6fb03e0468c78191accccd62d7d9d778eab45083"
+url = "https://cdn.modrinth.com/data/eDeSn4Ds/versions/VkpANa50/tf_dnv-neoforge-2.0.3.jar"

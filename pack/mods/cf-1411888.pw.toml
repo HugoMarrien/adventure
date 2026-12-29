@@ -1,0 +1,8 @@
+name = "Twilight Forest: Berry Overgrown (official addon)"
+filename = "berry_overgrown-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c9b48ecd9bd8649fe634dcf38f9b98a619ad3e912a6696ad080bf0a39313d979"
+url = "https://edge.forgecdn.net/files/7369/755/berry_overgrown-1.0.0.jar"

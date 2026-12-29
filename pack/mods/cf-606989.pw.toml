@@ -1,0 +1,8 @@
+name = "Underground Villages"
+filename = "UndergroundVillages-neoforge-1.21.1-4.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ac0ab60eca797feec5e66e444098a404c1cb1a3e7727c5b5c2ef65d5dd9685e8"
+url = "https://edge.forgecdn.net/files/6722/723/UndergroundVillages-neoforge-1.21.1-4.0.3.jar"

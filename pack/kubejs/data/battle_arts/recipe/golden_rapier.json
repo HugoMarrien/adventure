@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "i",
+    "I"
+  ],
+  "key": {
+    "i": {
+      "item": "minecraft:gold_ingot"
+    },
+    "I": {
+      "item": "battle_arts:golden_bayonet"
+    }
+  },
+  "result": {
+    "id": "battle_arts:golden_rapier",
+    "count": 1
+  }
+}

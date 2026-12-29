@@ -1,0 +1,8 @@
+name = "Oh The Biomes We've Gone"
+filename = "Oh-The-Biomes-Weve-Gone-NeoForge-2.6.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e6e59b6a226a9d2b44c9806f4cca1ea2697f33b6bb8df89362c62e2239685b2a"
+url = "https://cdn.modrinth.com/data/NTi7d3Xc/versions/NRxM0osj/Oh-The-Biomes-Weve-Gone-NeoForge-2.6.4.jar"

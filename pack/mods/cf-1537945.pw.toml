@@ -1,0 +1,8 @@
+name = "Create Aeronautics: Gadgets & Gizmos"
+filename = "gadgets-and-gizmos-bundled-2.2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "3673082959852038b627f928b97e7b982f0c6ecdaa4e8bf2a79ccf13855b81e9"
+url = "https://cdn.modrinth.com/data/Sza3GgEL/versions/w3qG0M47/gadgets-and-gizmos-bundled-2.2.4.jar"

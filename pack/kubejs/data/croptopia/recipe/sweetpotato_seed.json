@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "croptopiadelight:sweetpotato"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "expandeddelight:sweet_potato",
+        "count": 1
+      },
+      "chance": 1.0
+    },
+    {
+      "item": {
+        "id": "expandeddelight:sweet_potato",
+        "count": 1
+      },
+      "chance": 0.5
+    }
+  ],
+  "tool": {
+    "tag": "croptopiadelight:tools/knives"
+  }
+}

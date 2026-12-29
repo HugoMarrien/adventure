@@ -1,0 +1,8 @@
+name = "Artifacts"
+filename = "artifacts-neoforge-13.2.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6"
+url = "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar"

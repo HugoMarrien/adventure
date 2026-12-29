@@ -1,0 +1,30 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "croptopiadelight:onion"
+    },
+    {
+      "tag": "croptopiadelight:chilepepper"
+    },
+    {
+      "item": "croptopia:flour"
+    },
+    {
+      "item": "expandeddelight:salt"
+    },
+    {
+      "item": "croptopia:corn_husk"
+    },
+    {
+      "tag": "croptopiadelight:raw_chicken"
+    }
+  ],
+  "result": {
+    "id": "croptopia:tamales",
+    "count": 1
+  }
+}

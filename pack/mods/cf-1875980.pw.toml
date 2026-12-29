@@ -1,0 +1,8 @@
+name = "Ars Weave"
+filename = "ars_weave-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "0b3b164d09ea2261231365e4c4e1637308f7106765005e6e4ab1237db4f215b5"
+url = "https://edge.forgecdn.net/files/10335/941/ars_weave-2.0.0.jar"

@@ -1,0 +1,8 @@
+name = "Domum Ornamentum"
+filename = "domum-ornamentum-1.0.237-snapshot-main.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1c420344edbf2c78837dfa3137a29bb65cffe24c01b5c57df9546c33ae24bb77"
+url = "https://edge.forgecdn.net/files/9394/376/domum-ornamentum-1.0.237-snapshot-main.jar"

@@ -1,0 +1,34 @@
+{
+    "schema_version":  1,
+    "id":  "pack_storage_chests",
+    "name":  "Sophisticated Chests",
+    "enabled":  true,
+    "priority":  20,
+    "icon":  "sophisticatedstorage:chest",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "sophisticatedstorage"
+                                               },
+                                               {
+                                                   "item_path_ends_with":  "chest"
+                                               }
+                                           ]
+                               },
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "thaumaturgetechcompats"
+                                               },
+                                               {
+                                                   "item_path_ends_with":  "chest"
+                                               }
+                                           ]
+                               }
+                           ]
+               }
+}

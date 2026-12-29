@@ -1,0 +1,156 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/woodland",
+ "spawners": [
+  {
+   "type": "minecraft:zombie_villager",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "minecraft:witch",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "minecraft:glow_squid",
+   "weight": 10,
+   "minCount": 4,
+   "maxCount": 6
+  },
+  {
+   "type": "minecraft:enderman",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:bat",
+   "weight": 10,
+   "minCount": 8,
+   "maxCount": 8
+  },
+  {
+   "type": "aquaculture:brown_trout",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "aquaculture:muskellunge",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "aquaculture:perch",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 6
+  },
+  {
+   "type": "aquaculture:smallmouth_bass",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "naturalist:boar",
+   "weight": 10,
+   "minCount": 3,
+   "maxCount": 4
+  },
+  {
+   "type": "naturalist:lizard",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "iceandfire:troll",
+   "weight": 60,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "fangs_n_claws:wild_wolf",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 4
+  },
+  {
+   "type": "fangs_n_claws:owlbear",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "naturalist:bear",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "naturalist:black_bear",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "naturalist:deer",
+   "weight": 10,
+   "minCount": 3,
+   "maxCount": 5
+  },
+  {
+   "type": "minecraft:fox",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "minecraft:rabbit",
+   "weight": 10,
+   "minCount": 2,
+   "maxCount": 3
+  },
+  {
+   "type": "alexsmobs:tasmanian_devil",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "alexsmobs:skunk",
+   "weight": 7,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "mothlight:wild_moth",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "alexsmobs:sugar_glider",
+   "weight": 15,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "moremonstersanimals:squirrel",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "mothlight:lumen",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

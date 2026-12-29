@@ -1,0 +1,118 @@
+#INTERNAL MIGRATION ONLY. Leave this value unchanged; it becomes 2 after the existing one-time migration.
+#This is a server config, normally stored in world/serverconfig/ascensionpets-server.toml.
+#Edit with the world/server stopped, then reopen it. Existing valid custom values are kept; do not delete the file to update.
+# Default: 0
+# Range: 0 ~ 2
+balanceRevision = 2
+
+#PET LEVELS AND COMBAT XP. These settings belong to this world/server.
+[progression]
+	#Global level ceiling, from 2 to 300. It also limits pets already saved in this world.
+	#Each pet starts with its own cap of 50. Use Pet Core I at level 50 for cap 100, II at 100 for 200, III at 200 for 300.
+	#The usable cap is the lower of this setting and the pet's unlocked cap. This does not grant levels or core unlocks.
+	# Default: 300
+	# Range: 2 ~ 300
+	maximumLevel = 300
+	#XP needed to advance from level 1. Range: 1 to 1000000 XP.
+	#With rank XP, this scales the entire rankEndXp curve: 100 keeps its listed targets; 200 doubles them.
+	#With legacy linear XP, this is the starting cost. Changing costs does not reset a pet's saved XP.
+	# Default: 100
+	# Range: 1 ~ 1000000
+	firstLevelXp = 100
+	#LEGACY LINEAR XP ONLY. Extra XP cost per level, from 0 to 1000000; ignored while useLegacyLinearXp is false.
+	#Cost at level L = firstLevelXp + (L - 1) * extraXpPerLevel. Example: 100 + (3 - 1) * 50 = 200 XP at level 3.
+	#The existing one-time migration may enable legacy XP when it finds custom old XP costs.
+	# Default: 50
+	# Range: 0 ~ 1000000
+	extraXpPerLevel = 50
+	#Legacy compatibility switch: false uses the eight rankEndXp targets; true uses the linear XP formula.
+	#When true, rankEndXp is ignored. Keep an existing custom value unless you intend to change XP costs.
+	useLegacyLinearXp = false
+	#Eight targets, in order, for levels 15, 35, 60, 90, 125, 165, 210, 300.
+	#Use exactly eight finite decimal numbers (for example 1.0), from lowest to highest; equal neighbors are allowed.
+	#XP cost targets, not stat multipliers or total XP to reach a level. Level 1 starts at firstLevelXp.
+	#With firstLevelXp = 100, 125.0 in slot 1 means 125 XP to advance from level 15. firstLevelXp scales every target.
+	#Costs interpolate linearly between targets, then round to whole XP. Ignored while useLegacyLinearXp is true.
+	rankEndXp = [125.0, 175.0, 250.0, 350.0, 500.0, 700.0, 1000.0, 1500.0]
+	#LEGACY / UNUSED. Retained to read old files; this setting no longer awards or shares any kill XP.
+	#Changing it has no gameplay effect. Use combatDamageXpPerHealth for a pet's own damage XP.
+	# Default: 25
+	# Range: 0 ~ 100000
+	hostileKillXpPool = 25
+	#XP per actual HP removed by this pet, from 0.0 to 1000000.0. Paid only after the victim's death is confirmed.
+	#At 0.25, this pet dealing 20 actual HP earns 5 XP after death. Two HP equal one heart; blocked damage and overkill do not count.
+	#The owner's damage is not copied to the pet. Fire or another finishing blow can still pay this pet's earlier recorded contribution.
+	#Owner activity, companion range and accompanying-pet checks must pass when damage is recorded.
+	# Default: 0.25
+	# Range: 0.0 ~ 1000000.0
+	combatDamageXpPerHealth = 0.25
+	#Combat XP recording range in blocks, from 4.0 to 128.0. Default: 32 blocks.
+	#Both the pet and the victim must be within this distance of the living, non-spectator owner in the same dimension.
+	#This does not change follow AI or menu distance. Use menu.accessRange for menu/core access.
+	# Default: 32.0
+	# Range: 4.0 ~ 128.0
+	companionRange = 32.0
+	#How recently the owner must have moved or attacked for pet combat XP, in server ticks: 20 ticks = 1 second at normal speed.
+	#Default 1200 = 60 seconds; range 20 to 12000 = 1 to 600 seconds. Movement is checked once per second.
+	#Pet attacks alone do not refresh the owner's activity. Sitting/waiting pets do not record XP damage.
+	# Default: 1200
+	# Range: 20 ~ 12000
+	ownerActivityTicks = 1200
+
+#PET STAT CURVES. Existing owned pets use these curves too; normal bonus refresh is once per second.
+#Multipliers: 1.0 = normal, 1.5 = 50% more, 2.0 = twice the base stat. These are not flat points per level.
+[bonuses]
+	#Eight targets, in order, for levels 15, 35, 60, 90, 125, 165, 210, 300.
+	#Use exactly eight finite decimal numbers (for example 1.0), from lowest to highest; equal neighbors are allowed.
+	#Maximum-health multipliers relative to the pet's base health. Example: 20 base HP * 1.5 = 30 maximum HP.
+	#Level 1 starts at 1.0; between targets the multiplier follows the existing geometric curve. Range: 1.0 to 20.0.
+	#This does not add fixed HP each level. Changing maximum HP preserves the current health percentage.
+	healthMultipliers = [1.1, 1.2, 1.5, 2.0, 3.0, 4.0, 10.0, 20.0]
+	#Eight targets, in order, for levels 15, 35, 60, 90, 125, 165, 210, 300.
+	#Use exactly eight finite decimal numbers (for example 1.0), from lowest to highest; equal neighbors are allowed.
+	#Outgoing damage multipliers. Example: a 4-damage hit * 1.5 = 6 damage before later combat reductions.
+	#Level 1 starts at 1.0; targets interpolate geometrically. Range: 1.0 to 10.0. This is not flat damage per level.
+	attackMultipliers = [1.0473684210526315, 1.118421052631579, 1.236842105263158, 1.4736842105263157, 1.9473684210526314, 2.894736842105263, 4.789473684210526, 10.0]
+	#Eight targets, in order, for levels 15, 35, 60, 90, 125, 165, 210, 300.
+	#Use exactly eight finite decimal numbers (for example 1.0), from lowest to highest; equal neighbors are allowed.
+	#Movement and supported flying-speed attribute multipliers: 1.0 = normal, 1.5 = 50% faster, 2.0 = twice base speed.
+	#Level 1 starts at 1.0; targets interpolate geometrically. Range: 1.0 to 2.0. A pet must have the relevant attribute.
+	speedMultipliers = [1.025, 1.05, 1.075, 1.125, 1.25, 1.5, 1.75, 2.0]
+	#Eight targets, in order, for levels 15, 35, 60, 90, 125, 165, 210, 300.
+	#Use exactly eight finite decimal numbers (for example 1.0), from lowest to highest; equal neighbors are allowed.
+	#Extra armor points, not multipliers or percent reduction. Example: 4.0 means four added armor points (two armor icons).
+	#Level 1 adds 0. Targets follow the existing curve and the result rounds to whole armor points. Range: 0.0 to 20.0.
+	extraArmorPoints = [0.6315789473684211, 1.2631578947368423, 2.105263157894737, 3.1578947368421053, 5.2631578947368425, 7.368421052631579, 10.526315789473685, 20.0]
+	#LEGACY MIGRATION ONLY. This is NOT fixed HP per level and does not control the current health curve.
+	#An old non-default value can trigger one-time health-curve conversion if healthMultipliers is still default.
+	#After balanceRevision reaches 2 it has no gameplay effect. Use healthMultipliers; keep this field for old-file compatibility.
+	# Default: 0.02
+	# Range: 0.0 ~ 0.2
+	healthPerLevel = 0.02
+	#LEGACY MIGRATION ONLY. Old health bonus ceiling, expressed as a fraction: 0.5 = +50% (1.5x base health).
+	#During the existing one-time conversion, this sets the final migrated health multiplier to 1 + this value.
+	#After balanceRevision reaches 2 it has no gameplay effect. Use healthMultipliers for current stat targets.
+	# Default: 0.5
+	# Range: 0.0 ~ 3.0
+	maximumHealthBonus = 0.5
+	#LEGACY MIGRATION ONLY. This is NOT fixed damage per level and does not control the current damage curve.
+	#An old non-default value can trigger one-time attack-curve conversion if attackMultipliers is still default.
+	#After balanceRevision reaches 2 it has no gameplay effect. Use attackMultipliers; keep this field for old-file compatibility.
+	# Default: 0.01
+	# Range: 0.0 ~ 0.2
+	attackPerLevel = 0.01
+	#LEGACY MIGRATION ONLY. Old attack bonus ceiling, expressed as a fraction: 0.25 = +25% (1.25x damage).
+	#During the existing one-time conversion, this sets the final migrated attack multiplier to 1 + this value.
+	#After balanceRevision reaches 2 it has no gameplay effect. Use attackMultipliers for current stat targets.
+	# Default: 0.25
+	# Range: 0.0 ~ 3.0
+	maximumAttackBonus = 0.25
+
+#PET MENU AND CORE ACCESS. Separate from the combat XP range.
+[menu]
+	#Access distance in blocks for your loaded pets in this dimension: menu list, settings, commands and held-core checks.
+	#Default: 32.0; range: 4.0 to 64.0 blocks. The menu lists at most 64 pets. This does not summon or load distant pets.
+	#A core still needs a normal right-click on your pet; increasing this range does not extend normal interaction reach.
+	# Default: 32.0
+	# Range: 4.0 ~ 64.0
+	accessRange = 32.0

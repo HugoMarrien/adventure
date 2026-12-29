@@ -1,0 +1,8 @@
+name = "KubeJS Additions"
+filename = "kubejsadditions-neoforge-1.21.1-6.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9f79c78f1abbce6ba55410e8fb9fb222f359c6253d08229efa7bf7c03a64288f"
+url = "https://cdn.modrinth.com/data/BZemjxZb/versions/EK0wJfqY/kubejsadditions-neoforge-1.21.1-6.0.0.jar"

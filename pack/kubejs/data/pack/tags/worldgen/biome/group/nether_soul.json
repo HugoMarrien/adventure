@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "betternether:soul_plain",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:withered_abyss",
+   "required": false
+  },
+  {
+   "id": "minecraft:soul_sand_valley",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+name = "Create: Apokinetics"
+filename = "apokinetics-1.0.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "057428b8dfeac1f9d1ad20ba66320e4c11f1e39999eb5c07cddbdbff1d4b73f8"
+url = "https://cdn.modrinth.com/data/jRFvnLpf/versions/1W7DvoMk/apokinetics-1.0.12.jar"

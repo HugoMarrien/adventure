@@ -1,0 +1,8 @@
+name = "Redden's Stone Lanterns"
+filename = "reddensstonelantern-1.0.4-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "401bc898c2d11de178a8cdd1225874940e5a3a3baa9a2cc1137f817b6a8ed53e"
+url = "https://cdn.modrinth.com/data/plgWdsGJ/versions/uehlsDrT/reddensstonelantern-1.0.4-neoforge-1.21.1.jar"

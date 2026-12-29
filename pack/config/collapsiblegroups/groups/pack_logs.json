@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_logs",
+    "name":  "Logs and Wood",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:oak_log",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:logs"
+                               }
+                           ]
+               }
+}

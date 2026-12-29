@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_hoes",
+    "name":  "Hoes",
+    "enabled":  true,
+    "priority":  -11,
+    "icon":  "minecraft:iron_hoe",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:hoes"
+                               }
+                           ]
+               }
+}

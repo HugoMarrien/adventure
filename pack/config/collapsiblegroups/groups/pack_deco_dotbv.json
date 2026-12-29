@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_deco_dotbv",
+    "name":  "Vertical Plates and Edges",
+    "enabled":  true,
+    "priority":  -30,
+    "icon":  "minecraft:stone",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "namespace":  "dotbv"
+                               }
+                           ]
+               }
+}

@@ -1,0 +1,64 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:coniferous_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:field",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:fir_clearing",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:forested_field",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:hot_springs",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:maple_woods",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:black_forest",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:canadian_shield",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:cika_woods",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:coniferous_forest",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:dacite_ridges",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:maple_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:old_growth_pine_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:old_growth_spruce_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:taiga",
+   "required": false
+  }
+ ]
+}

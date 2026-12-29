@@ -1,0 +1,8 @@
+name = "Create Train Parts"
+filename = "create_train_parts-0.7.1-1.21.1-6.0.10-281.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "cff2e5a8b208d59509839d3912a7cc440d1711d13bdcc50b80378df5fa5ee040"
+url = "https://cdn.modrinth.com/data/h0bu4oDk/versions/NAN106Pt/create_train_parts-0.7.1-1.21.1-6.0.10-281.jar"

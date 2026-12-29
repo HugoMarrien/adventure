@@ -1,0 +1,8 @@
+name = "LDLib"
+filename = "ldlib2-neoforge-1.21.1-2.2.53-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7f5d2dff7ad5369a8a3e60251ec16c8565e0e83e954d2fb36e1c625e280d6862"
+url = "https://cdn.modrinth.com/data/B1CBVXHX/versions/Wb3n7vF2/ldlib2-neoforge-1.21.1-2.2.53-all.jar"

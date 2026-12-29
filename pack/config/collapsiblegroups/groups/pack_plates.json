@@ -1,0 +1,15 @@
+{
+    "schema_version":  1,
+    "id":  "pack_plates",
+    "name":  "Pressure Plates",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:oak_pressure_plate",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_ends_with":  "_pressure_plate"
+                               }
+                           ]
+               }
+}

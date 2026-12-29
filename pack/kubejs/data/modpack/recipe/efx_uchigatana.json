@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  d",
+    " g ",
+    "T  "
+  ],
+  "key": {
+    "d": {
+      "item": "minecraft:diamond"
+    },
+    "g": {
+      "item": "minecraft:gold_ingot"
+    },
+    "T": {
+      "item": "epicfight:diamond_tachi"
+    }
+  },
+  "result": {
+    "id": "epicfightx:efx_uchigatana",
+    "count": 1
+  }
+}

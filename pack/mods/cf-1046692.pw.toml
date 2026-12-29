@@ -1,0 +1,8 @@
+name = "Elemental Maces | 4 New Maces with Effects!"
+filename = "elementalmaces-neoforge-1.21-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5f015c9a8ff26ec2db322d332f22248bbe15852bb86296cbd9c0957422bb6d6e"
+url = "https://cdn.modrinth.com/data/ZRT4oxpT/versions/LPqN3ztB/elementalmaces-neoforge-1.21-1.0.0.jar"

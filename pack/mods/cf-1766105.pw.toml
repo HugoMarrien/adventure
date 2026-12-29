@@ -1,0 +1,8 @@
+name = "Astemir Re Lib"
+filename = "astemirlib_re-1.21.1-forge-1.5.3-SNAPSHOT.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "2db5d487a17de7447c78abf5e7fc13d44f26bdcdcccbfb5ef28cc2c2a94398cc"
+url = "https://cdn.modrinth.com/data/xMZpvyiF/versions/wQkCWcQf/astemirlib_re-1.21.1-forge-1.5.3-SNAPSHOT.jar"

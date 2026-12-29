@@ -1,0 +1,131 @@
+{
+	id: "31AE14155FCF2D72"
+	icon: {
+		id: "minecraft:bundle"
+	}
+	loot_size: 1
+	order_index: 0
+	use_title: true
+	rewards: [
+		{
+			id: "16DD9920CB11C4F4"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:bread"
+			}
+			count: 8
+			weight: 10.0f
+		}
+		{
+			id: "35D5C65F7297756D"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:torch"
+			}
+			count: 32
+			weight: 10.0f
+		}
+		{
+			id: "3FA35601A0181748"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:iron_ingot"
+			}
+			count: 6
+			weight: 8.0f
+		}
+		{
+			id: "12D39D53DC84AFF3"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:coal"
+			}
+			count: 16
+			weight: 8.0f
+		}
+		{
+			id: "34BF083F4254DED9"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:leather"
+			}
+			count: 6
+			weight: 6.0f
+		}
+		{
+			id: "367D3DE103A6FC66"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:arrow"
+			}
+			count: 32
+			weight: 6.0f
+		}
+		{
+			id: "13E7ED82BEB08922"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:string"
+			}
+			count: 8
+			weight: 5.0f
+		}
+		{
+			id: "3662FEF3D37BB7A7"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:gold_ingot"
+			}
+			count: 4
+			weight: 5.0f
+		}
+		{
+			id: "3054CFDA0B5120B1"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:lapis_lazuli"
+			}
+			count: 12
+			weight: 5.0f
+		}
+		{
+			id: "1A1E648236036325"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:redstone"
+			}
+			count: 16
+			weight: 5.0f
+		}
+		{
+			id: "3137278A1B05324C"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:ender_pearl"
+			}
+			count: 1
+			weight: 2.0f
+		}
+		{
+			id: "1C16AEA7951D108A"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:experience_bottle"
+			}
+			count: 4
+			weight: 4.0f
+		}
+	]
+}

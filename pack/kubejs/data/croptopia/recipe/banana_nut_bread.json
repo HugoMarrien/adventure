@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "croptopiadelight:nuts"
+    },
+    {
+      "item": "croptopia:banana"
+    },
+    {
+      "item": "croptopia:flour"
+    },
+    {
+      "item": "expandeddelight:cinnamon"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "croptopia:banana_nut_bread",
+    "count": 2
+  }
+}

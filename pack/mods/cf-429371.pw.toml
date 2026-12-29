@@ -1,0 +1,8 @@
+name = "KubeJS Create"
+filename = "kubejs-create-neoforge-2101.3.1-build.18.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "60fab77c339e5757a97a9a1e2d4019ed2a610bd46583d4353c9a13596e01e614"
+url = "https://edge.forgecdn.net/files/7213/667/kubejs-create-neoforge-2101.3.1-build.18.jar"

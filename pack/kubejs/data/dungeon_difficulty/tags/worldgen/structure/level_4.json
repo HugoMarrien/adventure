@@ -1,0 +1,190 @@
+{
+ "values": [
+  {
+   "id": "aether:gold_dungeon",
+   "required": false
+  },
+  {
+   "id": "ars_zero:necropolis",
+   "required": false
+  },
+  {
+   "id": "betternether:jungle_temples",
+   "required": false
+  },
+  {
+   "id": "betternether:nether_city",
+   "required": false
+  },
+  {
+   "id": "betternether:spawn_altar_ladder",
+   "required": false
+  },
+  {
+   "id": "cataclysm:acropolis",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ancient_factory",
+   "required": false
+  },
+  {
+   "id": "cataclysm:cursed_pyramid",
+   "required": false
+  },
+  {
+   "id": "cataclysm:frosted_prison",
+   "required": false
+  },
+  {
+   "id": "cataclysm:sunken_city",
+   "required": false
+  },
+  {
+   "id": "deep_aether:brass_dungeon",
+   "required": false
+  },
+  {
+   "id": "ec_ad:obsidiceratops",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:golem_forge",
+   "required": false
+  },
+  {
+   "id": "faerithia:brimstone_mine",
+   "required": false
+  },
+  {
+   "id": "faerithia:charred_chapel",
+   "required": false
+  },
+  {
+   "id": "faerithia:cinder_watchtower",
+   "required": false
+  },
+  {
+   "id": "faerithia:drake_nest",
+   "required": false
+  },
+  {
+   "id": "faerithia:fae_court",
+   "required": false
+  },
+  {
+   "id": "faerithia:hound_kennel",
+   "required": false
+  },
+  {
+   "id": "faerithia:imp_warren",
+   "required": false
+  },
+  {
+   "id": "faerithia:magma_forge",
+   "required": false
+  },
+  {
+   "id": "faerithia:ruined_gatehouse",
+   "required": false
+  },
+  {
+   "id": "faerithia:scorched_library",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:ancient_bastion",
+   "required": false
+  },
+  {
+   "id": "iceandfire:fire_dragon_cave",
+   "required": false
+  },
+  {
+   "id": "iceandfire:fire_dragon_roost",
+   "required": false
+  },
+  {
+   "id": "iceandfire:ice_dragon_cave",
+   "required": false
+  },
+  {
+   "id": "iceandfire:ice_dragon_roost",
+   "required": false
+  },
+  {
+   "id": "iceandfire:lightning_dragon_cave",
+   "required": false
+  },
+  {
+   "id": "iceandfire:lightning_dragon_roost",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:collapsed_kingdom",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:lava_eater_spawn",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:skeletosaurus_nest",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:soul_fortress_remains",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:warped_fungussus_nest",
+   "required": false
+  },
+  {
+   "id": "minecolonies:warpednetherlands_colony",
+   "required": false
+  },
+  {
+   "id": "minecraft:bastion_remnant",
+   "required": false
+  },
+  {
+   "id": "minecraft:fortress",
+   "required": false
+  },
+  {
+   "id": "netherdepthsupgrade:nether_fortress_piece",
+   "required": false
+  },
+  {
+   "id": "notenoughtrials:trial_safehouse_nether",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:throne_pillar",
+   "required": false
+  },
+  {
+   "id": "twilightforest:hydra_lair",
+   "required": false
+  },
+  {
+   "id": "twilightforest:knight_stronghold",
+   "required": false
+  },
+  {
+   "id": "twilightforest:large_hollow_hill",
+   "required": false
+  },
+  {
+   "id": "twilightforest:yeti_cave",
+   "required": false
+  }
+ ],
+ "remove": [
+  {
+   "id": "minecraft:nether_fossil",
+   "required": false
+  }
+ ]
+}

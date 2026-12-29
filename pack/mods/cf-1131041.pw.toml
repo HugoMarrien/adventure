@@ -1,0 +1,8 @@
+name = "Farmer's Cutting: Eternal Starlight"
+filename = "farmers-cutting-eternal-starlight-1.21.1-2.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b5cdb8ce879d6d85ff17479542850007bf9add15065e12e7f07d4a23fd7f9a5f"
+url = "https://cdn.modrinth.com/data/PuIiD6eS/versions/rWs6fRQa/farmers-cutting-eternal-starlight-1.21.1-2.1-neoforge.jar"

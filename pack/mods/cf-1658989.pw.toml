@@ -1,0 +1,12 @@
+name = "Create: FPS Optimizer"
+filename = "Create-FPS-Optimizer-NeoForge-1.21.1-4.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ed0fc0c3818f8d48571529ef17004195bc1abc6231a5f0c0bff1099c2b7d8c80"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8815499
+project-id = 1658989

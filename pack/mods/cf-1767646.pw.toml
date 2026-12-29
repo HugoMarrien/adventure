@@ -1,0 +1,8 @@
+name = "Cataclysm & Nouveau"
+filename = "cataclysm-nouveau-0.1.8-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "0b4fc4ceda84c8adbba35c0f19a4223acf27adb03733c770e87fd323566fda60"
+url = "https://edge.forgecdn.net/files/10212/466/cataclysm-nouveau-0.1.8-mc1.21.1-neoforge.jar"

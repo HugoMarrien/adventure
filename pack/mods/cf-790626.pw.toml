@@ -1,0 +1,8 @@
+name = "ModernFix"
+filename = "modernfix-neoforge-5.29.2-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6158bb73d1bd055d8266e577e8e8507cfcb345c2608fee82fab985b9fc69fb2d"
+url = "https://cdn.modrinth.com/data/nmDcB62a/versions/sKWZJdbL/modernfix-neoforge-5.29.2%2Bmc1.21.1.jar"

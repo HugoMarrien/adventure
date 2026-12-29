@@ -1,0 +1,14 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:withered_abyss",
+   "required": false
+  }
+ ],
+ "remove": [
+  {
+   "id": "biomesoplenty:dryland",
+   "required": false
+  }
+ ]
+}

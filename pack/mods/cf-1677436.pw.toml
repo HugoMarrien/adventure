@@ -1,0 +1,8 @@
+name = "Echo Warrior"
+filename = "echo-warrior-neoforge-1.21.1-0.6.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "cff5ec3cba771d09efdc74c11f7225753ba66eadcae504855fa893ebf9072b71"
+url = "https://cdn.modrinth.com/data/La3rOItG/versions/PJh2LVeG/echo-warrior-neoforge-1.21.1-0.6.2.jar"

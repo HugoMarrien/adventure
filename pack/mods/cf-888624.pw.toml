@@ -1,0 +1,8 @@
+name = "Rechiseled: Create"
+filename = "rechiseledcreate-1.1.1-neoforge-mc1.21.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ba89cd5d1221621ed226cc7f1c26dc84a660cc4f6d122753052429f96d71248d"
+url = "https://cdn.modrinth.com/data/E6867niZ/versions/VnOezhJR/rechiseledcreate-1.1.1-neoforge-mc1.21.jar"

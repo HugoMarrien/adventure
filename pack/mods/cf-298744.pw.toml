@@ -1,0 +1,8 @@
+name = "Structurize"
+filename = "structurize-1.0.840-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ec160a0b3cb1a75ac6b5105d3dc03047d989c5a1b589987c0a288cf0302b50e5"
+url = "https://edge.forgecdn.net/files/10458/531/structurize-1.0.840-1.21.1.jar"

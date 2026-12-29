@@ -1,0 +1,8 @@
+name = "Create: Dragons Plus"
+filename = "CreateDragonsPlus-1.11.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "93bc920894d300cd7a5c27adb864737f06caf8e6c3546527274371c3fd46afae"
+url = "https://cdn.modrinth.com/data/dzb1a5WV/versions/U3tvQkHl/CreateDragonsPlus-1.11.10.jar"

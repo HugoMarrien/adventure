@@ -1,0 +1,81 @@
+{
+	id: "3433C39407FF5507"
+	icon: {
+		id: "minecraft:netherite_ingot"
+	}
+	loot_size: 1
+	order_index: 3
+	use_title: true
+	rewards: [
+		{
+			id: "32BBACA042C14075"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:netherite_ingot"
+			}
+			count: 2
+			weight: 6.0f
+		}
+		{
+			id: "15FA2CCF6BA029A2"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:enchanted_golden_apple"
+			}
+			count: 2
+			weight: 5.0f
+		}
+		{
+			id: "37EB90C43004597F"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:diamond_block"
+			}
+			count: 2
+			weight: 6.0f
+		}
+		{
+			id: "390C483920381B5A"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:totem_of_undying"
+			}
+			count: 2
+			weight: 5.0f
+		}
+		{
+			id: "1424D60D1D82C2C1"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:nether_star"
+			}
+			count: 1
+			weight: 2.0f
+		}
+		{
+			id: "31A261F188EEFEA5"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:experience_bottle"
+			}
+			count: 64
+			weight: 6.0f
+		}
+		{
+			id: "134F147C2DC5DADA"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:shulker_box"
+			}
+			count: 1
+			weight: 3.0f
+		}
+	]
+}

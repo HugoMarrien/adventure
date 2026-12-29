@@ -1,0 +1,534 @@
+{
+ "rules": [
+  {
+   "template": "minecraft:woodland_mansion/",
+   "keep": 5,
+   "add": {
+    "minecraft:cave_spider": 2,
+    "born_in_chaos_v1:baby_spider": 2,
+    "minecraft:vindicator": 1
+   }
+  },
+  {
+   "template": "minecraft:bastion/",
+   "keep": 5,
+   "add": {
+    "minecraft:blaze": 2,
+    "moremonstersanimals:magma_spitter": 1
+   }
+  },
+  {
+   "template": "minecraft:end_city/",
+   "from": "minecraft:shulker",
+   "keep": 8,
+   "add": {
+    "minecraft:endermite": 3
+   }
+  },
+  {
+   "template": "minecraft:end_city/",
+   "from": "minecraft:phantom",
+   "keep": 5,
+   "add": {
+    "minecraft:endermite": 2,
+    "minecraft:shulker": 2
+   }
+  },
+  {
+   "template": "chinese:chinese_emperor_tomb",
+   "keep": 5,
+   "add": {
+    "minecraft:husk": 3,
+    "minecraft:skeleton": 2,
+    "born_in_chaos_v1:decaying_zombie": 2,
+    "born_in_chaos_v1:barrel_zombie": 1
+   }
+  },
+  {
+   "template": "chinese:",
+   "from": "minecraft:skeleton",
+   "keep": 5,
+   "add": {
+    "minecraft:stray": 1,
+    "born_in_chaos_v1:decrepit_skeleton": 2,
+    "royalvariations:royal_skeleton": 1
+   }
+  },
+  {
+   "template": "chinese:",
+   "from": "minecraft:zombie",
+   "keep": 5,
+   "add": {
+    "born_in_chaos_v1:decaying_zombie": 2,
+    "minecraft:husk": 2
+   }
+  },
+  {
+   "template": "born_in_chaos_v1:dark_tower",
+   "from": "minecraft:stray",
+   "keep": 5,
+   "add": {
+    "born_in_chaos_v1:decrepit_skeleton": 2,
+    "born_in_chaos_v1:baby_skeleton": 2
+   }
+  },
+  {
+   "template": "born_in_chaos_v1:dark_tower",
+   "from": "minecraft:zombie",
+   "keep": 5,
+   "add": {
+    "born_in_chaos_v1:decaying_zombie": 3,
+    "born_in_chaos_v1:barrel_zombie": 2,
+    "born_in_chaos_v1:zombie_bruiser": 1
+   }
+  },
+  {
+   "template": "born_in_chaos_v1:",
+   "from": "minecraft:spider",
+   "keep": 5,
+   "add": {
+    "born_in_chaos_v1:baby_spider": 3,
+    "minecraft:cave_spider": 1
+   }
+  },
+  {
+   "template": "born_in_chaos_v1:",
+   "from": "minecraft:cave_spider",
+   "keep": 5,
+   "add": {
+    "born_in_chaos_v1:baby_spider": 3
+   }
+  },
+  {
+   "template": "born_in_chaos_v1:",
+   "from": "minecraft:vex",
+   "keep": 5,
+   "add": {
+    "born_in_chaos_v1:restless_spirit": 3
+   }
+  },
+  {
+   "template": "born_in_chaos_v1:",
+   "from": "born_in_chaos_v1:restless_spirit",
+   "keep": 5,
+   "add": {
+    "minecraft:vex": 3
+   }
+  },
+  {
+   "template": "born_in_chaos_v1:",
+   "from": "born_in_chaos_v1:baby_skeleton",
+   "keep": 5,
+   "add": {
+    "born_in_chaos_v1:decrepit_skeleton": 2,
+    "minecraft:skeleton": 2
+   }
+  },
+  {
+   "template": "born_in_chaos_v1:",
+   "from": "born_in_chaos_v1:decrepit_skeleton",
+   "keep": 5,
+   "add": {
+    "born_in_chaos_v1:baby_skeleton": 2,
+    "minecraft:skeleton": 2,
+    "born_in_chaos_v1:skeleton_demoman": 1
+   }
+  },
+  {
+   "template": "hollowmarch:cloudbreaker",
+   "from": "minecraft:phantom",
+   "keep": 6,
+   "add": {
+    "minecraft:vex": 2,
+    "born_in_chaos_v1:restless_spirit": 1
+   }
+  },
+  {
+   "template": "hollowmarch:phantome_nest",
+   "from": "minecraft:phantom",
+   "keep": 6,
+   "add": {
+    "minecraft:vex": 2,
+    "born_in_chaos_v1:restless_spirit": 1
+   }
+  },
+  {
+   "template": "hollowmarch:cursed_mansion",
+   "keep": 5,
+   "add": {
+    "hollowmarch:reaver": 4,
+    "minecraft:vex": 2,
+    "born_in_chaos_v1:restless_spirit": 2,
+    "fangs_n_claws:ghost": 1
+   }
+  },
+  {
+   "template": "hollowmarch:pirates_fall",
+   "keep": 5,
+   "add": {
+    "minecraft:drowned": 2,
+    "block_factorys_bosses:crossbow_pirate": 2,
+    "minecraft:skeleton": 1
+   }
+  },
+  {
+   "template": "hollowmarch:twin_keep",
+   "from": "hollowmarch:frozen_zombie",
+   "keep": 5,
+   "add": {
+    "minecraft:stray": 3,
+    "hollowmarch:reaver": 1
+   }
+  },
+  {
+   "template": "hollowmarch:twin_keep",
+   "from": "minecraft:vex",
+   "keep": 5,
+   "add": {
+    "minecraft:stray": 2,
+    "hollowmarch:frozen_zombie": 2
+   }
+  },
+  {
+   "template": "hollowmarch:twin_keep",
+   "keep": 5,
+   "add": {
+    "hollowmarch:frozen_zombie": 4,
+    "minecraft:stray": 2
+   }
+  },
+  {
+   "template": "legendary_monsters:ancient_stronghold",
+   "keep": 6,
+   "add": {
+    "minecraft:silverfish": 2,
+    "minecraft:cave_spider": 1
+   }
+  },
+  {
+   "template": "legendary_monsters:ancient_tower_remains",
+   "keep": 6,
+   "add": {
+    "minecraft:endermite": 2,
+    "minecraft:enderman": 1
+   }
+  },
+  {
+   "template": "legendary_monsters:ruined_pyramid",
+   "from": "minecraft:husk",
+   "keep": 5,
+   "add": {
+    "minecraft:parched": 2,
+    "legendary_monsters:bomber": 1,
+    "moremonstersanimals:sand_spider": 1
+   }
+  },
+  {
+   "template": "legendary_monsters:ruined_pyramid",
+   "from": "legendary_monsters:bomber",
+   "keep": 5,
+   "add": {
+    "minecraft:husk": 3
+   }
+  },
+  {
+   "template": "legendary_monsters:soul_fortress_remains",
+   "keep": 5,
+   "add": {
+    "minecraft:skeleton": 2,
+    "minecraft:blaze": 2,
+    "wom:evil_skeleton": 1
+   }
+  },
+  {
+   "template": "block_factorys_bosses:underworld_arena",
+   "keep": 5,
+   "add": {
+    "block_factorys_bosses:soul_skeleton": 3,
+    "minecraft:wither_skeleton": 2,
+    "block_factorys_bosses:soul_knight_wither_skeleton": 1
+   }
+  },
+  {
+   "template": "create_thaumaturgy:",
+   "from": "thaumaturge:brainy_zombie",
+   "keep": 5,
+   "add": {
+    "thaumaturge:cultist_knight": 1,
+    "minecraft:zombie": 2
+   }
+  },
+  {
+   "template": "create_thaumaturgy:",
+   "from": "minecraft:skeleton",
+   "keep": 5,
+   "add": {
+    "thaumaturge:brainy_zombie": 2,
+    "thaumictwilight:furious_skeleton": 1
+   }
+  },
+  {
+   "template": "create_thaumaturgy:",
+   "from": "minecraft:cave_spider",
+   "keep": 5,
+   "add": {
+    "thaumaturge:mind_spider": 2,
+    "minecraft:spider": 2
+   }
+  },
+  {
+   "template": "create_thaumaturgy:",
+   "from": "thaumaturge:firebat",
+   "keep": 6,
+   "add": {
+    "minecraft:blaze": 1
+   }
+  },
+  {
+   "template": "deep_aether:brass_dungeon",
+   "keep": 6,
+   "add": {
+    "aether:sentry": 2
+   }
+  },
+  {
+   "template": "explore_ruins_aether:",
+   "keep": 6,
+   "add": {
+    "aether:sentry": 1
+   }
+  },
+  {
+   "template": "tf_dnv:",
+   "from": "minecraft:pillager",
+   "keep": 5,
+   "add": {
+    "twilightforest:redcap": 2,
+    "twilightforest:hostile_wolf": 1
+   }
+  },
+  {
+   "template": "tf_dnv:",
+   "from": "minecraft:skeleton",
+   "keep": 5,
+   "add": {
+    "twilightforest:skeleton_druid": 3
+   }
+  },
+  {
+   "template": "tf_dnv:",
+   "from": "minecraft:spider",
+   "keep": 5,
+   "add": {
+    "twilightforest:hedge_spider": 3,
+    "twilightforest:swarm_spider": 2
+   }
+  },
+  {
+   "template": "tf_dnv:",
+   "from": "minecraft:zombie",
+   "keep": 5,
+   "add": {
+    "twilightforest:kobold": 2,
+    "twilightforest:redcap": 1
+   }
+  },
+  {
+   "template": "tf_dnv:",
+   "from": "twilightforest:hedge_spider",
+   "keep": 5,
+   "add": {
+    "twilightforest:swarm_spider": 2
+   }
+  },
+  {
+   "template": "tf_dnv:",
+   "from": "twilightforest:minotaur",
+   "keep": 5,
+   "add": {
+    "twilightforest:maze_slime": 2,
+    "twilightforest:redcap": 1
+   }
+  },
+  {
+   "template": "the_bumblezone:battle_cubes",
+   "keep": 5,
+   "add": {
+    "minecraft:cave_spider": 3,
+    "twilightforest:hedge_spider": 1,
+    "minecraft:slime": 1
+   }
+  },
+  {
+   "template": "the_bumblezone:mite_fortress",
+   "from": "minecraft:silverfish",
+   "keep": 5,
+   "add": {
+    "minecraft:endermite": 3
+   }
+  },
+  {
+   "template": "the_bumblezone:mite_fortress",
+   "from": "minecraft:endermite",
+   "keep": 5,
+   "add": {
+    "minecraft:silverfish": 3
+   }
+  },
+  {
+   "template": "the_bumblezone:",
+   "from": "minecraft:cave_spider",
+   "keep": 5,
+   "add": {
+    "minecraft:spider": 2
+   }
+  },
+  {
+   "template": "the_bumblezone:",
+   "from": "minecraft:endermite",
+   "keep": 5,
+   "add": {
+    "minecraft:silverfish": 1
+   }
+  },
+  {
+   "template": "underwater_village:",
+   "from": "minecraft:drowned",
+   "keep": 7,
+   "add": {
+    "minecraft:guardian": 1,
+    "thaumaturge:brainy_drowned": 2
+   }
+  },
+  {
+   "template": "underwater_village:",
+   "keep": 5,
+   "add": {
+    "minecraft:drowned": 4,
+    "thaumaturge:brainy_drowned": 2,
+    "minecraft:guardian": 1
+   }
+  },
+  {
+   "template": "underwater_village:",
+   "from": "minecraft:guardian",
+   "keep": 5,
+   "add": {
+    "minecraft:drowned": 2
+   }
+  },
+  {
+   "template": "betternether:city/",
+   "from": "minecraft:wither_skeleton",
+   "keep": 5,
+   "add": {
+    "minecraft:skeleton": 2,
+    "minecraft:blaze": 1,
+    "wom:evil_skeleton": 1
+   }
+  },
+  {
+   "template": "betternether:lava/",
+   "keep": 5,
+   "add": {
+    "minecraft:magma_cube": 2,
+    "minecraft:blaze": 1
+   }
+  },
+  {
+   "template": "minecolonies:camps/amazon",
+   "keep": 5,
+   "add": {
+    "minecolonies:campamazon": 3,
+    "minecolonies:campamazonspearman": 2
+   }
+  },
+  {
+   "code": "MineshaftPieces",
+   "from": "minecraft:cave_spider",
+   "keep": 6,
+   "add": {
+    "minecraft:spider": 2,
+    "born_in_chaos_v1:baby_spider": 2,
+    "minecraft:silverfish": 1
+   }
+  },
+  {
+   "code": "StrongholdPieces",
+   "from": "minecraft:silverfish",
+   "keep": 7,
+   "add": {
+    "minecraft:endermite": 2,
+    "minecraft:cave_spider": 1
+   }
+  },
+  {
+   "code": "NetherFortressPieces",
+   "from": "minecraft:blaze",
+   "keep": 8,
+   "add": {
+    "minecraft:wither_skeleton": 1,
+    "minecraft:magma_cube": 1
+   }
+  },
+  {
+   "code": "mound.MoundPiece",
+   "from": "minecraft:zombie",
+   "keep": 5,
+   "add": {
+    "thaumaturge:brainy_zombie": 2,
+    "born_in_chaos_v1:decaying_zombie": 1
+   }
+  },
+  {
+   "code": "mound.MoundPiece",
+   "from": "minecraft:skeleton",
+   "keep": 5,
+   "add": {
+    "thaumictwilight:furious_skeleton": 1,
+    "born_in_chaos_v1:decrepit_skeleton": 2
+   }
+  },
+  {
+   "code": "tfascension.world.structure.Gravewood",
+   "keep": 5,
+   "add": {
+    "twilightforest:skeleton_druid": 2
+   }
+  },
+  {
+   "code": "hollowtree",
+   "from": "twilightforest:swarm_spider",
+   "keep": 6,
+   "add": {
+    "twilightforest:hedge_spider": 2
+   }
+  },
+  {
+   "code": "HollowTreeFeature",
+   "from": "twilightforest:swarm_spider",
+   "keep": 6,
+   "add": {
+    "twilightforest:hedge_spider": 2
+   }
+  },
+  {
+   "code": "minotaurmaze",
+   "from": "twilightforest:minotaur",
+   "keep": 6,
+   "add": {
+    "twilightforest:maze_slime": 2,
+    "twilightforest:fire_beetle": 1
+   }
+  },
+  {
+   "code": "stronghold",
+   "from": "twilightforest:helmet_crab",
+   "keep": 6,
+   "add": {
+    "twilightforest:redcap": 1,
+    "twilightforest:slime_beetle": 1
+   }
+  }
+ ]
+}

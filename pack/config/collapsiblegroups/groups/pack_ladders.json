@@ -1,0 +1,15 @@
+{
+    "schema_version":  1,
+    "id":  "pack_ladders",
+    "name":  "Ladders",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:ladder",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_ends_with":  "ladder"
+                               }
+                           ]
+               }
+}

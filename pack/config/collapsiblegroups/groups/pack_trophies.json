@@ -1,0 +1,15 @@
+{
+    "schema_version":  1,
+    "id":  "pack_trophies",
+    "name":  "Trophies",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "twilightforest:naga_trophy",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_ends_with":  "_trophy"
+                               }
+                           ]
+               }
+}

@@ -1,0 +1,312 @@
+{
+ "values": [
+  {
+   "id": "aether:bronze_dungeon",
+   "required": false
+  },
+  {
+   "id": "aether:gold_dungeon",
+   "required": false
+  },
+  {
+   "id": "aether:silver_dungeon",
+   "required": false
+  },
+  {
+   "id": "aether_dragon:dragon_aether",
+   "required": false
+  },
+  {
+   "id": "aether_dragon:dragon_overworld",
+   "required": false
+  },
+  {
+   "id": "ars_zero:necropolis",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:dragon_tower",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:kraken_ship",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:sandworm_nest",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:underworld_arena",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:yeti_hideout",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:infernal_pumpkin",
+   "required": false
+  },
+  {
+   "id": "cataclysm:acropolis",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ancient_factory",
+   "required": false
+  },
+  {
+   "id": "cataclysm:burning_arena",
+   "required": false
+  },
+  {
+   "id": "cataclysm:cursed_pyramid",
+   "required": false
+  },
+  {
+   "id": "cataclysm:frosted_prison",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ruined_citadel",
+   "required": false
+  },
+  {
+   "id": "cataclysm:soul_black_smith",
+   "required": false
+  },
+  {
+   "id": "cataclysm:sunken_city",
+   "required": false
+  },
+  {
+   "id": "create_thaumaturgy:colossus_foundry",
+   "required": false
+  },
+  {
+   "id": "deep_aether:brass_dungeon",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:cursed_garden",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:golem_forge",
+   "required": false
+  },
+  {
+   "id": "faerithia:cantor_cathedral",
+   "required": false
+  },
+  {
+   "id": "faerithia:drake_nest",
+   "required": false
+  },
+  {
+   "id": "faerithia:fae_court",
+   "required": false
+  },
+  {
+   "id": "faerithia:hags_hollow",
+   "required": false
+  },
+  {
+   "id": "faerithia:heartwood_grove",
+   "required": false
+  },
+  {
+   "id": "faerithia:roc_eyrie",
+   "required": false
+  },
+  {
+   "id": "faerithia:seraph_bastion",
+   "required": false
+  },
+  {
+   "id": "faerithia:serpent_spire",
+   "required": false
+  },
+  {
+   "id": "faerithia:shard_cathedral",
+   "required": false
+  },
+  {
+   "id": "faerithia:sky_sanctum",
+   "required": false
+  },
+  {
+   "id": "faerithia:sunken_temple",
+   "required": false
+  },
+  {
+   "id": "faerithia:titan_forum",
+   "required": false
+  },
+  {
+   "id": "faerithia:tyrants_throne",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:cloudbreaker",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:twin_keep",
+   "required": false
+  },
+  {
+   "id": "iceandfire:fire_dragon_cave",
+   "required": false
+  },
+  {
+   "id": "iceandfire:fire_dragon_roost",
+   "required": false
+  },
+  {
+   "id": "iceandfire:gorgon_temple",
+   "required": false
+  },
+  {
+   "id": "iceandfire:hydra_cave",
+   "required": false
+  },
+  {
+   "id": "iceandfire:ice_dragon_cave",
+   "required": false
+  },
+  {
+   "id": "iceandfire:ice_dragon_roost",
+   "required": false
+  },
+  {
+   "id": "iceandfire:lightning_dragon_cave",
+   "required": false
+  },
+  {
+   "id": "iceandfire:lightning_dragon_roost",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:ancient_stronghold",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:ancient_tower_remains",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:cloudy_temple",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:collapsed_kingdom",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:frostbitten_temple",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:lava_eater_spawn",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:mossy_temple",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:ruined_pyramid",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:shulker_tower",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:skeletosaurus_nest",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:soul_fortress_remains",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:space_station",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:warped_fungussus_nest",
+   "required": false
+  },
+  {
+   "id": "minecraft:ancient_city",
+   "required": false
+  },
+  {
+   "id": "minecraft:monument",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:frostmaw_spawn",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:monastery",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:umvuthana_grove",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:wrought_chamber",
+   "required": false
+  },
+  {
+   "id": "tfascension:gravewood_chapel",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:throne_pillar",
+   "required": false
+  },
+  {
+   "id": "twilightforest:aurora_palace",
+   "required": false
+  },
+  {
+   "id": "twilightforest:dark_tower",
+   "required": false
+  },
+  {
+   "id": "twilightforest:final_castle",
+   "required": false
+  },
+  {
+   "id": "twilightforest:hydra_lair",
+   "required": false
+  },
+  {
+   "id": "twilightforest:knight_stronghold",
+   "required": false
+  },
+  {
+   "id": "twilightforest:labyrinth",
+   "required": false
+  },
+  {
+   "id": "twilightforest:lich_tower",
+   "required": false
+  },
+  {
+   "id": "twilightforest:naga_courtyard",
+   "required": false
+  },
+  {
+   "id": "twilightforest:yeti_cave",
+   "required": false
+  }
+ ]
+}

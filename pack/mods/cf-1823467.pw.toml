@@ -1,0 +1,8 @@
+name = "Create: Flamethrowers"
+filename = "create_flamethrowers-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f5acbed1ce81a5c0f0a69b627d4b8adf7a8fa9963938575412b129540bb4dd3e"
+url = "https://edge.forgecdn.net/files/9750/48/create_flamethrowers-1.0.0.jar"

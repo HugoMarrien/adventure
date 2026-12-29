@@ -1,0 +1,8 @@
+name = "Sophisticated Backpacks: Potion Table"
+filename = "sf_backpacks_potion_table-neoforge-1.21.1-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "cdce45e1530bf4d8c094616fe0e84bd7c2b2a500d3377f5c00a6635b5fe6ac9c"
+url = "https://cdn.modrinth.com/data/2Z2O4207/versions/9LjNiznE/sf_backpacks_potion_table-neoforge-1.21.1-1.0.3.jar"

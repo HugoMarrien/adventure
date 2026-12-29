@@ -1,0 +1,44 @@
+{
+ "values": [
+  {
+   "id": "faerithia:ashfall_plains",
+   "required": false
+  },
+  {
+   "id": "faerithia:basalt_spires",
+   "required": false
+  },
+  {
+   "id": "faerithia:bone_barrens",
+   "required": false
+  },
+  {
+   "id": "faerithia:brimstone_flats",
+   "required": false
+  },
+  {
+   "id": "faerithia:cinder_wastes",
+   "required": false
+  },
+  {
+   "id": "faerithia:emberwood_thicket",
+   "required": false
+  },
+  {
+   "id": "faerithia:lava_sea",
+   "required": false
+  },
+  {
+   "id": "faerithia:magma_fields",
+   "required": false
+  },
+  {
+   "id": "faerithia:obsidian_reach",
+   "required": false
+  },
+  {
+   "id": "faerithia:soulmire",
+   "required": false
+  }
+ ]
+}

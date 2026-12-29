@@ -1,0 +1,12 @@
+name = "Epic Fight - Epic-API"
+filename = "epic_api-21.3.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "be644e8365287bb90d399e441d8aa6972328c3b95c573ad41e541b65fcb25dd2"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8433647
+project-id = 1500875

@@ -1,0 +1,44 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:forested_field",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowy_coniferous_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowy_fir_clearing",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowy_maple_woods",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:black_forest",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:canadian_shield",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:cika_woods",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:coniferous_forest",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:dacite_ridges",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:frosted_coniferous_forest",
+   "required": false
+  }
+ ]
+}

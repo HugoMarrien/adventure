@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "betternether:soul_plain",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:withered_abyss",
+   "required": false
+  }
+ ]
+}

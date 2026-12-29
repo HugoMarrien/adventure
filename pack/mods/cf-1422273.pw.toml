@@ -1,0 +1,8 @@
+name = "WunderLib: New Dawn"
+filename = "wunderlib-21.0.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7a096a1a3f863ed84068b29ca3ab3f547de590d13840251804cb29e7f334058d"
+url = "https://cdn.modrinth.com/data/HZmhgdJk/versions/irPnAejT/wunderlib-21.0.12.jar"

@@ -1,0 +1,8 @@
+name = "BjornLib"
+filename = "bjornlib-neoforge-1.0.88-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "55f77fce4ce0f6cf1cf0d6fdf97219b03afdf958e589192b4945e222448f8358"
+url = "https://cdn.modrinth.com/data/b4Z6J92u/versions/Q5cbiCox/bjornlib-neoforge-1.0.88-1.21.1%20%281%29.jar"

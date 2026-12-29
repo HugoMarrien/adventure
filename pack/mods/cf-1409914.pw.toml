@@ -1,0 +1,8 @@
+name = "Lunara Colonies - Style Pack"
+filename = "neoforge-lunara-colonies-1.21.1.28.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e8b5cf473f7df548a0cbfe1bcd272d9b26d48a6e937d7554fed9688bb084c3db"
+url = "https://edge.forgecdn.net/files/8523/314/neoforge-lunara-colonies-1.21.1.28.jar"

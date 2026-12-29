@@ -1,0 +1,8 @@
+name = "Sophisticated Core"
+filename = "sophisticatedcore-1.21.1-1.5.55.2561.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "8fccdf0a1ab6aeaa1076b55e3a1c4c47b8cfe5fea6bdfb0d918b1f27f031d74f"
+url = "https://edge.forgecdn.net/files/10659/179/sophisticatedcore-1.21.1-1.5.55.2561.jar"

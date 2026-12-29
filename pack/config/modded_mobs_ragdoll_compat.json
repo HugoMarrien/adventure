@@ -1,0 +1,19 @@
+{
+  "_note": "Edit a value, kill a mob, see it live - no restart. Lower = stiffer.",
+  "_shapes": "[swing, twist] = even cone. [nod, side, twist] = hinge: big nod, small side, tiny twist. If a hinge nods sideways, swap its first two numbers.",
+  "_what": "head = head/neck (cow,horse). jaw = mouth/mandible (orca). default = everything else. root/loose = tentacle roots and links.",
+  "default": [60.0, 35.0],
+  "root": [6.0, 4.0],
+  "loose": [40.0, 20.0],
+  "head": [8.0, 8.0, 40.0],
+  "jaw": [4.0, 4.0, 25.0],
+  "_chainSegments": "How many segments of each tentacle/tail chain move on their own; deeper links weld rigidly to the last. Lower = more stable, less wavy. Fixes tentacle 'confetti'.",
+  "chainSegments": 2,
+  "_overrides": "Per-mob head/jaw/chain, matched by a word in the entity id. head=[nod,side,twist], chain=tentacle segments (0=rigid).",
+  "overrides": {
+    "horse": { "head": [8, 40, 2] },
+    "lions_mane": { "chain": 2 },
+    "sea_nettle": { "chain": 0 },
+    "barrel": { "chain": 1 }
+  }
+}

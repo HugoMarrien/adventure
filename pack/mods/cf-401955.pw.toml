@@ -1,0 +1,8 @@
+name = "Ars Nouveau"
+filename = "ars_nouveau-1.21.1-5.14.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "24cb2ec429f830428fb7d133c6240605431d3ea6dfa0a0e5dc513a0f52b22092"
+url = "https://cdn.modrinth.com/data/TKB6INcv/versions/QdnXYimH/ars_nouveau-1.21.1-5.14.0.jar"

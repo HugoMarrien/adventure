@@ -1,0 +1,8 @@
+name = "Storage Bridge (Sophisticated Storage)"
+filename = "storage_bridge_sophisticated_storage-1.21.1-neoforge-21.1.259-0.0.0-beta.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ec47fe521427ebab065c7f62b254e45cd39df4b4d3bfb12d8e75a04d5e2ccd4a"
+url = "https://edge.forgecdn.net/files/9278/321/storage_bridge_sophisticated_storage-1.21.1-neoforge-21.1.259-0.0.0-beta.3.jar"

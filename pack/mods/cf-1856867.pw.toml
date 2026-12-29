@@ -1,0 +1,8 @@
+name = "Create & Twilight Forest Compat"
+filename = "create_twilight_forest_compat-0.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "50753b79349730183cb508bb78bbde1ee31e28e048610323e28a01bdd570d46a"
+url = "https://edge.forgecdn.net/files/10096/390/create_twilight_forest_compat-0.1.0-neoforge-1.21.1.jar"

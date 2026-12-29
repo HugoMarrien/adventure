@@ -1,0 +1,8 @@
+name = "Dungeon Difficulty"
+filename = "dungeon_difficulty-neoforge-3.9.2+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7c62ae42a0eb2fa8cffe35ac718796a004cf7ae1d04e4ba12feec3c2c2c36ba3"
+url = "https://cdn.modrinth.com/data/ENZmbSFZ/versions/uwoMCnrI/dungeon_difficulty-neoforge-3.9.2%2B1.21.1.jar"

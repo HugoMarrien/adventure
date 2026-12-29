@@ -1,0 +1,8 @@
+name = "Create Aeronautics: Copycat Wing"
+filename = "CreateAeronauticsCopycatWing-1.21.1-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "543f776c0b3044dd651fc5e2fd6a79990e27271a768ed85b2d28c31dff016a21"
+url = "https://cdn.modrinth.com/data/lvaIchVE/versions/cztXs35m/CreateAeronauticsCopycatWing-1.21.1-1.0.4.jar"

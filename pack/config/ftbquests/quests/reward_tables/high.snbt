@@ -1,0 +1,121 @@
+{
+	id: "19EE943B4AE06C09"
+	icon: {
+		id: "minecraft:ender_chest"
+	}
+	loot_size: 1
+	order_index: 2
+	use_title: true
+	rewards: [
+		{
+			id: "13AF61BCDAA51935"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:diamond"
+			}
+			count: 6
+			weight: 8.0f
+		}
+		{
+			id: "1ED34F8717D11184"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:netherite_scrap"
+			}
+			count: 2
+			weight: 6.0f
+		}
+		{
+			id: "15C3BBBFFB731E76"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:golden_apple"
+			}
+			count: 6
+			weight: 7.0f
+		}
+		{
+			id: "19AC4F5F55BCD783"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:experience_bottle"
+			}
+			count: 32
+			weight: 8.0f
+		}
+		{
+			id: "1ED8CF5187C05ABF"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:ender_pearl"
+			}
+			count: 12
+			weight: 6.0f
+		}
+		{
+			id: "11495AD4F2897B09"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:emerald_block"
+			}
+			count: 3
+			weight: 6.0f
+		}
+		{
+			id: "3352FBA9E60FA3EE"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:totem_of_undying"
+			}
+			count: 1
+			weight: 4.0f
+		}
+		{
+			id: "1F1A52E4E7FBFD57"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:enchanted_golden_apple"
+			}
+			count: 1
+			weight: 2.0f
+		}
+		{
+			id: "3DDE1E1ACBC3F7A0"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:echo_shard"
+			}
+			count: 4
+			weight: 4.0f
+		}
+		{
+			id: "3BBD30709DB98493"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:shulker_shell"
+			}
+			count: 2
+			weight: 3.0f
+		}
+		{
+			id: "38FB1E75A823341F"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:netherite_upgrade_smithing_template"
+			}
+			count: 1
+			weight: 3.0f
+		}
+	]
+}

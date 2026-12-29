@@ -1,0 +1,24 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:volcanic_plains",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:volcano",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:wasteland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:wasteland_steppe",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:basalt_barrera",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/aether_forest",
+ "spawners": [
+  {
+   "type": "minecraft:glow_squid",
+   "weight": 10,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:tropical_fish",
+   "weight": 25,
+   "minCount": 8,
+   "maxCount": 8
+  }
+ ]
+}

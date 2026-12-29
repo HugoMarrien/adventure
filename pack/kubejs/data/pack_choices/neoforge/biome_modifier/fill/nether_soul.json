@@ -1,0 +1,96 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/nether_soul",
+ "spawners": [
+  {
+   "type": "minecraft:skeleton",
+   "weight": 20,
+   "minCount": 5,
+   "maxCount": 5
+  },
+  {
+   "type": "mothlight:wild_moth",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "minecraft:ghast",
+   "weight": 50,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "betternether:naga",
+   "weight": 8,
+   "minCount": 3,
+   "maxCount": 5
+  },
+  {
+   "type": "notsoshrimple:crayfish",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "minecraft:strider",
+   "weight": 60,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "betternether:firefly",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "betternether:hydrogen_jellyfish",
+   "weight": 5,
+   "minCount": 2,
+   "maxCount": 6
+  },
+  {
+   "type": "netherdepthsupgrade:glowdine",
+   "weight": 8,
+   "minCount": 4,
+   "maxCount": 6
+  },
+  {
+   "type": "netherdepthsupgrade:wither_bonefish",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "moremonstersanimals:soul_mole",
+   "weight": 40,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "quark:wraith",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "wom:evil_skeleton",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "ars_elemental:wraith_entity",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "netherdepthsupgrade:soulsucker",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

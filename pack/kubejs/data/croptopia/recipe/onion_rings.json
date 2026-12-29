@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl"
+  },
+  "recipe_book_tab": "meals",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "croptopia:flour"
+    },
+    {
+      "item": "croptopia:olive_oil"
+    },
+    {
+      "tag": "croptopiadelight:onion"
+    },
+    {
+      "item": "expandeddelight:salt"
+    }
+  ],
+  "result": {
+    "id": "croptopia:onion_rings",
+    "count": 1
+  }
+}

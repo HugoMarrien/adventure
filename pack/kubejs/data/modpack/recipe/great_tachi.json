@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  d",
+    " d ",
+    "T  "
+  ],
+  "key": {
+    "d": {
+      "item": "minecraft:diamond"
+    },
+    "T": {
+      "item": "epicfight:diamond_tachi"
+    }
+  },
+  "result": {
+    "id": "epicfightx:great_tachi",
+    "count": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/snowy_peaks",
+ "spawners": [
+  {
+   "type": "mothlight:wild_moth",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "minecraft:goat",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "naturalist:mammoth",
+   "weight": 5,
+   "minCount": 2,
+   "maxCount": 3
+  },
+  {
+   "type": "ars_fauna:cloudbuncle",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "ars_fauna:frostbuncle",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

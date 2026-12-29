@@ -1,0 +1,8 @@
+name = "Limited Chunkloading - Chunk cleanup"
+filename = "limitedchunks-1.21-4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a87536775ca7cc35a4ff717539b48e4a13182879c18d5d0394f5e9d8929be2ad"
+url = "https://edge.forgecdn.net/files/5571/339/limitedchunks-1.21-4.1.jar"

@@ -1,0 +1,54 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/volcanic",
+ "spawners": [
+  {
+   "type": "aquaculture:bluegill",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 6
+  },
+  {
+   "type": "aquaculture:carp",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "aquaculture:gar",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "aquaculture:minnow",
+   "weight": 18,
+   "minCount": 1,
+   "maxCount": 5
+  },
+  {
+   "type": "aquaculture:bayad",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "aquaculture:boulti",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "aquaculture:capitaine",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "aquaculture:synodontis",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 6
+  }
+ ]
+}

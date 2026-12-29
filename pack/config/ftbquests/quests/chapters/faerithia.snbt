@@ -1,0 +1,2123 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "faerithia"
+	group: "15B3B370CF1D47D8"
+	icon: {
+		id: "faerithia:fae_crystal"
+	}
+	id: "3F3A15C608659224"
+	images: [
+		{
+			id: "17BFD345DC14CA1A"
+			x: 2.22d
+			y: 0.0d
+			width: 5.44d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "13A4A5B398B90E62"
+			x: 2.22d
+			y: 5.0d
+			width: 5.44d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "1BB8425251B5A5EF"
+			x: 12.72d
+			y: 0.0d
+			width: 5.44d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "3B7A06DABD232B98"
+			x: 12.72d
+			y: 3.5d
+			width: 5.44d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "18BF4D0871448FC3"
+			x: 24.89d
+			y: 0.0d
+			width: 5.78d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "31FFED09D17D32C6"
+			x: 25.23d
+			y: 6.5d
+			width: 6.460000000000001d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+	]
+	order_index: 21
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "31CE9B6EE9401325"
+			x: 0.0d
+			y: 2.25d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:fae_spark"
+			}
+			tasks: [
+				{
+					id: "34E9676727D6F2AB"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:fae_spark"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "110ECCBA5A14901B"
+					type: "random"
+					table_id: 3579820835840404850L
+				}
+				{
+					id: "308F4429E73B93AA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:glowstone_dust"
+					}
+					count: 4
+				}
+				{
+					id: "30BE95E5DFAD50C1"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "1DD7EC339B00EAFD"
+			x: 1.5d
+			y: 2.25d
+			dependencies: [
+				"31CE9B6EE9401325"
+			]
+			shape: "octagon"
+			icon: {
+				id: "faerithia:runestone_bricks"
+			}
+			tasks: [
+				{
+					id: "3FBAA45EE7B81F89"
+					type: "structure"
+					structure: "faerithia:rift_shrine"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "119E40D6D8E230D2"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "1C597464E8E6BB49"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "324A1444BCC6B257"
+			x: 3.0d
+			y: 2.25d
+			dependencies: [
+				"1DD7EC339B00EAFD"
+			]
+			shape: "gear"
+			size: 1.5d
+			hide_until_deps_complete: true
+			icon: {
+				id: "faerithia:celestial_frame"
+			}
+			tasks: [
+				{
+					id: "336174C225BDB926"
+					type: "dimension"
+					dimension: "faerithia:fantasy"
+				}
+			]
+			rewards: [
+				{
+					id: "1E3D7C3276FEDEE9"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "34BFA2C788B7C1C6"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+				{
+					id: "1E34D8C88B35BBB0"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "358072D96218B6DD"
+			x: 4.5d
+			y: 2.25d
+			dependencies: [
+				"324A1444BCC6B257"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:waygate"
+			}
+			tasks: [
+				{
+					id: "30DA240E879CC36A"
+					type: "advancement"
+					advancement: "faerithia:waygate/attuned"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1FDD4416BA765AC5"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:fae_spark"
+					}
+					count: 3
+				}
+				{
+					id: "18F2714BE3621CFC"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "3B626F7572C2366C"
+			x: 6.0d
+			y: 1.5d
+			dependencies: [
+				"358072D96218B6DD"
+			]
+			icon: {
+				id: "minecraft:compass"
+			}
+			tasks: [
+				{
+					id: "3A91C54C60F290E0"
+					type: "advancement"
+					advancement: "faerithia:waygate/pathfinder"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3EC839D4066A5BDF"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:fae_spark"
+					}
+					count: 4
+				}
+				{
+					id: "3B386B023912C5DE"
+					type: "random"
+					table_id: 3579820835840404850L
+				}
+				{
+					id: "380CFFE1AFD3B74C"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			id: "148FFF2A6B93EA8A"
+			x: 6.0d
+			y: 3.0d
+			dependencies: [
+				"358072D96218B6DD"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "faerithia:glimmercap"
+			}
+			tasks: [
+				{
+					id: "1F2E76E6F6DB5017"
+					type: "structure"
+					structure: "faerithia:mushroom_village"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3148D8DD5A047985"
+					type: "structure"
+					structure: "faerithia:merfolk_village"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1118E915511CFFE1"
+					type: "structure"
+					structure: "faerithia:treehouse_village"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3CCA4066E74ADFEB"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:emerald"
+					}
+					count: 8
+				}
+				{
+					id: "1EB031B21D063D7C"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "12412A811A2E993C"
+			x: 7.5d
+			y: 3.0d
+			dependencies: [
+				"148FFF2A6B93EA8A"
+			]
+			optional: true
+			icon: {
+				id: "faerithia:wishing_stone"
+			}
+			tasks: [
+				{
+					id: "31C46A705950C3E0"
+					type: "advancement"
+					advancement: "faerithia:structure/make_a_wish"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3BE4836B2D43126F"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:fae_shard"
+					}
+					count: 4
+				}
+				{
+					id: "183C483302A69710"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "3CB3377EA48014B0"
+			x: 7.5d
+			y: 1.5d
+			dependencies: [
+				"3B626F7572C2366C"
+			]
+			icon: {
+				id: "minecraft:saddle"
+			}
+			tasks: [
+				{
+					id: "1A884F1DCE492E68"
+					type: "advancement"
+					advancement: "faerithia:main/sky_rider"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "39E640A73B82491C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "18EAB59FFC06B2C3"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:fae_spark"
+					}
+					count: 2
+				}
+				{
+					id: "3F363E792B0146A7"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "1DDA0D6B16600BD4"
+			x: 0.0d
+			y: 8.375d
+			dependencies: [
+				"358072D96218B6DD"
+			]
+			hide_dependency_lines: true
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:fae_shard"
+			}
+			tasks: [
+				{
+					id: "3281016510EAC712"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:fae_shard"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "133C20CB09C7E056"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:diamond"
+					}
+					count: 2
+				}
+				{
+					id: "374404C87567FA8E"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "10395968B115DFCA"
+			x: 1.5d
+			y: 7.25d
+			dependencies: [
+				"1DDA0D6B16600BD4"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:fae_crystal"
+			}
+			tasks: [
+				{
+					id: "377B28396A86BF1F"
+					type: "advancement"
+					advancement: "faerithia:gear/crystal_clear"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "30AD4E519617DCF9"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:fae_shard"
+					}
+					count: 8
+				}
+				{
+					id: "1A80DD9F49AC041F"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "3CCA19DD7E24987C"
+			x: 3.0d
+			y: 6.5d
+			dependencies: [
+				"10395968B115DFCA"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:fae_crystal_chestplate"
+			}
+			tasks: [
+				{
+					id: "189F87A3F813BE89"
+					type: "advancement"
+					advancement: "faerithia:gear/dressed_for_magic"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "35D0733E47F6D83A"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "1F3DFB3FB68F93D9"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:diamond"
+					}
+					count: 4
+				}
+				{
+					id: "1F3DA87FC15B0927"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "13F51DEA55DE0323"
+			x: 4.5d
+			y: 6.5d
+			dependencies: [
+				"3CCA19DD7E24987C"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:lunarite"
+			}
+			tasks: [
+				{
+					id: "34E366400D9E01E0"
+					type: "advancement"
+					advancement: "faerithia:gear/moonstruck"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3C68EC799E21D87C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:fae_spark"
+					}
+					count: 4
+				}
+				{
+					id: "3D133F4864D4A3D4"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "32E085CE37C98EC8"
+			x: 6.0d
+			y: 6.5d
+			dependencies: [
+				"13F51DEA55DE0323"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:lunarite_chestplate"
+			}
+			tasks: [
+				{
+					id: "14FA2AEBE650498E"
+					type: "advancement"
+					advancement: "faerithia:gear/moonforged"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "32C1FAEBE01F61BA"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "19E5DB0EE8524B22"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "3A723D23FE3421EE"
+			x: 1.5d
+			y: 9.5d
+			dependencies: [
+				"1DDA0D6B16600BD4"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "faerithia:petal_poultice"
+			}
+			tasks: [
+				{
+					id: "3C6AB17697C9EF4C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:petal_poultice"
+					}
+				}
+				{
+					id: "3925819856199F07"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:tide_flask"
+					}
+				}
+				{
+					id: "3A6DCC70D5A80531"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:spore_pouch"
+					}
+				}
+				{
+					id: "11E6974361BCE51B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:frostfang_dagger"
+					}
+				}
+				{
+					id: "3D80F403A96AE1D8"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:fae_lantern"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1B95C4C7EC0F84D0"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:glowberries"
+					}
+					count: 8
+				}
+				{
+					id: "1A7BD88E91D936F1"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "307887F74508D5EC"
+			x: 3.0d
+			y: 9.5d
+			dependencies: [
+				"3A723D23FE3421EE"
+			]
+			icon: {
+				id: "faerithia:ember_charm"
+			}
+			tasks: [
+				{
+					id: "1F8155E0D9CB5418"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:ember_charm"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "149E4A7E35841616"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:magma_cream"
+					}
+					count: 4
+				}
+				{
+					id: "1812E9708FBDDE34"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			id: "337E76C79556EC1A"
+			x: 3.0d
+			y: 8.0d
+			dependencies: [
+				"10395968B115DFCA"
+			]
+			optional: true
+			icon: {
+				id: "faerithia:champion_trophy"
+			}
+			tasks: [
+				{
+					id: "1D44DF63FA342901"
+					type: "advancement"
+					advancement: "faerithia:champion/giant_slayer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "136D5F12D25D51E9"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "1CDEF412DC42023E"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "1EAD2A4CD7BBEB21"
+			x: 10.5d
+			y: 1.5d
+			dependencies: [
+				"10395968B115DFCA"
+			]
+			hide_dependency_lines: true
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:heartwood_seed"
+			}
+			tasks: [
+				{
+					id: "35783745A87E07F9"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:heartwood_seed"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "33B807721E181195"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "30EAE5B6C3272509"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "10ED6FD2865D81F7"
+			x: 12.0d
+			y: 1.5d
+			dependencies: [
+				"1EAD2A4CD7BBEB21"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:prism_core"
+			}
+			tasks: [
+				{
+					id: "1FD638F857DF2EEA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:prism_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3B0B4DE25763327D"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "147D91B925B5D76A"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			id: "10306A258C76FBE5"
+			x: 13.5d
+			y: 1.5d
+			dependencies: [
+				"10ED6FD2865D81F7"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:cursed_effigy"
+			}
+			tasks: [
+				{
+					id: "3BD02E1395A17A97"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:cursed_effigy"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3F4FDCC2E1DFCB06"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:milk_bucket"
+					}
+				}
+				{
+					id: "1137BD22E58F34A9"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "1C262B2F14399FEC"
+					type: "xp"
+					xp: 140
+				}
+			]
+		}
+		{
+			id: "3A606CC445237511"
+			x: 15.0d
+			y: 1.5d
+			dependencies: [
+				"10306A258C76FBE5"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:ember_heart"
+			}
+			tasks: [
+				{
+					id: "391AB14D2A8AD3F9"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:ember_heart"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "317BB4C9E95B89F4"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:magma_cream"
+					}
+					count: 4
+				}
+				{
+					id: "3C5DD78BA343CB55"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "13D1238E06E189B8"
+					type: "xp"
+					xp: 160
+				}
+			]
+		}
+		{
+			id: "3D4F9DC6B660B2EE"
+			x: 16.5d
+			y: 1.5d
+			dependencies: [
+				"3A606CC445237511"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:abyssal_pearl"
+			}
+			tasks: [
+				{
+					id: "1E2A9F225E4C924A"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:abyssal_pearl"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "34B5A663C2FD861C"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "1C955A227C4A07DE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:arrow"
+					}
+					count: 64
+				}
+				{
+					id: "119AFA65AB77D0C3"
+					type: "xp"
+					xp: 180
+				}
+			]
+		}
+		{
+			id: "128BCFEC93997A05"
+			x: 18.0d
+			y: 1.5d
+			dependencies: [
+				"3D4F9DC6B660B2EE"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:royal_summons"
+			}
+			tasks: [
+				{
+					id: "34364CF0AA269385"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:royal_summons"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "10CB7F4029F0ACE8"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "3B57226AFAD26BE9"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "1D650C2D90DC5BDD"
+			x: 19.5d
+			y: 1.5d
+			dependencies: [
+				"128BCFEC93997A05"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:storm_sigil"
+			}
+			tasks: [
+				{
+					id: "30E864D8EFE6B9C9"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:storm_sigil"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "325F33182EEFC745"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "3F56012B9C989851"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "18D4C092EFE09D40"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			id: "1B23B658CC80EF1F"
+			x: 10.5d
+			y: 5.75d
+			dependencies: [
+				"1D650C2D90DC5BDD"
+			]
+			hide_dependency_lines: true
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:empyrean_gem"
+			}
+			tasks: [
+				{
+					id: "10156F9162E4F9E0"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:empyrean_gem"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C3CA18995782E88"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "356192EFE005C087"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "185FBF1178320FE5"
+			x: 12.0d
+			y: 5.75d
+			dependencies: [
+				"1B23B658CC80EF1F"
+			]
+			shape: "octagon"
+			icon: {
+				id: "faerithia:gem_socket"
+			}
+			tasks: [
+				{
+					id: "3BBF99495E08D3D0"
+					type: "structure"
+					structure: "faerithia:celestial_gate"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "30CA2B7436716129"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "160353D639C09684"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "3D850122984D05CE"
+			x: 13.5d
+			y: 5.75d
+			dependencies: [
+				"185FBF1178320FE5"
+			]
+			shape: "gear"
+			size: 1.5d
+			hide_until_deps_complete: true
+			icon: {
+				id: "faerithia:cloud_block"
+			}
+			tasks: [
+				{
+					id: "35865DE8445FA23C"
+					type: "dimension"
+					dimension: "faerithia:empyrean"
+				}
+			]
+			rewards: [
+				{
+					id: "384BD6E4FCAFE4DD"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "146E94D732C8AD46"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_carrot"
+					}
+					count: 32
+				}
+				{
+					id: "1C08E687F2776897"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "39AF61AE157282A5"
+			x: 15.0d
+			y: 5.75d
+			dependencies: [
+				"3D850122984D05CE"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "faerithia:halo_leaves"
+			}
+			tasks: [
+				{
+					id: "183E73E2208F55F8"
+					type: "advancement"
+					advancement: "faerithia:empyrean/sorry_to_wake_you"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "15E0F79104C37609"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "3C6D8F134C9B49C9"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "1CBC9A6CA57B7908"
+			x: 16.5d
+			y: 5.75d
+			dependencies: [
+				"39AF61AE157282A5"
+			]
+			shape: "gear"
+			size: 1.5d
+			hide_until_deps_complete: true
+			icon: {
+				id: "faerithia:gatekeepers_scythe"
+			}
+			tasks: [
+				{
+					id: "39DFAFD7E2431E38"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "faerithia:gatekeepers_scythe"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3BB5CC77BCED31CF"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "36318520D8BEA876"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "30E9529018CF839B"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "1954093341BADA75"
+			x: 18.0d
+			y: 5.75d
+			dependencies: [
+				"1CBC9A6CA57B7908"
+			]
+			shape: "octagon"
+			icon: {
+				id: "faerithia:corrupted_frame"
+			}
+			tasks: [
+				{
+					id: "3AE47574789CE0C2"
+					type: "dimension"
+					dimension: "faerithia:infernum"
+				}
+			]
+			rewards: [
+				{
+					id: "1359A7A000DDED3D"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "10151A0129BD25D2"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_carrot"
+					}
+					count: 32
+				}
+				{
+					id: "1576C0AFBB994093"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "1ED678B9A4B6D51D"
+			x: 19.5d
+			y: 5.0d
+			dependencies: [
+				"1954093341BADA75"
+			]
+			tags: [
+				"any_task"
+			]
+			hide_until_deps_complete: true
+			optional: true
+			icon: {
+				id: "faerithia:cinder_bricks"
+			}
+			tasks: [
+				{
+					id: "34595770A5D545FF"
+					type: "structure"
+					structure: "faerithia:ash_village"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1BB080408E858923"
+					type: "structure"
+					structure: "faerithia:basalt_citadel"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "18845AB79BF2F9D3"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 3
+				}
+				{
+					id: "1684F5EFB31A31ED"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			id: "316C7741243F17E9"
+			x: 19.5d
+			y: 6.5d
+			dependencies: [
+				"1954093341BADA75"
+			]
+			shape: "gear"
+			size: 1.5d
+			hide_until_deps_complete: true
+			icon: {
+				id: "faerithia:cinder_blade"
+			}
+			tasks: [
+				{
+					id: "15206FEE0814E838"
+					type: "advancement"
+					advancement: "faerithia:main/the_end_of_the_road"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3F169E5E9CC4298E"
+					type: "random"
+					table_id: 3761565154341246215L
+				}
+				{
+					id: "3446F0F9F1B20BD8"
+					type: "xp"
+					xp: 800
+				}
+			]
+		}
+		{
+			id: "1FC3F727A3F1A3A8"
+			x: 22.5d
+			y: 3.375d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "eternal_starlight:chiseled_grimstone"
+			}
+			tasks: [
+				{
+					id: "39BED11DAF06D4F5"
+					type: "structure"
+					structure: "#eternal_starlight:portal_ruins"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C5E2B7926A51998"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+				{
+					id: "3ACA2EC5BC86AD0E"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "1888C6AD73042018"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "13E6F0FCDF1D71D0"
+			x: 24.0d
+			y: 3.375d
+			dependencies: [
+				"1FC3F727A3F1A3A8"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "eternal_starlight:orb_of_prophecy"
+			}
+			tasks: [
+				{
+					id: "3A2DFC3CAA3A3FAD"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:orb_of_prophecy"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "361D1C500F425A5C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:starlight_flower"
+					}
+					count: 4
+				}
+				{
+					id: "3ADFB7F4039B1EEB"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "1DEA1FE9CC6AEE37"
+			x: 25.5d
+			y: 3.375d
+			dependencies: [
+				"13E6F0FCDF1D71D0"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "eternal_starlight:nightfall_grass_block"
+			}
+			tasks: [
+				{
+					id: "320C66F5055F7942"
+					type: "dimension"
+					dimension: "eternal_starlight:starlight"
+				}
+			]
+			rewards: [
+				{
+					id: "3561847DF0BC71C4"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:torch"
+					}
+					count: 64
+				}
+				{
+					id: "3583BF9E1C4EC92A"
+					type: "random"
+					table_id: 3579820835840404850L
+				}
+				{
+					id: "372E42057A17237F"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "1B67096097D9F3A3"
+			x: 27.0d
+			y: 2.25d
+			dependencies: [
+				"1DEA1FE9CC6AEE37"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "eternal_starlight:seeking_eye"
+			}
+			tasks: [
+				{
+					id: "3094F47CB530FC51"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:seeking_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3280723376DC0076"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+				{
+					id: "116BC87429121EE5"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "3A01912EED86C601"
+			x: 28.5d
+			y: 2.25d
+			dependencies: [
+				"1B67096097D9F3A3"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "eternal_starlight:deepsilver_ingot"
+			}
+			tasks: [
+				{
+					id: "3C1D0F7B41077D2E"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:deepsilver_ingot"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3BCF3CD7E18755B0"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:saltpeter_powder"
+					}
+					count: 8
+				}
+				{
+					id: "3815F214126386E5"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "31BEE360A70AA47F"
+			x: 30.0d
+			y: 1.5d
+			dependencies: [
+				"3A01912EED86C601"
+			]
+			icon: {
+				id: "eternal_starlight:thermal_springstone_ingot"
+			}
+			tasks: [
+				{
+					id: "3F55A00171FB23BC"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:thermal_springstone_ingot"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1BD25FF208F055DF"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:blaze_powder"
+					}
+					count: 8
+				}
+				{
+					id: "3159A210DBB02659"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			id: "15B2EB4A088648AF"
+			x: 30.0d
+			y: 3.0d
+			dependencies: [
+				"3A01912EED86C601"
+			]
+			icon: {
+				id: "eternal_starlight:glacite_shard"
+			}
+			tasks: [
+				{
+					id: "1B711180445D10BE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:glacite_shard"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3291CC3946592507"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+				{
+					id: "1D3F2E3B254A320B"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			id: "1FB38F2B111252F5"
+			x: 27.0d
+			y: 4.5d
+			dependencies: [
+				"1DEA1FE9CC6AEE37"
+			]
+			shape: "octagon"
+			icon: {
+				id: "eternal_starlight:raw_aethersent"
+			}
+			tasks: [
+				{
+					id: "10E3603F2984714D"
+					type: "advancement"
+					advancement: "eternal_starlight:witness_meteor_shower"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3F4DA63D6EEA8148"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "3E514EDEE2C6CE86"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "3F2FC0D89881A57B"
+			x: 28.5d
+			y: 4.5d
+			dependencies: [
+				"1FB38F2B111252F5"
+			]
+			shape: "gear"
+			size: 1.5d
+			hide_until_deps_complete: true
+			icon: {
+				id: "eternal_starlight:aethersent_ingot"
+			}
+			tasks: [
+				{
+					id: "11BAF751464FDDEB"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:aethersent_ingot"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "382ECBED05945B94"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "393C87DF6F9CE2FA"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "176A3AA8D6F8B0B2"
+			x: 22.5d
+			y: 10.25d
+			dependencies: [
+				"1B67096097D9F3A3"
+			]
+			hide_dependency_lines: true
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "eternal_starlight:pungency_stew"
+			}
+			tasks: [
+				{
+					id: "155E0B4C6C61CA03"
+					type: "advancement"
+					advancement: "eternal_starlight:hire_stranghoul"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3C85184195ACE2FE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:malarite"
+					}
+					count: 4
+				}
+				{
+					id: "33EE094F717DA84E"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "3D0FFAF94B860107"
+			x: 24.0d
+			y: 8.0d
+			dependencies: [
+				"176A3AA8D6F8B0B2"
+			]
+			optional: true
+			icon: {
+				id: "eternal_starlight:dagger_of_hunger"
+			}
+			tasks: [
+				{
+					id: "199EA191AE5D1F72"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:dagger_of_hunger"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1BF2CD16A7F0B3A6"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+				{
+					id: "1AA1F40593D9FF44"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "1B7E107B2468FE61"
+			x: 24.0d
+			y: 9.5d
+			dependencies: [
+				"176A3AA8D6F8B0B2"
+			]
+			tags: [
+				"any_task"
+			]
+			optional: true
+			icon: {
+				id: "eternal_starlight:battleaxe_pendant"
+			}
+			tasks: [
+				{
+					id: "139C0D47B4A502AC"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:battleaxe_pendant"
+					}
+				}
+				{
+					id: "337A57AFD994D752"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:warhammer_pendant"
+					}
+				}
+				{
+					id: "324AE36472EAE45D"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:butterfly_wings_amulet"
+					}
+				}
+				{
+					id: "3525A9EABC9DBF14"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:fungus_amulet"
+					}
+				}
+				{
+					id: "391402B46F9F1617"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:pearl_necklace"
+					}
+				}
+				{
+					id: "195AEC45403B6C65"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:crescent_pendant"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "376688AF33CB9982"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3B7A86294353B8EA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "396E32A22563C7E0"
+			x: 24.0d
+			y: 11.0d
+			dependencies: [
+				"176A3AA8D6F8B0B2"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "eternal_starlight:golem_steel_ingot"
+			}
+			tasks: [
+				{
+					id: "187304B07BA59F2F"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:golem_steel_ingot"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "145BB2006F89610F"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "161E59B221A12904"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			id: "34EA76D900C80538"
+			x: 25.5d
+			y: 11.0d
+			dependencies: [
+				"396E32A22563C7E0"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "eternal_starlight:tenacious_petal"
+			}
+			tasks: [
+				{
+					id: "1E10625DB88DA0A4"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:tenacious_petal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1292EAE8125C0F35"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "1AC92807C13245A4"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			id: "31F8343173EF7376"
+			x: 27.0d
+			y: 11.0d
+			dependencies: [
+				"34EA76D900C80538"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "eternal_starlight:unrealium_ingot"
+			}
+			tasks: [
+				{
+					id: "31C4AA44D7826852"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:unrealium_ingot"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "176033D095AC65BD"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "140ED21BAFB66BE9"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "19C19AB257F225C7"
+			x: 24.0d
+			y: 12.5d
+			dependencies: [
+				"176A3AA8D6F8B0B2"
+			]
+			icon: {
+				id: "eternal_starlight:starfire"
+			}
+			tasks: [
+				{
+					id: "1AC25CA37302733B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:starfire"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "33EE80BDB542CF70"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:wheat_seeds"
+					}
+					count: 32
+				}
+				{
+					id: "3C47AAD8E0A4D8BB"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "1D7DE3E8D1F81A5A"
+			x: 25.5d
+			y: 12.5d
+			dependencies: [
+				"19C19AB257F225C7"
+			]
+			tags: [
+				"any_task"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "eternal_starlight:starfire_sword"
+			}
+			tasks: [
+				{
+					id: "1B235BC366DD6DC4"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:starfire_sword"
+					}
+				}
+				{
+					id: "3C0DCB7953CF7430"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:starfire_pickaxe"
+					}
+				}
+				{
+					id: "1FA1008CF5A3CD33"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:starfire_axe"
+					}
+				}
+				{
+					id: "3D8205A885FD1ABF"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:flowglaze_sword"
+					}
+				}
+				{
+					id: "323008312D55C0D2"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:flowglaze_pickaxe"
+					}
+				}
+				{
+					id: "3F849C7AAC601228"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "eternal_starlight:flowglaze_axe"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "13E46E88025DB1D8"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "318898412734226C"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "3A8EC47EE7543640"
+					type: "xp"
+					xp: 350
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,64 @@
+{
+ "values": [
+  {
+   "id": "aether_dragon:dragon_aether",
+   "required": false
+  },
+  {
+   "id": "aether_dragon:dragon_overworld",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:underworld_arena",
+   "required": false
+  },
+  {
+   "id": "cataclysm:burning_arena",
+   "required": false
+  },
+  {
+   "id": "cataclysm:soul_black_smith",
+   "required": false
+  },
+  {
+   "id": "faerithia:basalt_citadel",
+   "required": false
+  },
+  {
+   "id": "faerithia:sunken_colosseum",
+   "required": false
+  },
+  {
+   "id": "hellish_trials:nether_trial",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:ancient_tower_remains",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:shulker_tower",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_city",
+   "required": false
+  },
+  {
+   "id": "twilightforest:aurora_palace",
+   "required": false
+  },
+  {
+   "id": "twilightforest:dark_tower",
+   "required": false
+  },
+  {
+   "id": "twilightforest:giant_house",
+   "required": false
+  },
+  {
+   "id": "twilightforest:troll_cave",
+   "required": false
+  }
+ ]
+}

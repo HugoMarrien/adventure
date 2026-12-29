@@ -1,0 +1,8 @@
+name = "Sophisticated Storage: Ars Compat | Sophisticated Storage Ars-Nouveau Compatibility"
+filename = "arssophisticatedstoragecompat-0.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "06d75841df1a2af769f6fdeef76269eac3d3eb6e87f0066839dea9bc81cd56f4"
+url = "https://edge.forgecdn.net/files/8655/579/arssophisticatedstoragecompat-0.3.0.jar"

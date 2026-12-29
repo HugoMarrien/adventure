@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": { "S": { "item": "minecraft:string" }, "G": { "item": "minecraft:gold_ingot" }, "A": { "item": "minecraft:amethyst_shard" } },
+  "pattern": [ " S ", "G G", " A " ],
+  "result": { "id": "celestial_artifacts:heirloom_necklace", "count": 1 }
+}

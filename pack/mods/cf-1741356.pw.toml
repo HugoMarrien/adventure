@@ -1,0 +1,8 @@
+name = "Create: Octo Arms"
+filename = "octo-arms-1.8.0-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ca1a7bb7f80feddbeb8e4a9beeba53f916bb33803c5ea8a33185e38449810980"
+url = "https://edge.forgecdn.net/files/9510/284/octo-arms-1.8.0-mc1.21.1.jar"

@@ -1,0 +1,8 @@
+name = "Atlas Lib"
+filename = "Atlas-Lib-1.21.0-1.1.14.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d802ec4e382f46378ec75d763e4c5727f29ddbe26bba247605cd7ffcd4ea88a5"
+url = "https://cdn.modrinth.com/data/G6VHtQr4/versions/bpOrAZJe/Atlas-Lib-1.21.0-1.1.14.jar"

@@ -1,0 +1,8 @@
+name = "French Delight (farmer's delight)"
+filename = "french_delight_update_1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a2edef7993c90c9b8ea0face1a94285b0f09b2ca9fbfa410e3ea6d26dd389c37"
+url = "https://cdn.modrinth.com/data/yfdeJtkV/versions/VvuwKN4t/french_delight_update_1.2.2.jar"

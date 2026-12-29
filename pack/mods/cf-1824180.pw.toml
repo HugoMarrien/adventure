@@ -1,0 +1,8 @@
+name = "Creatopia Warehouse Gauge"
+filename = "creatopia-warehouse-gauge-1.21.1-0.1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e8e9a3fdf520e1087572d41033d2d0eb3b2aa508b5a2e92823acc05bd8de52ef"
+url = "https://edge.forgecdn.net/files/9755/638/creatopia-warehouse-gauge-1.21.1-0.1.3.jar"

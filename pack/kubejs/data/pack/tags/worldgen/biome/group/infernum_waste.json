@@ -1,0 +1,24 @@
+{
+ "values": [
+  {
+   "id": "faerithia:ashfall_plains",
+   "required": false
+  },
+  {
+   "id": "faerithia:bone_barrens",
+   "required": false
+  },
+  {
+   "id": "faerithia:brimstone_flats",
+   "required": false
+  },
+  {
+   "id": "faerithia:cinder_wastes",
+   "required": false
+  },
+  {
+   "id": "faerithia:magma_fields",
+   "required": false
+  }
+ ]
+}

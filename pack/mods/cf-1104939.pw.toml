@@ -1,0 +1,12 @@
+name = "Create: Sky Village"
+filename = "create_sky_village-0.0.41-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d035e39517ed0daffd2c83519932795f2d3c94aa4e20f2d0219426b14b8f1f3a"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10504897
+project-id = 1104939

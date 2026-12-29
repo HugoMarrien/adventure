@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_gems",
+    "name":  "Apotheosis Gems",
+    "enabled":  true,
+    "priority":  -5,
+    "icon":  "apotheosis:gem",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "id":  "apotheosis:gem"
+                               }
+                           ]
+               }
+}

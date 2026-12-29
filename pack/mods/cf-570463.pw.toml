@@ -1,0 +1,8 @@
+name = "Ecologics"
+filename = "Ecologics-NeoForge-1.21.1-2.3.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "abf200cc7a3e6c5583845b7f69f12a9b22127b52aadd8a71848b22acbfa40340"
+url = "https://cdn.modrinth.com/data/NCKpPR0Z/versions/2aCTaWD7/Ecologics-NeoForge-1.21.1-2.3.12.jar"

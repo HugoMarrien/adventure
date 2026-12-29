@@ -1,0 +1,12 @@
+name = "Ascension Pets :  Pet Leveling and QOL"
+filename = "ascensionpets-1.11.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "12190734cc595550dc021ef386cebe7cc7f89fb1e23a0c5514c81fa95459a874"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9336349
+project-id = 1729427

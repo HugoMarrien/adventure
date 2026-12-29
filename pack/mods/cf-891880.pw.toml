@@ -1,0 +1,8 @@
+name = "Tidal Towns"
+filename = "tidal-towns-2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "349ab80789a83bca9dd9fc1d9f9244962b808ff358a27eba465fe93a081d35a4"
+url = "https://cdn.modrinth.com/data/EEIwvQVo/versions/ahvrY85Y/tidal-towns-2.0.jar"

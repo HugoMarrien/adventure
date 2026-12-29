@@ -1,0 +1,91 @@
+{
+	id: "1E647E9A9C736347"
+	icon: {
+		id: "minecraft:lead"
+	}
+	loot_size: 1
+	order_index: 5
+	use_title: true
+	rewards: [
+		{
+			id: "3ACC23CA97AB0E2C"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:lead"
+			}
+			count: 4
+			weight: 8.0f
+		}
+		{
+			id: "16674B48D7EA89D5"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:name_tag"
+			}
+			count: 1
+			weight: 5.0f
+		}
+		{
+			id: "33303E5DE79B0381"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:saddle"
+			}
+			count: 1
+			weight: 5.0f
+		}
+		{
+			id: "3FD0E8E81DF4E70B"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:bone"
+			}
+			count: 16
+			weight: 8.0f
+		}
+		{
+			id: "3AE593BAFCE6A6D8"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:hay_block"
+			}
+			count: 6
+			weight: 6.0f
+		}
+		{
+			id: "197483FB2B9E531B"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:cooked_beef"
+			}
+			count: 16
+			weight: 7.0f
+		}
+		{
+			id: "3933759C52EB4526"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:golden_apple"
+			}
+			count: 2
+			weight: 4.0f
+		}
+		{
+			id: "3AFDF959D5D091F3"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:golden_carrot"
+			}
+			count: 8
+			weight: 4.0f
+		}
+	]
+}

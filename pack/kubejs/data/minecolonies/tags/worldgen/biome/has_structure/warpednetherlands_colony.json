@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "betternether:gloomwood",
+   "required": false
+  },
+  {
+   "id": "betternether:old_warped_woods",
+   "required": false
+  }
+ ]
+}

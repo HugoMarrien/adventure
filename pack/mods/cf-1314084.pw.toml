@@ -1,0 +1,8 @@
+name = "Bosses'Rise - Epic Souls like boss fights"
+filename = "block_factorys_bosses-2.1.2-neo-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9e230bd509e7aeb3af4c08125db0340734c0179d83483649a16e45c0ea085e8c"
+url = "https://cdn.modrinth.com/data/q2bV1Tm1/versions/lE9PF6Wp/block_factorys_bosses-2.1.2-neo-1.21.1.jar"

@@ -1,0 +1,8 @@
+name = "EpicFight-Extra"
+filename = "epicfight-extra-neoforge1.21.1-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6e5211195cd894c5ac8bda0ae7189835cd5c63765ccd4704f3d6c04338af0a28"
+url = "https://edge.forgecdn.net/files/8681/592/epicfight-extra-neoforge1.21.1-1.2.2.jar"

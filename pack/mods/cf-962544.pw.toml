@@ -1,0 +1,8 @@
+name = "Oh The Trees You'll Grow"
+filename = "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "457fe8cb11b46c786b1e171ad0e000552e80e1f72cc6d48990ad2e322823390b"
+url = "https://cdn.modrinth.com/data/g8NOG5OR/versions/7zqZzoiq/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar"

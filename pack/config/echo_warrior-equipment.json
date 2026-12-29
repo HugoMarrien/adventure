@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "armorInheritance": 50,
+  "weaponDamageInheritance": 50,
+  "weaponSpeedInheritance": 50,
+  "weaponWear": 50,
+  "armorWear": 50,
+  "accessoryEffect": 100,
+  "weaponAreaEffectMode": "restore",
+  "equipmentEnchantments": true,
+  "modSpecialEffects": true
+}

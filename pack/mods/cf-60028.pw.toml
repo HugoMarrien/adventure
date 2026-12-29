@@ -1,0 +1,8 @@
+name = "Aquaculture 2"
+filename = "Aquaculture-1.21.1-2.7.22.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d77cc93b1285e16c2e8dae27565e96c86fbcaec811904b9cdc23a9fc379585ad"
+url = "https://cdn.modrinth.com/data/Vl1uNAuy/versions/EVDXfAI9/Aquaculture-1.21.1-2.7.22.jar"

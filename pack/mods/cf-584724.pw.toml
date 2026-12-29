@@ -1,0 +1,8 @@
+name = "WorldEdit Items"
+filename = "worldedit_items-2.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "324a437da096073c099e79d97e17f98ab44ef90ea8a3837a19f5761feadf30c1"
+url = "https://cdn.modrinth.com/data/xBMX8ICO/versions/Ydc7G8p0/worldedit_items-2.0-neoforge-1.21.1.jar"

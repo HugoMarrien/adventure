@@ -1,0 +1,15 @@
+{
+    "schema_version":  1,
+    "id":  "pack_familiars",
+    "name":  "Ars Nouveau Familiars",
+    "enabled":  true,
+    "priority":  20,
+    "icon":  "ars_nouveau:bookwyrm_charm",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_starts_with":  "familiar_"
+                               }
+                           ]
+               }
+}

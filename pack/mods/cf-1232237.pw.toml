@@ -1,0 +1,12 @@
+name = "SmallColonies for Minecolonies"
+filename = "smallcolonies 1.21.1 v1.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1fd36329af0e5b6519adbaa536b1fae6dce2f8b982c98ec821479b4603f2c3e3"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 7881682
+project-id = 1232237

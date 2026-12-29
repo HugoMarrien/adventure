@@ -1,0 +1,8 @@
+name = "Epic Fight : Dodge Parry Reward"
+filename = "dodge_parry_reward-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7b509be61164c964fea93d1ace76ee4ba48ccad9dcc8e898a591b0588a4f1939"
+url = "https://edge.forgecdn.net/files/8671/97/dodge_parry_reward-1.21.1-1.0.0.jar"

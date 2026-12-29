@@ -1,0 +1,8 @@
+name = "Alex's Mobs (Unofficial Port)"
+filename = "alexsmobs-1.22.17.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6e502855f79e4c9f2a11d560a9b88a3ab295aa378c44b0f0a0dd95f95d0301a6"
+url = "https://cdn.modrinth.com/data/EmNhnNnt/versions/KSgki4uc/alexsmobs-1.22.17.jar"

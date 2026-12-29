@@ -1,0 +1,8 @@
+name = "Farsight [Forge/Neo]"
+filename = "farsight-1.21.1-5.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "245eb0d75f1e418bd31dc8e25cf4963613c4174a6b5f32d14f14203cbab466ba"
+url = "https://edge.forgecdn.net/files/9364/832/farsight-1.21.1-5.8.jar"

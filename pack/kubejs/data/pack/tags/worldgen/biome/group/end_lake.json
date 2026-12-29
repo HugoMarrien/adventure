@@ -1,0 +1,24 @@
+{
+ "values": [
+  {
+   "id": "betterend:foggy_mushroomland",
+   "required": false
+  },
+  {
+   "id": "betterend:megalake",
+   "required": false
+  },
+  {
+   "id": "betterend:megalake_grove",
+   "required": false
+  },
+  {
+   "id": "betterend:sulphur_springs",
+   "required": false
+  },
+  {
+   "id": "betterend:waterfall_ponds",
+   "required": false
+  }
+ ]
+}

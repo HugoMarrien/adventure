@@ -1,0 +1,8 @@
+name = "Apothic Aether"
+filename = "aether_apotheosis-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "2244af3501b5864bf333b4b500dbc2ac629c207fa992aa401fab502153122ec9"
+url = "https://edge.forgecdn.net/files/8553/316/aether_apotheosis-1.21.1-1.0.1.jar"

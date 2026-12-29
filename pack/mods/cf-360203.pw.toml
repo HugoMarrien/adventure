@@ -1,0 +1,8 @@
+name = "Guard Villagers"
+filename = "guardvillagers-2.4.14-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "2f7b2b369b8480d5a467892ed092e08c547f3149db2b6016bf96ed5a1b5c9040"
+url = "https://cdn.modrinth.com/data/H1sntfo8/versions/QsyeOCGv/guardvillagers-2.4.14-1.21.1.jar"

@@ -1,0 +1,1186 @@
+#Altered Aether's own TerraBlender region in the Aether.
+[region]
+	#Region weight. Deep Aether's main region defaults to 15, Aeroblender's default region to 10.
+	# Default: 12
+	# Range: 0 ~ 1000
+	weight = 12
+
+	#Turn individual biomes off. A disabled biome's climate window falls back to the stock skyroot
+	#biome it was cut from. Archwood groves also need Ars Nouveau (and the flashing grove Ars Elemental).
+	[region.biomes]
+		aether_plateau = true
+		frozen_crags = true
+		tempest_peaks = true
+		shattered_rift = true
+		windswept_dunes = true
+		skyroot_cathedral = true
+		nurselog_hollow = true
+		sky_tundra = true
+		flower_bowl = true
+		shrouded_forest = true
+		blazing_archwood_grove = true
+		cascading_archwood_grove = true
+		flashing_archwood_grove = true
+		flourishing_archwood_grove = true
+		vexing_archwood_grove = true
+
+#Landform shaping. Only affects newly generated chunks.
+[terrain]
+	#Blocks over which our landforms fade out toward the edge of our region.
+	# Default: 48.0
+	# Range: 8.0 ~ 256.0
+	region_falloff = 48.0
+	#Frozen Crags ridge sharpness.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	crag_strength = 1.0
+	#Tempest Peaks spire sharpness and height.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	tempest_strength = 1.0
+	#Height of each terrace step on Aether Plateau mesas, in blocks. 0 disables
+	#terracing.
+	# Default: 8
+	# Range: 0 ~ 32
+	plateau_terrace_height = 8
+	#Shattered Rift slab size multiplier.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	rift_fracture_size = 1.0
+	#How far Shattered Rift slabs are displaced and tilted, as a multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	rift_drift = 1.0
+	#Windswept Dunes ridge height multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	dune_height = 1.0
+	#Prevailing wind over the dunes, in degrees clockwise from north.
+	# Default: 60.0
+	# Range: 0.0 ~ 360.0
+	dune_wind_direction = 60.0
+	#Atoll size multiplier.
+	# Default: 1.0
+	# Range: 0.5 ~ 2.0
+	atoll_size = 1.0
+	#Chance an atoll hides a chest of bronze dungeon loot on its lagoon's bed. A double atoll
+	#always hides one, of silver dungeon loot and often a heart of the sea.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	atoll_chest_chance = 0.35
+	#Multiplier on how rare landmarks are. Higher is rarer, 0 disables them.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	landmark_rarity = 1.0
+	#Collars of cold aercloud round about one in five of the Highlands' islets, in the tall
+	#Aether only. Not in the Shattered Rift.
+	cloud_skirts = true
+	#Share of the breezes that would spawn on a cloud skirt that do. The skirts
+	#are wide, so all of them would bring swarms.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	cloud_skirt_breeze_chance = 0.25
+	#The sheet of cold aercloud at about y -35..-8 under the tall Aether's plain islands. Off leaves
+	#open sky below the islands.
+	cloud_sea = true
+	#Share of the breezes that would spawn on the cloud sheet that do.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	cloud_sea_breeze_chance = 0.25
+
+#The giant trees of the Skyroot Cathedral and Nurselog Hollow. Only affects newly generated chunks.
+[groves]
+	#Spacing between giant trees, as a multiplier. Lower packs them closer.
+	# Default: 1.0
+	# Range: 0.6 ~ 3.0
+	giant_spacing = 1.0
+	#Chance a fallen colossus or colossal stump hides golden oak heartwood.
+	# Default: 0.08
+	# Range: 0.0 ~ 1.0
+	golden_heart_chance = 0.08
+	#With Deep Aether, the share of grove colonies grown from its woods
+	#(roseroot, blue roseroot, cruderoot, conberry and sunroot, in both biomes) instead of skyroot.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	deep_aether_wood_chance = 0.35
+	#Chance a hollow, alcove or clearing holds a pilgrims' camp round an ambrosium campfire.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	camp_chance = 0.15
+	#Share of the sites chosen for the hand-built camps and farms (wayfarers' camps, blue berry
+	#farms, the gleamberry farm) that are used. They are few and far between already; 0 turns them off.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	camp_site_chance = 1.0
+	#Chance a giant whose trunk is thick enough has a burrow set into its side: a
+	#furnished room, entered from the ground. 0 turns them off.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	tree_burrow_chance = 0.1
+	#Chance a giant hides a chest in a secret spot: a sealed log section, a burl, a stump,
+	#a nest at the top of a trunk.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	secret_chance = 0.1
+	#Share of trails and camps still tended: lamps lit and campfires burning. The rest
+	#are forgotten, their posts bare and their trails grown over.
+	# Default: 0.55
+	# Range: 0.0 ~ 1.0
+	tended_fraction = 0.55
+	#Chance a giant sends a great root out through the underside of its island.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	under_root_chance = 0.5
+	#Density of the roots hanging under the grove islands, as a multiplier. 0 disables them.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	hanging_roots = 1.0
+	#Density of the gleam vines hanging from the Skyroot Cathedral's canopy, as a multiplier.
+	#0 disables them.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	gleam_vines = 1.0
+	#Chance a living Skyroot Cathedral giant stands in a shallow swamp lake, on an islet of
+	#its own. Neighbouring lakes may join. 0 disables them.
+	# Default: 0.17
+	# Range: 0.0 ~ 1.0
+	mire_chance = 0.17
+	#Size of the swamp lakes round the giants, as a multiplier. The grid spacing caps it.
+	# Default: 1.0
+	# Range: 0.5 ~ 1.5
+	mire_size = 1.0
+	#Chance a colossal stump in the Nurselog Hollow holds a spring: a brimming pool in
+	#its hollow heart, streams down its flanks and a mire choked with roots round its foot.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	spring_stump_chance = 0.3
+	#Chance each candidate spot in the groves holds a ruin: a cottage shell, a broken keep
+	#or a ring of standing stones. Sites too steep or under a giant are skipped anyway.
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	ruin_chance = 0.75
+	#Chance each (very sparse) candidate spot on the Aether Plateau holds a group of one
+	#to three great stone heads, about one spot in every sixteen-chunk cell.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	stone_head_chance = 0.5
+	#Chance one nitwit still lives in a deserted village tree, the only one who
+	#never left.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	village_nitwit_chance = 0.3
+	#Chance a deserted village tree stands in a broad swamp lake, the ruins round it on
+	#islets of their own. Only where the ground will hold one.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	village_mire_chance = 0.5
+	#Chance the crater a fallen colossus tore out with its roots has filled with water
+	#and mud.
+	# Default: 0.4
+	# Range: 0.0 ~ 1.0
+	flooded_crater_chance = 0.4
+	#Chance each 320-block cell tries for a break in a Nurselog Hollow island, where a
+	#piece has cracked away and drifted, a fallen giant across the gap. Only suitable spots are used.
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	grove_break_chance = 0.6
+	#Share of those breaks that are a crack right across an island rather than a bite
+	#out of its edge. Few spots suit one.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	grove_chasm_share = 0.15
+	#Density of the young skyroots and ground cover between the giants, as a multiplier.
+	#0 leaves the ground between them bare.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	understory = 1.0
+
+#Lakes, pools, lagoons and waterfalls.
+[basins]
+	#Waterfall frequency multiplier. 0 disables waterfalls.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	waterfall_frequency = 1.0
+	#Atoll lagoon reef density multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	coral_density = 1.0
+
+	[basins.pool]
+		enabled = true
+		#Rarity multiplier. Higher is rarer.
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		rarity = 1.0
+
+	[basins.deep_lake]
+		enabled = true
+		#Rarity multiplier. Higher is rarer.
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		rarity = 1.0
+
+	[basins.cascading_lake]
+		enabled = true
+		#Rarity multiplier. Higher is rarer.
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		rarity = 1.0
+
+	[basins.frozen_pool]
+		enabled = true
+		#Rarity multiplier. Higher is rarer.
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		rarity = 1.0
+
+	[basins.poison_pool]
+		enabled = true
+		#Rarity multiplier. Higher is rarer.
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		rarity = 1.0
+
+	[basins.atoll_lagoon]
+		enabled = true
+		#Rarity multiplier. Higher is rarer.
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		rarity = 1.0
+
+	[basins.lake]
+		enabled = true
+		#Rarity multiplier. Higher is rarer.
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		rarity = 1.0
+
+	[basins.poison_lake]
+		enabled = true
+		#Rarity multiplier. Higher is rarer.
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		rarity = 1.0
+
+	[basins.frozen_lake]
+		enabled = true
+		#Rarity multiplier. Higher is rarer.
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		rarity = 1.0
+
+	[basins.river]
+		enabled = true
+		#Rarity multiplier. Higher is rarer.
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		rarity = 1.0
+
+	[basins.creek]
+		enabled = true
+		#Rarity multiplier. Higher is rarer.
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		rarity = 1.0
+
+#Density multipliers for decoration families. 0 disables a family, 2 doubles it.
+[features]
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	boulders = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	copper_spikes = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	aerclouds = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	rift_debris = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	totems = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	ruins = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	craters = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	dried_ghast_fields = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	snow_drifts = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	hanging_chains = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	vegetation = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	ancient_boulders = 1.0
+	#Population multiplier for mobs placed at world generation (familiars, fire minions, sentries).
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	familiar_density = 1.0
+
+#Mobs from other mods (and vanilla) brought into the Aether. Entries for mods that aren't loaded are ignored.
+#aether_exclusive removes that mob's natural spawns from every biome outside #aether:is_aether.
+#It does not touch spawners, summons or rituals. Ars familiars also get a population placed at world
+#generation; features.familiar_density scales that, the settings here scale their natural spawns.
+[spawns]
+
+	#mowziesmobs:naga
+	[spawns.naga]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		charge = 0.5
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.05
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.05
+
+	#mowziesmobs:lantern
+	[spawns.lantern]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		charge = 0.5
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.035
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.035
+
+	#ars_nouveau:wilden_hunter
+	[spawns.wilden_hunter]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.7
+		# Range: 0.0 ~ 10.0
+		charge = 0.7
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.08
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.08
+
+	#ars_nouveau:wilden_guardian
+	[spawns.wilden_guardian]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.7
+		# Range: 0.0 ~ 10.0
+		charge = 0.7
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.08
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.08
+
+	#ars_nouveau:wilden_stalker
+	[spawns.wilden_stalker]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.7
+		# Range: 0.0 ~ 10.0
+		charge = 0.7
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.08
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.08
+
+	#snuffles:snuffle
+	[spawns.snuffle]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		charge = 0.0
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.0
+
+	#minecraft:breeze
+	[spawns.breeze]
+		enabled = true
+		aether_exclusive = false
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		charge = 0.5
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.05
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.05
+
+	#ars_nouveau:starbuncle
+	[spawns.starbuncle]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		charge = 0.0
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.0
+
+	#ars_nouveau:drygmy
+	[spawns.drygmy]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		charge = 0.0
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.0
+
+	#ars_nouveau:whirlisprig
+	[spawns.whirlisprig]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		charge = 0.0
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.0
+
+	#ars_nouveau:alakarkinos
+	[spawns.alakarkinos]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		charge = 0.0
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.0
+
+	#ars_nouveau:blazing_weald_walker
+	[spawns.blazing_weald_walker]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		charge = 0.0
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.0
+
+	#ars_nouveau:cascading_weald_walker
+	[spawns.cascading_weald_walker]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		charge = 0.0
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.0
+
+	#ars_nouveau:flourishing_weald_walker
+	[spawns.flourishing_weald_walker]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		charge = 0.0
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.0
+
+	#ars_nouveau:vexing_weald_walker
+	[spawns.vexing_weald_walker]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		charge = 0.0
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.0
+
+	#ars_elemental:flashing_weald_walker
+	[spawns.flashing_weald_walker]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		charge = 0.0
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.0
+
+	#ars_elemental:flashjack_entity
+	[spawns.flashjack]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		charge = 0.0
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.0
+
+	#ars_elemental:siren_entity
+	[spawns.siren]
+		enabled = true
+		aether_exclusive = true
+		#Multiplier on this mob's spawn weight in each biome it is added to.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight_multiplier = 1.0
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		min_group = -1
+		#Group size override, -1 keeps the per-biome default.
+		# Default: -1
+		# Range: -1 ~ 16
+		max_group = -1
+		#Spawn cost charge (crowding this mob creates). 0 removes its spawn cost.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		charge = 0.0
+		#Spawn cost energy budget (crowding it tolerates). Lower is rarer.
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		energy_budget = 0.0
+
+[climate]
+	#Give the stock Aether and Deep Aether biomes real temperature and downfall values instead
+	#of the shared 0.8/0.0 placeholder. Matters to Cold Sweat, crop-growth mods and anything else that
+	#reads biome climate.
+	climate_fix = true
+
+#Tempest Peaks lightning storms.
+[storms]
+	enabled = true
+	#Ticks between strike rolls for each player in a storm biome.
+	# Default: 20
+	# Range: 1 ~ 1200
+	check_interval = 20
+	#Strike chance per roll at full storm intensity.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	strike_chance = 0.3
+	#Size of storm cells in blocks. Intensity varies across this scale.
+	# Default: 160.0
+	# Range: 16.0 ~ 4096.0
+	field_scale = 160.0
+	#How fast storm cells drift, in blocks per second.
+	# Default: 0.6
+	# Range: 0.0 ~ 20.0
+	drift_speed = 0.6
+	# Default: 6
+	# Range: 0 ~ 64
+	min_radius = 6
+	# Default: 18
+	# Range: 1 ~ 64
+	max_radius = 18
+	#Fraction of strikes aimed straight at the player.
+	# Default: 0.03333333333333333
+	# Range: 0.0 ~ 1.0
+	direct_hit_chance = 0.03333333333333333
+	# Default: 3
+	# Range: 1 ~ 32
+	max_strikes_per_tick = 3
+	#Ticks of sparks and rumbling before a strike lands. 0 strikes without warning.
+	# Default: 50
+	# Range: 0 ~ 200
+	warning_ticks = 50
+	#Explosion power at each strike (TNT is 4.0). 0 disables explosions.
+	# Default: 3.5
+	# Range: 0.0 ~ 10.0
+	explosion_power = 3.5
+	explosion_fire = false
+	#When the mobGriefing gamerule is off, explosions don't break blocks.
+	respect_mob_griefing = true
+	#Leave gravel and blackstone scorch marks where lightning lands.
+	scorch = true
+	#Lightning rods near a strike attract it, as they do in vanilla.
+	lightning_rods = true
+	#Chance per roll that a player wearing overworld-metal armour or carrying an
+	#overworld-metal tool in the hotbar (#altered_aether:attracts_lightning) is struck, storm or calm.
+	#Aether gear never draws lightning. 0 disables.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	metal_strike_chance = 0.15
+	#Standing on copper (#altered_aether:charged_copper) in a storm biome without leather or
+	#gem boots (#altered_aether:insulating_boots) calls down a strike.
+	copper_strikes = true
+	#Ticks between the warning crackle and a strike aimed at a player for their metal
+	#or for standing on copper.
+	# Default: 35
+	# Range: 0 ~ 200
+	player_warning_ticks = 35
+	#After a strike aimed at a player for their metal or for standing on copper, that player
+	#is spared such strikes for a random number of ticks between player_cooldown_min and
+	#player_cooldown_max. Storm strikes are unaffected.
+	# Default: 100
+	# Range: 0 ~ 24000
+	player_cooldown_min = 100
+	# Default: 400
+	# Range: 0 ~ 24000
+	player_cooldown_max = 400
+
+#Tamed aerwhales: calm a wild one with blue berries, then climb on with an empty hand and ride it out
+#until it accepts you, as with a horse. Saddle it and fly it. Sneak and use your own aerwhale to tell
+#it to stay, wander or follow; open its saddle and saddlebag with the inventory key while riding it.
+#Temper runs from 0 to 100: each time a wild aerwhale decides whether to keep its rider, it does
+#with a chance of its temper in 100.
+[aerwhales]
+	#With Deep Aether loaded, use its aerwhales (saddle, chest, two seats) instead of
+	#ours: taming is off and tamed aerwhales turn back into wild ones, keeping any saddle. When false,
+	#Deep Aether's aerwhale changes are switched off entirely and any saddles and chest contents its
+	#aerwhales carried drop where they are. Takes effect after a restart; a server and its clients must
+	#use the same setting, or clients can't join.
+	use_deep_aether_aerwhales = false
+	#Whether wild aerwhales can be tamed at all.
+	taming = true
+	#Temper a blue gummy swet adds to a wild aerwhale. A wild calf, which can't be
+	#ridden, then rolls for taming at once.
+	# Default: 10
+	# Range: 0 ~ 100
+	temper_per_swet = 10
+	#Temper an enchanted berry adds to a wild aerwhale.
+	# Default: 20
+	# Range: 0 ~ 100
+	temper_per_enchanted_berry = 20
+	#Temper a wild aerwhale gains each time it throws its rider off.
+	# Default: 15
+	# Range: 0 ~ 100
+	temper_per_buck = 15
+	#Ticks before a parent can breed again.
+	# Default: 6000
+	# Range: 0 ~ 240000
+	breeding_cooldown = 6000
+	#Ticks a calf takes to grow up. Each enchanted berry fed to it takes a tenth off.
+	# Default: 24000
+	# Range: 1 ~ 480000
+	growth_time = 24000
+
+#Gravitite golems: put a carved pumpkin (or a Deep Aether carved squash) on enchanted gravitite on
+#holystone. A golem sorts the storage linked to it with its pebble, moving one stack at a time;
+#an item never leaves its chest until it lands in the next one.
+[gravitite_golem]
+	#How far a golem reaches from where it sits: this many blocks out, and half as many up
+	#and down. Golems of one colour that sit within reach of each other work as one network.
+	# Default: 16
+	# Range: 8 ~ 32
+	range = 16
+	#Moved to each world's serverconfig/altered_aether-server.toml, which the server sends to its players.
+	#Kept here only so a value set before the move carries over into a new world's server config.
+	# Default: 6
+	# Range: 1 ~ 16
+	max_network_golems = 6
+	#Most storage blocks each golem in a network adds to what it can link.
+	# Default: 32
+	# Range: 1 ~ 256
+	max_links = 32
+	#Most inventory slots a network reads when it plans. Storage past this waits.
+	# Default: 16384
+	# Range: 64 ~ 65536
+	max_slots_scanned = 16384
+	#Ticks an item takes to fly from one chest to the next.
+	# Default: 30
+	# Range: 5 ~ 200
+	move_ticks = 30
+	#Most items one golem keeps in the air at once.
+	# Default: 3
+	# Range: 1 ~ 8
+	max_in_flight = 3
+	#Ticks between looks into the next linked inventory for changes made by
+	#hoppers and other automation. Players closing a linked chest are noticed at once.
+	# Default: 10
+	# Range: 1 ~ 200
+	scan_interval = 10
+	#How far a struck golem pushes everything away.
+	# Default: 3.0
+	# Range: 0.0 ~ 8.0
+	repel_radius = 3.0
+	#How hard it pushes mobs.
+	# Default: 2.0
+	# Range: 0.0 ~ 4.0
+	repel_strength_mobs = 2.0
+	#How hard it pushes players; gentle by default, so no one is thrown off an island.
+	# Default: 0.4
+	# Range: 0.0 ~ 4.0
+	repel_strength_players = 0.4
+	#Ticks before a golem can push again.
+	# Default: 20
+	# Range: 0 ~ 1200
+	repel_cooldown = 20
+	#Ticks a golem waits after storage changes before sorting it, so a chest being
+	#filled is sorted once, when the filling stops (but never more than five times this after the first
+	#change).
+	# Default: 60
+	# Range: 0 ~ 1200
+	sort_delay = 60
+	#Slots another family must fill beyond a chest's own before tidy mode gives
+	#the chest to it, so chests don't change hands over a stack or two.
+	# Default: 3
+	# Range: 0 ~ 27
+	majority_tolerance = 3
+	#Share of a chest a family of items must fill before tidy mode gives it a chest
+	#of its own; smaller families share their parent family's chest (spruce in with the other wood,
+	#wood with the other blocks), and what fits nowhere finer goes with the odds and ends.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	min_group_fill = 0.25
+	#Fewest stacks of an item worth giving an empty drawer slot of its own.
+	# Default: 2
+	# Range: 1 ~ 1024
+	bulk_min_stacks = 2
+	#Mods whose items tidy mode files under the Aether, not the overworld. Item tags
+	#altered_aether:golem_origin/aether (and /nether, /end, /overworld) decide single items.
+	aether_namespaces = ["aether", "deep_aether", "aether_redux", "lost_aether_content", "aether_genesis", "altered_aether", "aether_beyond_parity"]
+	#Furthest a golem can be sent with a pebble, in blocks.
+	# Default: 48
+	# Range: 4 ~ 256
+	max_move_distance = 48
+
+#The taller Aether (-64..319) comes from the built-in 'altered_aether:tall_aether' datapack, chosen when
+#creating a world. These settings only apply when it is enabled.
+[tall_mode]
+	#Placed feature and structure ids whose heights must not be rescaled.
+	exclusions = ["deep_aether:brass_dungeon"]
+
+#Gravitite as a modern ore.
+[gravitite]
+	#Gravitite ore drops raw gravitite, which enchanting (never smelting) turns into enchanted
+	#gravitite ingots; the enchanted gravitite block becomes their storage block, and gravitite gear,
+	#repairs, trims and beacons take ingots. Adds Create, Oritech, Ars Nouveau and Sable support. Comes
+	#from the built-in 'altered_aether:gravitite_rework' datapack; false leaves gravitite as the Aether
+	#has it. Takes effect when a world is loaded.
+	rework = true
+
+#Boulders that fall out of the sky (needs Sable). How many long-fallen ones lie in the terrain is
+#"ancient_boulders" under [features].
+[boulders]
+	#Average minutes between boulders falling near each player in the Aether, with a
+	#random spread. 0 turns falling boulders off.
+	# Default: 5.0
+	# Range: 0.0 ~ 1440.0
+	interval_minutes = 5.0
+	#Most boulders falling or rolling in one dimension at once.
+	# Default: 6
+	# Range: 1 ~ 32
+	max_active = 6
+	#Multiplier on the damage a moving boulder does to what it hits. 0 for none.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	damage = 1.0
+
+#Aerclouds a Sable body (an airship, a falling boulder) passes through: they turn see-through, let it
+#through, then fade back in. Needs Sable.
+[phased_aerclouds]
+	#Seconds a cloud takes to fade back in and become solid again after a body last
+	#touched it.
+	# Default: 15.0
+	# Range: 1.0 ~ 600.0
+	fade_seconds = 15.0
+
+#Tempest Peaks electricity: the Aether Jar, the Squall Generator and the Aerogel Wheel.
+#Energy is in FE (shown in game as Æ, Aether Essence); t is a game tick.
+[electricity]
+	#FE an Aether Jar holds.
+	# Default: 720000
+	# Range: > 1000
+	jar_capacity = 720000
+	#FE one lightning strike puts into a jar, on it or on a lightning rod on top of it.
+	# Default: 180000
+	# Range: > 0
+	jar_strike_charge = 180000
+	#Most FE per tick a jar gives out through its top face.
+	# Default: 30
+	# Range: 0 ~ 1000000
+	jar_output = 30
+	#Most FE per tick a jar takes in through its bottom face.
+	# Default: 1000
+	# Range: 0 ~ 1000000
+	jar_input = 1000
+	#Widest square of jars, facing the same way, that merges into one large jar (as Create's
+	#fluid tanks do). Its charge and its in and out limits are one jar's times the jars in it.
+	# Default: 3
+	# Range: 1 ~ 5
+	jar_max_width = 3
+	#Most jars, one on another along the way they face, in one large jar.
+	# Default: 32
+	# Range: 1 ~ 64
+	jar_max_length = 32
+	#Most connected copper blocks a charged jar standing on copper electrifies.
+	# Default: 64
+	# Range: 1 ~ 1024
+	copper_max_blocks = 64
+	#FE per tick each electrified copper block drains from the jar.
+	# Default: 0.5
+	# Range: 0.0 ~ 1000.0
+	copper_drain = 0.5
+	#Damage a shock from live copper or a Squall Generator does. Leather and gem boots
+	#(#altered_aether:insulating_boots) protect from every shock.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	zap_damage = 2.0
+	#Damage a live lightning rod on a charged Aether Jar's top does to what touches it.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	live_rod_damage = 1.0
+	#Share of the FE a Squall Generator burns (aerclouds counted at
+	#generator_fe_cost a tick) that its shocks put into an Aether Jar through a lightning rod on the
+	#jar's top.
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	generator_charge_efficiency = 0.75
+	#FE per tick a Squall Generator runs on when it has no aercloud burning.
+	# Default: 60
+	# Range: 0 ~ 1000000
+	generator_fe_cost = 60
+	#Ticks between a running Squall Generator's shocks.
+	# Default: 20
+	# Range: 1 ~ 1200
+	generator_zap_interval = 20
+	#FE per tick a turning Aerogel Wheel draws, half from each jar.
+	# Default: 24
+	# Range: 0 ~ 1000000
+	wheel_fe_per_tick = 24
+	#Stress units the Aerogel Wheel provides, turning at its fixed 12 RPM. Takes effect
+	#after a restart.
+	# Default: 1024
+	# Range: 1 ~ 1000000
+	wheel_stress = 1024
+
+#Essence Channels (on Highlands islets) and Wellsprings (over the landmarks): endless sources of Æ
+#(FE), gathered by a circle of gemmed capstones into Aether Jars. t is a game tick.
+[essence]
+	#Least FE per tick an Essence Channel gives a full circle, before breathing.
+	# Default: 24
+	# Range: 0 ~ 1000000
+	channel_min_flow = 24
+	#Most FE per tick an Essence Channel gives a full circle, before breathing; most
+	#channels sit near the low end.
+	# Default: 80
+	# Range: 0 ~ 1000000
+	channel_max_flow = 80
+	#Least FE per tick an Essence Wellspring gives a full circle, before breathing.
+	# Default: 80
+	# Range: 0 ~ 1000000
+	wellspring_min_flow = 80
+	#Most FE per tick an Essence Wellspring gives a full circle, before breathing.
+	# Default: 128
+	# Range: 0 ~ 1000000
+	wellspring_max_flow = 128
+	#How far a source's flow swells and ebbs about its own, as a share of it.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	breath = 0.25
+	#Ticks one breath (swell and ebb) takes.
+	# Default: 24000
+	# Range: 20 ~ 10000000
+	breath_ticks = 24000
+	#Chance each 512-block cell holds an Essence Channel, where it has a Highlands islet.
+	#Changes the world's generation.
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	channel_chance = 0.6
+	#Most Aether Jars with a lightning rod on top one source charges at once, nearest
+	#first; 0 for no limit. The jar on the plinth does not count.
+	# Default: 0
+	# Range: 0 ~ 10000
+	max_rod_jars = 0
+	#Ticks between the heart a full Essence Channel circle heals.
+	# Default: 100
+	# Range: 1 ~ 100000
+	channel_regen_ticks = 100
+	#Ticks between the heart a full Essence Wellspring circle heals.
+	# Default: 50
+	# Range: 1 ~ 100000
+	wellspring_regen_ticks = 50
+	#Ticks between each point of durability a full circle mends on held items.
+	# Default: 100
+	# Range: 1 ~ 100000
+	repair_ticks = 100
+	#Ticks a Quintessence Phial's blessing lasts.
+	# Default: 3600
+	# Range: 1 ~ 1000000
+	phial_ticks = 3600
+	#Moved to each world's serverconfig/altered_aether-server.toml, which the server sends to its players.
+	#Kept here only so a value set before the move carries over into a new world's server config.
+	# Default: 256
+	# Range: 16 ~ 4096
+	dowsing_range = 256
+
+#Optional mod integrations. Each only takes effect when that mod is loaded.
+[compat]
+	ars_nouveau = true
+	ars_elemental = true
+	deep_aether = true
+	aether_overworld_ores = true
+	create = true
+	oreganized = true
+	dried_ghast = true
+	snuffles = true
+	mowziesmobs = true
+	integrated_villages = true
+	immersiveengineering = true
+	aether_beyond_parity = true
+	oritech = true
+	sable = true
+	simulated = true
+	ftbchunks = true
+	#Hide Aether: Beyond Parity's ambrosium campfire and make it uncraftable,
+	#in favor of Altered Aether's own. A recipe converts theirs into ours.
+	disable_beyond_parity_campfire = true
+	#Without Deep Aether, swap its blocks for the closest Aether or vanilla block. When
+	#false, decorations that need Deep Aether blocks are left out instead.
+	deep_aether_fallbacks = true
+	#With Ars Nouveau loaded, keep archwood in the Aether: no archwood trees in the
+	#overworld, and none of Ars Nouveau's or Ars Elemental's archwood forests. Trees take effect on the
+	#next world load, forests after a restart; only newly generated chunks change.
+	disable_overworld_archwood = true
+	#With Deep Aether loaded, cockatrices are rarer across the Aether and more common in
+	#yagroot swamps. Set true to leave their spawn density as the mods have it. Takes effect on the
+	#next world load.
+	disable_cockatrice_rebalance = false
+
+#Fixes for problems in Minecraft itself.
+[fixes]
+	#Work round a Minecraft 1.21.1 hang where chunks stop loading after a long teleport or a
+	#change of dimension until you relog: a chunk waiting to unload on unfinished generation is retried
+	#once a tick instead of in a loop that starves that generation.
+	defer_stuck_unloads = true

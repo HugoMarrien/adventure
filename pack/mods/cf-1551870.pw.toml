@@ -1,0 +1,8 @@
+name = "Fangs 'n Claws"
+filename = "fangs_n_claws-1.2.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f383e2c0b72f9ab08c99c2debc42e00700d283313028179b1657936e252ba49f"
+url = "https://cdn.modrinth.com/data/gJRzG1va/versions/bw986yra/fangs_n_claws-1.2.6.jar"

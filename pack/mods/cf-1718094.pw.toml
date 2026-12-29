@@ -1,0 +1,8 @@
+name = "Ice and Fire Community Delight"
+filename = "iceandfirecommunitydelight-neoforge-0.2.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5de972819a2908d1849778fecee7cfe48b6ae0327254869afb4ca111af44ed30"
+url = "https://cdn.modrinth.com/data/o7TPcHgR/versions/RoCpQZHK/iceandfirecommunitydelight-neoforge-0.2.6.jar"

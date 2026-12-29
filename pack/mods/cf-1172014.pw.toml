@@ -1,0 +1,8 @@
+name = "Simply Traps"
+filename = "simply_traps-1.9-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b353837acd66961d18ea4e1fcf456207486e48c91954d36080eb6494451765b9"
+url = "https://cdn.modrinth.com/data/5ukyHy1P/versions/gPmsYVjQ/simply_traps-1.9-neoforge-1.21.1.jar"

@@ -1,0 +1,48 @@
+{
+ "values": [
+  {
+   "id": "deeperdarker:blooming_caverns",
+   "required": false
+  },
+  {
+   "id": "deeperdarker:deeplands",
+   "required": false
+  },
+  {
+   "id": "deeperdarker:echoing_forest",
+   "required": false
+  },
+  {
+   "id": "deeperdarker:overcast_columns",
+   "required": false
+  },
+  {
+   "id": "faerithia:dawnspire_terrace",
+   "required": false
+  },
+  {
+   "id": "faerithia:halcyon_fields",
+   "required": false
+  },
+  {
+   "id": "faerithia:seraph_grove",
+   "required": false
+  },
+  {
+   "id": "faerithia:tempest_shelf",
+   "required": false
+  },
+  {
+   "id": "minecraft:the_end",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:eldritch",
+   "required": false
+  },
+  {
+   "id": "twilightforest:final_plateau",
+   "required": false
+  }
+ ]
+}

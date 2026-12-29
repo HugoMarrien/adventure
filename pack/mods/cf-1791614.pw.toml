@@ -1,0 +1,12 @@
+name = "UNI-APO-SPAWNS"
+filename = "UniversalApothicSpawns-0.3.0-beta.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "15dd14a91f2553cefb86af0a051ce6fae89c59d6a927aeea8d3cf9585c2025b9"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9509265
+project-id = 1791614

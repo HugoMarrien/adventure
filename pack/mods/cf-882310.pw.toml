@@ -1,0 +1,8 @@
+name = "JadeColonies"
+filename = "jadecolonies-1.21.1-1.6.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9af95a28af99711d331f83002a72a81a16df574aa9a9552f324f3138c07768b5"
+url = "https://edge.forgecdn.net/files/8879/119/jadecolonies-1.21.1-1.6.1.jar"

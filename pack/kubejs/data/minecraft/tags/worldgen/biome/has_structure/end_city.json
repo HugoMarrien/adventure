@@ -1,0 +1,24 @@
+{
+ "values": [
+  {
+   "id": "betterend:blossoming_spires",
+   "required": false
+  },
+  {
+   "id": "betterend:crystal_mountains",
+   "required": false
+  },
+  {
+   "id": "betterend:flower_islets",
+   "required": false
+  },
+  {
+   "id": "betterend:painted_mountains",
+   "required": false
+  },
+  {
+   "id": "betterend:sulphur_springs",
+   "required": false
+  }
+ ]
+}

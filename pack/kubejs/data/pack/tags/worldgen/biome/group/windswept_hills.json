@@ -1,0 +1,32 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:crag",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:highland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:jade_cliffs",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:dacite_ridges",
+   "required": false
+  },
+  {
+   "id": "minecraft:windswept_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:windswept_gravelly_hills",
+   "required": false
+  },
+  {
+   "id": "minecraft:windswept_hills",
+   "required": false
+  }
+ ]
+}

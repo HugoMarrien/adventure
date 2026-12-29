@@ -1,0 +1,15 @@
+{
+    "schema_version":  1,
+    "id":  "pack_cabinets",
+    "name":  "Cabinets",
+    "enabled":  true,
+    "priority":  -12,
+    "icon":  "minecraft:barrel",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_ends_with":  "_cabinet"
+                               }
+                           ]
+               }
+}

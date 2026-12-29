@@ -1,0 +1,8 @@
+name = "Ars Conflux"
+filename = "ars-conflux-0.1.59-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "392b11d31e1f1022a58d08d9777f25ec866185625298ab7764803d6d6c7ba919"
+url = "https://edge.forgecdn.net/files/10212/440/ars-conflux-0.1.59-mc1.21.1-neoforge.jar"

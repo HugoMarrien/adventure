@@ -1,0 +1,8 @@
+name = "Legendary & Nouveau"
+filename = "legendary-nouveau-0.1.0-dev.17-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "2ad695f98b8aa740b3dd125a9ccfa74b36725ef850143a2543ae208a00155dbf"
+url = "https://edge.forgecdn.net/files/10269/446/legendary-nouveau-0.1.0-dev.17-mc1.21.1-neoforge.jar"

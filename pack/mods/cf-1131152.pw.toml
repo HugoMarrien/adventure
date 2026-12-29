@@ -1,0 +1,8 @@
+name = "Farmer's Cutting: Twilight Forest"
+filename = "farmers-cutting-twilight-forest-1.21.1-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "8d2867ecae0c6fb77f4dcf41537c3d987eb60098ead774a07d48b558de83fcd3"
+url = "https://cdn.modrinth.com/data/DiojkUaV/versions/iPd8b6KU/farmers-cutting-twilight-forest-1.21.1-1.0.jar"

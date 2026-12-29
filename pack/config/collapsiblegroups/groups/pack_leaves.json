@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_leaves",
+    "name":  "Leaves",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:oak_leaves",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:leaves"
+                               },
+                               {
+                                   "item_path_ends_with":  "_leaves"
+                               }
+                           ]
+               }
+}

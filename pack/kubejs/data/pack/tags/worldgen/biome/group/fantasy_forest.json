@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "faerithia:glimmercap_hollow",
+   "required": false
+  },
+  {
+   "id": "faerithia:whispering_glade",
+   "required": false
+  }
+ ]
+}

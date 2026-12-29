@@ -1,0 +1,8 @@
+name = "Croptopia Delight"
+filename = "croptopiadelight-2.0.0-1.21-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "3bd9f2f5cd7ba854038df591ec87ee063978be22ec6621f613060b70d00c2a2f"
+url = "https://cdn.modrinth.com/data/z2Ihxkgp/versions/mb8fphYz/croptopiadelight-2.0.0-1.21-1.21.1-neoforge.jar"

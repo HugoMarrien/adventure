@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "twilightforest:final_plateau",
+   "required": false
+  },
+  {
+   "id": "twilightforest:highlands",
+   "required": false
+  },
+  {
+   "id": "twilightforest:thornlands",
+   "required": false
+  }
+ ]
+}

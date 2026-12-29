@@ -1,0 +1,8 @@
+name = "Immersive Optimization"
+filename = "immersive_optimization-neoforge-1.21.1-0.3.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ab100b8f8e99e6d17a7a8c37b207fa5060402a65e83cfc8ffd3b18dae49cfe99"
+url = "https://cdn.modrinth.com/data/vNZgQmjg/versions/dBScoZKj/immersive_optimization-neoforge-1.21.1-0.3.1.jar"

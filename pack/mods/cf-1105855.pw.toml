@@ -1,0 +1,8 @@
+name = "Knight Lib"
+filename = "knightlib-neoforge-1.21.1-2.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ba313fb53757af2cde5d977db68a235e73b6e0e3d660174859be05d83d2e26a1"
+url = "https://cdn.modrinth.com/data/hAnl9nbm/versions/xeWvVUMC/knightlib-neoforge-1.21.1-2.1.1.jar"

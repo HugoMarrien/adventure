@@ -1,0 +1,12 @@
+name = "Mo' Creatures Delight"
+filename = "mocdelight-1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f3b50fffbbcbdfb9aa3e6ad2313e7498bb8e0dc6c7c68893cce555c60b61e343"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8772435
+project-id = 1674084

@@ -1,0 +1,8 @@
+name = "Ars EMI Additions"
+filename = "arsemi-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a9c9dd5d478e787a55a24e6d351c6f06091594adfcd3ccfe2d2aac80c66c9981"
+url = "https://edge.forgecdn.net/files/10137/159/arsemi-1.21.1-1.0.0.jar"

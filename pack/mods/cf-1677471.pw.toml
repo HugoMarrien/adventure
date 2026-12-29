@@ -1,0 +1,8 @@
+name = "Create Stylepack for Minecolonies"
+filename = "createbridge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5f2d3d2a63c15b4be7ac52dc8677a4b271f9c440552453eeff63d91ef49454d9"
+url = "https://edge.forgecdn.net/files/8873/913/createbridge.jar"

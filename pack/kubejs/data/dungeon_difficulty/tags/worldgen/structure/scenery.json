@@ -1,0 +1,972 @@
+{
+ "values": [
+  {
+   "id": "aether:large_aercloud",
+   "required": false
+  },
+  {
+   "id": "alexscaves:acid_pit",
+   "required": false
+  },
+  {
+   "id": "alexscaves:cake_cave",
+   "required": false
+  },
+  {
+   "id": "alexscaves:dino_bowl",
+   "required": false
+  },
+  {
+   "id": "alexscaves:donut_arch",
+   "required": false
+  },
+  {
+   "id": "alexscaves:ferrocave",
+   "required": false
+  },
+  {
+   "id": "alexscaves:forlorn_bridge",
+   "required": false
+  },
+  {
+   "id": "alexscaves:forlorn_canyon",
+   "required": false
+  },
+  {
+   "id": "alexscaves:ocean_trench",
+   "required": false
+  },
+  {
+   "id": "alexscaves:soda_bottle",
+   "required": false
+  },
+  {
+   "id": "alexscaves:underground_cabin",
+   "required": false
+  },
+  {
+   "id": "alexscaves:volcano",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:lone_priest",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:mayan_temple4",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:rengoku_house",
+   "required": false
+  },
+  {
+   "id": "ancientstructures:roman_temple",
+   "required": false
+  },
+  {
+   "id": "apotheosis:tower_leaf",
+   "required": false
+  },
+  {
+   "id": "apotheosis:tower_main",
+   "required": false
+  },
+  {
+   "id": "apotheosis:tower_sand",
+   "required": false
+  },
+  {
+   "id": "apotheosis:tower_spruce",
+   "required": false
+  },
+  {
+   "id": "aquamirae:shipwreck",
+   "required": false
+  },
+  {
+   "id": "aquamirae:surface/arch",
+   "required": false
+  },
+  {
+   "id": "aquamirae:surface/spiral",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:starbuncle_shrine",
+   "required": false
+  },
+  {
+   "id": "ars_zero:entrance",
+   "required": false
+  },
+  {
+   "id": "betterend:blossoming_spires_house",
+   "required": false
+  },
+  {
+   "id": "betterend:blossoming_spires_ruins",
+   "required": false
+  },
+  {
+   "id": "betterend:chorus_forest_fallen_tree",
+   "required": false
+  },
+  {
+   "id": "betterend:chorus_forest_ruins",
+   "required": false
+  },
+  {
+   "id": "betterend:chorus_forest_stump",
+   "required": false
+  },
+  {
+   "id": "betterend:crashed_ship",
+   "required": false
+  },
+  {
+   "id": "betterend:end_bridge",
+   "required": false
+  },
+  {
+   "id": "betterend:end_lake",
+   "required": false
+  },
+  {
+   "id": "betterend:end_lake_normal",
+   "required": false
+  },
+  {
+   "id": "betterend:end_lake_rare",
+   "required": false
+  },
+  {
+   "id": "betterend:end_village",
+   "required": false
+  },
+  {
+   "id": "betterend:eternal_portal",
+   "required": false
+  },
+  {
+   "id": "betterend:foggy_mushroomland_fallen_tree",
+   "required": false
+  },
+  {
+   "id": "betterend:foggy_mushroomland_library",
+   "required": false
+  },
+  {
+   "id": "betterend:foggy_mushroomland_ruins",
+   "required": false
+  },
+  {
+   "id": "betterend:foggy_mushroomland_stump",
+   "required": false
+  },
+  {
+   "id": "betterend:foggy_mushroomland_tree_house",
+   "required": false
+  },
+  {
+   "id": "betterend:giant_ice_star",
+   "required": false
+  },
+  {
+   "id": "betterend:giant_mossy_glowshroom",
+   "required": false
+  },
+  {
+   "id": "betterend:lantern_woods_cabin",
+   "required": false
+  },
+  {
+   "id": "betterend:lantern_woods_light_1",
+   "required": false
+  },
+  {
+   "id": "betterend:lantern_woods_log",
+   "required": false
+  },
+  {
+   "id": "betterend:lantern_woods_ruins",
+   "required": false
+  },
+  {
+   "id": "betterend:lantern_woods_stump",
+   "required": false
+  },
+  {
+   "id": "betterend:megalake",
+   "required": false
+  },
+  {
+   "id": "betterend:megalake_small",
+   "required": false
+  },
+  {
+   "id": "betterend:mountain",
+   "required": false
+  },
+  {
+   "id": "betterend:painted_mountain",
+   "required": false
+  },
+  {
+   "id": "betterend:shadow_forest_fallen_log",
+   "required": false
+  },
+  {
+   "id": "betterend:shadow_forest_ruins",
+   "required": false
+  },
+  {
+   "id": "betterend:shadow_forest_small_mansion",
+   "required": false
+  },
+  {
+   "id": "betterend:shadow_forest_stump",
+   "required": false
+  },
+  {
+   "id": "betterend:small_island",
+   "required": false
+  },
+  {
+   "id": "betterend:sulphuric_cave",
+   "required": false
+  },
+  {
+   "id": "betterend:umbrella_jungle_house_1",
+   "required": false
+  },
+  {
+   "id": "betterend:umbrella_jungle_house_2",
+   "required": false
+  },
+  {
+   "id": "betterend:umbrella_jungle_jellyshroom_cluster",
+   "required": false
+  },
+  {
+   "id": "betterend:umbrella_jungle_ruins",
+   "required": false
+  },
+  {
+   "id": "betternether:altars",
+   "required": false
+  },
+  {
+   "id": "betternether:gardens",
+   "required": false
+  },
+  {
+   "id": "betternether:ghast_hive",
+   "required": false
+  },
+  {
+   "id": "betternether:mega_lava_lake",
+   "required": false
+  },
+  {
+   "id": "betternether:pillars",
+   "required": false
+  },
+  {
+   "id": "betternether:portals",
+   "required": false
+  },
+  {
+   "id": "betternether:pyramid",
+   "required": false
+  },
+  {
+   "id": "betternether:respawn_points",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:abandoned_prairie_house",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:dripstone_arch",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:ironwood_gour_plateau",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:large_cold_lake",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:lush_arch",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:red_rock_arch",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:rugged_fossil",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:sharpened_rock",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_2003wise",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_2_dling",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_d_4rk_devil_x",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_darktitan",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_derivas",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_euthymia",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_feral",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_fubuki_banzai",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_memesus",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_mike_and_rory",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_nino_4416",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_orion",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_petasi",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_plug",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_rotborne",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_somfunambulist",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_tem_187",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:grave_the_gentleman_frog",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:gravecarrionexe",
+   "required": false
+  },
+  {
+   "id": "chinese:chinese_temple",
+   "required": false
+  },
+  {
+   "id": "create_thaumaturgy:engineers_workshop_greatwood",
+   "required": false
+  },
+  {
+   "id": "create_thaumaturgy:engineers_workshop_oak",
+   "required": false
+  },
+  {
+   "id": "create_thaumaturgy:engineers_workshop_sandstone",
+   "required": false
+  },
+  {
+   "id": "create_thaumaturgy:engineers_workshop_spruce",
+   "required": false
+  },
+  {
+   "id": "create_thaumaturgy:silent_engine",
+   "required": false
+  },
+  {
+   "id": "createendergateway:abandoned_station_end",
+   "required": false
+  },
+  {
+   "id": "createendergateway:abandoned_station_overworld",
+   "required": false
+  },
+  {
+   "id": "deep_aether:altar_camp",
+   "required": false
+  },
+  {
+   "id": "deep_aether:campfire",
+   "required": false
+  },
+  {
+   "id": "deep_aether:combiner_corridor",
+   "required": false
+  },
+  {
+   "id": "ec_ad:amber_fossil",
+   "required": false
+  },
+  {
+   "id": "ec_ad:big_crater",
+   "required": false
+  },
+  {
+   "id": "ec_ad:coralosaur_nest",
+   "required": false
+  },
+  {
+   "id": "ec_ad:crater",
+   "required": false
+  },
+  {
+   "id": "ec_ad:lushsaur",
+   "required": false
+  },
+  {
+   "id": "ec_ad:therimoss",
+   "required": false
+  },
+  {
+   "id": "ecologics:desert_ruin",
+   "required": false
+  },
+  {
+   "id": "edo_japan:buddhist_temple",
+   "required": false
+  },
+  {
+   "id": "edo_japan:grand_buddha",
+   "required": false
+  },
+  {
+   "id": "edo_japan:lg_shrine",
+   "required": false
+  },
+  {
+   "id": "edo_japan:m_shrine1",
+   "required": false
+  },
+  {
+   "id": "edo_japan:mini_castle",
+   "required": false
+  },
+  {
+   "id": "edo_japan:sm_shrine1",
+   "required": false
+  },
+  {
+   "id": "edo_japan:sm_shrine2",
+   "required": false
+  },
+  {
+   "id": "edo_japan:sm_shrine3",
+   "required": false
+  },
+  {
+   "id": "edo_japan:sm_shrine4",
+   "required": false
+  },
+  {
+   "id": "edo_japan:sm_shrine5",
+   "required": false
+  },
+  {
+   "id": "edo_japan:statue_buddha",
+   "required": false
+  },
+  {
+   "id": "edo_japan:statue_frog",
+   "required": false
+  },
+  {
+   "id": "edo_japan:statue_illager",
+   "required": false
+  },
+  {
+   "id": "edo_japan:statue_kitsune",
+   "required": false
+  },
+  {
+   "id": "edo_japan:statue_tanuki",
+   "required": false
+  },
+  {
+   "id": "edo_japan:statue_villager",
+   "required": false
+  },
+  {
+   "id": "edo_japan:torri_shrine1",
+   "required": false
+  },
+  {
+   "id": "edo_japan:torri_shrine2",
+   "required": false
+  },
+  {
+   "id": "endersdelight:end_house",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:portal_ruins_cold",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:portal_ruins_common",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:portal_ruins_desert",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:portal_ruins_forest",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:portal_ruins_jungle",
+   "required": false
+  },
+  {
+   "id": "explore_ruins_aether:holy_shrine",
+   "required": false
+  },
+  {
+   "id": "explore_ruins_aether:holystone_circle",
+   "required": false
+  },
+  {
+   "id": "explore_ruins_aether:moa_nest",
+   "required": false
+  },
+  {
+   "id": "explore_ruins_aether:sky_lake",
+   "required": false
+  },
+  {
+   "id": "faerithia:bone_bridge",
+   "required": false
+  },
+  {
+   "id": "faerithia:celestial_gate",
+   "required": false
+  },
+  {
+   "id": "faerithia:cloud_shrine",
+   "required": false
+  },
+  {
+   "id": "faerithia:crystal_obelisk",
+   "required": false
+  },
+  {
+   "id": "faerithia:elven_ruins",
+   "required": false
+  },
+  {
+   "id": "faerithia:ember_beacon",
+   "required": false
+  },
+  {
+   "id": "faerithia:ember_garden",
+   "required": false
+  },
+  {
+   "id": "faerithia:ember_shrine",
+   "required": false
+  },
+  {
+   "id": "faerithia:fae_ring",
+   "required": false
+  },
+  {
+   "id": "faerithia:frozen_shrine",
+   "required": false
+  },
+  {
+   "id": "faerithia:glow_grotto",
+   "required": false
+  },
+  {
+   "id": "faerithia:lava_mill",
+   "required": false
+  },
+  {
+   "id": "faerithia:obsidian_obelisk",
+   "required": false
+  },
+  {
+   "id": "faerithia:rift_shrine",
+   "required": false
+  },
+  {
+   "id": "faerithia:sky_chapel",
+   "required": false
+  },
+  {
+   "id": "faerithia:soul_well",
+   "required": false
+  },
+  {
+   "id": "faerithia:star_crater",
+   "required": false
+  },
+  {
+   "id": "faerithia:tyrant_statue",
+   "required": false
+  },
+  {
+   "id": "faerithia:waygate_shrine",
+   "required": false
+  },
+  {
+   "id": "faerithia:wishing_well",
+   "required": false
+  },
+  {
+   "id": "faerithia:witch_hut",
+   "required": false
+  },
+  {
+   "id": "gardentrails:rotten_tree",
+   "required": false
+  },
+  {
+   "id": "gardentrails:rotten_tree_1",
+   "required": false
+  },
+  {
+   "id": "gardentrails:rotten_tree_2",
+   "required": false
+  },
+  {
+   "id": "hedges_bestiary:dawn_dove_nest",
+   "required": false
+  },
+  {
+   "id": "hedges_bestiary:zappet_roost",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:desert_obelisk",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:jungle_obelisk",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:sea_obelisk",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:stone_spire",
+   "required": false
+  },
+  {
+   "id": "hollowmarch:traveler_obelisk",
+   "required": false
+  },
+  {
+   "id": "iceandfire:pixie_village",
+   "required": false
+  },
+  {
+   "id": "laputa:observatory",
+   "required": false
+  },
+  {
+   "id": "laputa:old_aerium_generator",
+   "required": false
+  },
+  {
+   "id": "laputa:old_monolith",
+   "required": false
+  },
+  {
+   "id": "laputa:old_research_5",
+   "required": false
+  },
+  {
+   "id": "laputa:staircase_to_heaven",
+   "required": false
+  },
+  {
+   "id": "laputa:staircase_to_heaven_desert",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_bamboo_jungle",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_birch_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_cherry_grove",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_dappled_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_flower_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_meadow",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_old_growth_birch_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_old_growth_pine_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_old_growth_spruce_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_pale_garden",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_savanna",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_snowy_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_sparse_jungle",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_swamp",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_windswept_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:abandoned_camp_wooded_badlands",
+   "required": false
+  },
+  {
+   "id": "minecraft:buried_treasure",
+   "required": false
+  },
+  {
+   "id": "minecraft:igloo",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_fossil",
+   "required": false
+  },
+  {
+   "id": "minecraft:ruined_portal",
+   "required": false
+  },
+  {
+   "id": "minecraft:ruined_portal_desert",
+   "required": false
+  },
+  {
+   "id": "minecraft:ruined_portal_jungle",
+   "required": false
+  },
+  {
+   "id": "minecraft:ruined_portal_mountain",
+   "required": false
+  },
+  {
+   "id": "minecraft:ruined_portal_nether",
+   "required": false
+  },
+  {
+   "id": "minecraft:ruined_portal_ocean",
+   "required": false
+  },
+  {
+   "id": "minecraft:ruined_portal_swamp",
+   "required": false
+  },
+  {
+   "id": "minecraft:shipwreck",
+   "required": false
+  },
+  {
+   "id": "minecraft:shipwreck_beached",
+   "required": false
+  },
+  {
+   "id": "minecraft:trail_ruins",
+   "required": false
+  },
+  {
+   "id": "supplementaries:road_sign",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:eldritch_obelisk",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:ancient_hoops",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:candle_parkour",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:cannon_range",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:cherry_veteran_tree",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:goliath_honey_fountain",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:hanging_garden",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:honey_fountain",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:ice_monolith",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:overgrown_flower",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:pollinated_stream",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:stinger_spear_shrine",
+   "required": false
+  },
+  {
+   "id": "twilightforest:fallen_trunk",
+   "required": false
+  },
+  {
+   "id": "twilightforest:hollow_tree",
+   "required": false
+  },
+  {
+   "id": "twilightforest:mushroom_tower",
+   "required": false
+  },
+  {
+   "id": "twilightforest:quest_grove",
+   "required": false
+  },
+  {
+   "id": "twilightforest:swamp_hollow_tree",
+   "required": false
+  },
+  {
+   "id": "underwater_village:cold_big_gate",
+   "required": false
+  },
+  {
+   "id": "underwater_village:cold_broken_house",
+   "required": false
+  },
+  {
+   "id": "underwater_village:cold_fountain",
+   "required": false
+  },
+  {
+   "id": "underwater_village:cold_gate",
+   "required": false
+  },
+  {
+   "id": "underwater_village:shrine",
+   "required": false
+  },
+  {
+   "id": "underwater_village:small_gate",
+   "required": false
+  },
+  {
+   "id": "underwater_village:tower",
+   "required": false
+  },
+  {
+   "id": "underwater_village:warm_big_gate",
+   "required": false
+  },
+  {
+   "id": "underwater_village:warm_broken_house",
+   "required": false
+  },
+  {
+   "id": "underwater_village:warm_fountain",
+   "required": false
+  },
+  {
+   "id": "underwater_village:warm_gate",
+   "required": false
+  }
+ ]
+}

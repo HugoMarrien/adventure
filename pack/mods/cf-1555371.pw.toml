@@ -1,0 +1,12 @@
+name = "Epic Fight × Twilight Forest"
+filename = "TwilightForestEFCompat-1.1.9.Fix.1.R.1-1.21.1-Neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b5a5bfc94c33898255a631625dd5d8d1d21685d7bb9b911098638a5d78a811e7"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10398606
+project-id = 1555371

@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_flowers",
+    "name":  "Flowers",
+    "enabled":  true,
+    "priority":  -12,
+    "icon":  "minecraft:poppy",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:flowers"
+                               }
+                           ]
+               }
+}

@@ -1,0 +1,8 @@
+name = "More Monsters & Animals"
+filename = "moremonstersanimals-1.21.1-neoforge-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "51401400cc9d0f35499c01212baec7e0d0dc8995906383969047481651e78d1c"
+url = "https://edge.forgecdn.net/files/10640/101/moremonstersanimals-1.21.1-neoforge-1.0.0.jar"

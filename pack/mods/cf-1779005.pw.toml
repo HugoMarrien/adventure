@@ -1,0 +1,8 @@
+name = "Forsaken Bosses"
+filename = "ForsakenBosses-1.4.1-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f6f69260b45bb4992f72013a7c24dc6cad0640ea29ed56356b93d7e282b0420e"
+url = "https://edge.forgecdn.net/files/10014/675/ForsakenBosses-1.4.1-mc1.21.1-neoforge.jar"

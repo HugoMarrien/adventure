@@ -1,0 +1,8 @@
+name = "Create: Mob Spawners"
+filename = "create_mob_spawners-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f85f11f4b183d45b30ead9883e7a83730aa4a2ab1179551c063f75e346d40ba7"
+url = "https://cdn.modrinth.com/data/bklciXlt/versions/WxOTJbZI/create_mob_spawners-1.1.0.jar"

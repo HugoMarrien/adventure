@@ -1,0 +1,8 @@
+name = "Brew n' Bolts"
+filename = "brewnbolts-0.1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c50cecd824813aa7709837decb2f713419064ba7d73612ded30174c4357d7f74"
+url = "https://edge.forgecdn.net/files/9680/709/brewnbolts-0.1.3.jar"

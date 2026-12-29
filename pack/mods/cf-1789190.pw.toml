@@ -1,0 +1,8 @@
+name = "Let it Walk! Walker Pistons!"
+filename = "walker-pistons-0.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "0464cda2a3fa9b30787185082e0cb6e45b8a5d77eea30b39542d1841da5c7cf8"
+url = "https://edge.forgecdn.net/files/10521/267/walker-pistons-0.2.3.jar"

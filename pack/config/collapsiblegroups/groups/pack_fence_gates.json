@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_fence_gates",
+    "name":  "Fence Gates",
+    "enabled":  true,
+    "priority":  -9,
+    "icon":  "minecraft:oak_fence_gate",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:fence_gates"
+                               },
+                               {
+                                   "item_path_ends_with":  "_fence_gate"
+                               }
+                           ]
+               }
+}

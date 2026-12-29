@@ -1,0 +1,8 @@
+name = "Minecolonies x Curios"
+filename = "minecolonies_curios_goggles-1.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "39665544a20db87f13d6f5dd6499ce0cc3465740afa4dc18bcfbfdda9995ae13"
+url = "https://edge.forgecdn.net/files/9281/151/minecolonies_curios_goggles-1.4.0.jar"

@@ -1,0 +1,12 @@
+name = "Whaling (Alex's Mobs)"
+filename = "whaling-2.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "18859cdeef48414dc56812e8dbba9a9cd5401e4cbb2acd4b491c422889007103"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8385615
+project-id = 1491380

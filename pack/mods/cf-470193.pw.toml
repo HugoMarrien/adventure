@@ -1,0 +1,8 @@
+name = "Connectivity"
+filename = "connectivity-1.21.1-7.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d2f7cecb93199139c4ff783161c4b9ec106589f72bb3febe85349178e7547cf3"
+url = "https://edge.forgecdn.net/files/9008/904/connectivity-1.21.1-7.7.jar"

@@ -1,0 +1,8 @@
+name = "Create Deco"
+filename = "createdeco-2.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7d9f14fda2bd13d26f0c05a50edf0f4d4596f00a2b7222700723838fdafda9f1"
+url = "https://cdn.modrinth.com/data/sMvUb4Rb/versions/gpYsjYWc/createdeco-2.2.0.jar"

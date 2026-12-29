@@ -1,0 +1,8 @@
+name = "Celestial Enchantments"
+filename = "celestial_enchantments-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "605f36b325365a2eaf1595a57dcc2e3e9e1c8df82372fe54ed1e2f648605338e"
+url = "https://edge.forgecdn.net/files/9810/334/celestial_enchantments-2.0.0.jar"

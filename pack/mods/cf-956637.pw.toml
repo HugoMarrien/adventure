@@ -1,0 +1,8 @@
+name = "Apotheotic Creation"
+filename = "apotheoticcreation-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "267cfdb90984dd27682f3abd7e8bd144994d5b602dc6849036ea988591243a41"
+url = "https://cdn.modrinth.com/data/RmI01fbW/versions/kPimGExn/apotheoticcreation-2.0.0.jar"

@@ -1,0 +1,8 @@
+name = "Komikan's Pantry"
+filename = "komikans_pantry-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "adf36b7446a5689c6af7367b77a4d33097ff82a1bb168d262291d0a1f7490737"
+url = "https://edge.forgecdn.net/files/9864/744/komikans_pantry-neoforge-1.21.1-1.0.0.jar"

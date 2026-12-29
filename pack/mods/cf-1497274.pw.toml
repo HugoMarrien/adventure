@@ -1,0 +1,8 @@
+name = "SL Library"
+filename = "SL-Library-PRE-2.0-1.21.1-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b77428f3487b12b5e57cacb78a4b5e417f3a28c2efab51194151c170f93499e2"
+url = "https://edge.forgecdn.net/files/9380/292/SL-Library-PRE-2.0-1.21.1-NeoForge.jar"

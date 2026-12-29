@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_wood_chests",
+    "name":  "Chests",
+    "enabled":  true,
+    "priority":  -11,
+    "icon":  "minecraft:chest",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_ends_with":  "_chest"
+                               },
+                               {
+                                   "type":  "item",
+                                   "id":  "minecraft:chest"
+                               }
+                           ]
+               }
+}

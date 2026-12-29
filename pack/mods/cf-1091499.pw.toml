@@ -1,0 +1,8 @@
+name = "Battle Arts - API"
+filename = "battle_arts_api-21.17.7-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f02b4521525fe60b8e9ebb1a0f3e4b559448925282441c37805d2ae86d696749"
+url = "https://cdn.modrinth.com/data/7baP43pD/versions/9DEQNPN2/battle_arts_api-21.17.7-mc1.21.1-neoforge.jar"

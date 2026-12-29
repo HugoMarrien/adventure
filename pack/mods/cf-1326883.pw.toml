@@ -1,0 +1,8 @@
+name = "Minecolonies Questline"
+filename = "minecolonies-questline-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5b976f6cb024198cffa66168a0329c4d26a3e5798d50c1797a38552d2eef6e64"
+url = "https://edge.forgecdn.net/files/6958/285/minecolonies-questline-1.21.1-1.1.0.jar"

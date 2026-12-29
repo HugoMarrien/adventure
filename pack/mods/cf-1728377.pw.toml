@@ -1,0 +1,8 @@
+name = "Colony Patches - Compatibility Fixes for MineColonies"
+filename = "colony_patches-1.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "fe0786cd34f6c2b611b96c41d95be16c373ef8ef95338a21eb3cb1a84e3d774e"
+url = "https://edge.forgecdn.net/files/10409/622/colony_patches-1.4.0.jar"

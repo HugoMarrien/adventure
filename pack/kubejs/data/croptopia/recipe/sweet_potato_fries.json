@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "croptopia:olive_oil"
+    },
+    {
+      "item": "expandeddelight:salt"
+    },
+    {
+      "item": "expandeddelight:sweet_potato"
+    }
+  ],
+  "result": {
+    "id": "croptopia:sweet_potato_fries",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+name = "Colonies at War - Walls and Warfare for MineColonies"
+filename = "colonies_at_war-0.4.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e9bf0faf9661604fddfa4405f42f0320987675f3dc76d30789934d1998aca49f"
+url = "https://edge.forgecdn.net/files/10396/157/colonies_at_war-0.4.5.jar"

@@ -1,0 +1,102 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/warm_ocean",
+ "spawners": [
+  {
+   "type": "aquaculture:atlantic_halibut",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "aquaculture:atlantic_herring",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 6
+  },
+  {
+   "type": "minecraft:cod",
+   "weight": 11,
+   "minCount": 3,
+   "maxCount": 6
+  },
+  {
+   "type": "minecraft:nautilus",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "alexsmobs:flying_fish",
+   "weight": 8,
+   "minCount": 3,
+   "maxCount": 6
+  },
+  {
+   "type": "moremonstersanimals:shark",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "naturalist:whale_shark",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "naturalist:great_white_shark",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "alexsmobs:cachalot_whale",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "hedges_bestiary:spotted_striker",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "hedges_bestiary:zippermouth",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "ars_fauna:seabuncle",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "ars_fauna:seasprig",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "ars_fauna:shellbuncle",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "minecraft:pufferfish",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "hedges_bestiary:gild_glider",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

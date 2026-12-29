@@ -1,0 +1,8 @@
+name = "Cerulean"
+filename = "cerulean-2.0.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "0ce30b402546ef2d14e8c40ea9dd8194dbfca070d4b9a76dc245fe4ae1c437f1"
+url = "https://cdn.modrinth.com/data/dv57xmf9/versions/Ovz073HV/cerulean-2.0.0%2B1.21.1-neoforge.jar"

@@ -1,0 +1,8 @@
+name = "Combat Evolution"
+filename = "CombatEvolution-2.3.8-NeoForge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "2ead4bb2ce522bc8427d58676d873b5b694601488f5fc8848b0a4d6bf0b9617c"
+url = "https://edge.forgecdn.net/files/10081/971/CombatEvolution-2.3.8-NeoForge-1.21.1.jar"

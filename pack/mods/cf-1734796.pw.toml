@@ -1,0 +1,8 @@
+name = "Faerithia"
+filename = "faerithia-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "bb28e8eb56370dfc520267f0873b58ea945129fbf45ac24125618302ea989fdd"
+url = "https://cdn.modrinth.com/data/vUWkbFpr/versions/oUb99LeN/faerithia-1.0.0.jar"

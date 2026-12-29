@@ -1,0 +1,8 @@
+name = "Create: Better Create"
+filename = "better_create-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a55736c319e35a429e23ee4d37c7826473f1b029118bfeffaf8f9337393d64dd"
+url = "https://edge.forgecdn.net/files/6289/346/better_create-1.0.0-neoforge-1.21.1.jar"

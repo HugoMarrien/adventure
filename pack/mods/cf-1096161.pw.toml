@@ -1,0 +1,8 @@
+name = "Ars Technica"
+filename = "ars_technica-1.21.1-2.7.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "64b70f39f8c8ca38262c69e2b84a6494a8a11c8ef7e570d8136b1818d5d3159d"
+url = "https://edge.forgecdn.net/files/7642/730/ars_technica-1.21.1-2.7.6.jar"

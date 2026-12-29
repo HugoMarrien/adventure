@@ -1,0 +1,8 @@
+name = "Stylecolonies"
+filename = "stylecolonies-1.15.68-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c5a6075394a7e83b26f843e266f17762272b640ba5e7cff0f0d1860f058e3b62"
+url = "https://edge.forgecdn.net/files/9447/179/stylecolonies-1.15.68-1.21.1.jar"

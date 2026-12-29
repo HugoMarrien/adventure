@@ -1,0 +1,18 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/infernum_waste",
+ "spawners": [
+  {
+   "type": "faerithia:magma_brute",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "faerithia:soot_imp",
+   "weight": 40,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

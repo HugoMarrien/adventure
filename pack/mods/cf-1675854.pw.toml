@@ -1,0 +1,8 @@
+name = "Apotheosis Arrow Compatibility"
+filename = "apotheosisarrowcompat.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "4a8581920c8ccd8e08cb3e6600dc0bf3bf1d71ea6948e42a78cd2f2d29a07347"
+url = "https://cdn.modrinth.com/data/no8YLgL5/versions/WxQxc1bI/apotheosisarrowcompat.jar"

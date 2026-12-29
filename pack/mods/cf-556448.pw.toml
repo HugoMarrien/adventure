@@ -1,0 +1,8 @@
+name = "Alex's Delight"
+filename = "alexsdelight-1.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c2aba998af8e9bf910cb0bc3e43b46e9d8fbdbe77ef731491cee2c23483052db"
+url = "https://edge.forgecdn.net/files/7612/806/alexsdelight-1.6.jar"

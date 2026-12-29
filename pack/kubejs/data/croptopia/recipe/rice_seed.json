@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "croptopiadelight:rice"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "farmersdelight:rice",
+        "count": 1
+      },
+      "chance": 1.0
+    },
+    {
+      "item": {
+        "id": "farmersdelight:rice",
+        "count": 1
+      },
+      "chance": 0.5
+    }
+  ],
+  "tool": {
+    "tag": "croptopiadelight:tools/knives"
+  }
+}

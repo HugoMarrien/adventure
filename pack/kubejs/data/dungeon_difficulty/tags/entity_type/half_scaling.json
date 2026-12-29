@@ -1,0 +1,352 @@
+{
+ "values": [
+  {
+   "id": "aether:slider",
+   "required": false
+  },
+  {
+   "id": "aether:sun_spirit",
+   "required": false
+  },
+  {
+   "id": "aether:valkyrie_queen",
+   "required": false
+  },
+  {
+   "id": "aether_dragon:aetherdragon",
+   "required": false
+  },
+  {
+   "id": "alexscaves:luxtructosaurus",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:void_worm",
+   "required": false
+  },
+  {
+   "id": "aquamirae:captain_cornelia",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:wilden_boss",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:infernal_dragon",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:kraken",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:sandworm",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:underworld_knight",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:yeti",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:lord_pumpkinhead",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:lord_pumpkinhead_head",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:lord_pumpkinhead_withouta_horse",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ancient_remnant",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ender_guardian",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ignis",
+   "required": false
+  },
+  {
+   "id": "cataclysm:maledictus",
+   "required": false
+  },
+  {
+   "id": "cataclysm:netherite_monstrosity",
+   "required": false
+  },
+  {
+   "id": "cataclysm:scylla",
+   "required": false
+  },
+  {
+   "id": "cataclysm:the_harbinger",
+   "required": false
+  },
+  {
+   "id": "cataclysm:the_leviathan",
+   "required": false
+  },
+  {
+   "id": "create_thaumaturgy:brass_colossus",
+   "required": false
+  },
+  {
+   "id": "deep_aether:eots_controller",
+   "required": false
+  },
+  {
+   "id": "deep_aether:eots_segment",
+   "required": false
+  },
+  {
+   "id": "deeperdarker:stalker",
+   "required": false
+  },
+  {
+   "id": "ec_ad:sculksaur",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:lunar_monstrosity",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:solar_creeper",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:starlight_golem",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:the_gatekeeper",
+   "required": false
+  },
+  {
+   "id": "faerithia:ancient_treant",
+   "required": false
+  },
+  {
+   "id": "faerithia:bog_hag_matriarch",
+   "required": false
+  },
+  {
+   "id": "faerithia:cloud_titan",
+   "required": false
+  },
+  {
+   "id": "faerithia:crystal_colossus",
+   "required": false
+  },
+  {
+   "id": "faerithia:dawn_serpent",
+   "required": false
+  },
+  {
+   "id": "faerithia:ember_drake",
+   "required": false
+  },
+  {
+   "id": "faerithia:ember_tyrant",
+   "required": false
+  },
+  {
+   "id": "faerithia:fae_queen",
+   "required": false
+  },
+  {
+   "id": "faerithia:fallen_seraph",
+   "required": false
+  },
+  {
+   "id": "faerithia:gate_demon",
+   "required": false
+  },
+  {
+   "id": "faerithia:hollow_cantor",
+   "required": false
+  },
+  {
+   "id": "faerithia:leviathan",
+   "required": false
+  },
+  {
+   "id": "faerithia:storm_wyrm",
+   "required": false
+  },
+  {
+   "id": "faerithia:tempest_roc",
+   "required": false
+  },
+  {
+   "id": "fangs_n_claws:purple_worm",
+   "required": false
+  },
+  {
+   "id": "forsaken_bosses:bellwether",
+   "required": false
+  },
+  {
+   "id": "forsaken_bosses:carrion_condor",
+   "required": false
+  },
+  {
+   "id": "forsaken_bosses:dune_sovereign",
+   "required": false
+  },
+  {
+   "id": "forsaken_bosses:fathom_kraken",
+   "required": false
+  },
+  {
+   "id": "forsaken_bosses:frost_lord",
+   "required": false
+  },
+  {
+   "id": "forsaken_bosses:hollow_twin",
+   "required": false
+  },
+  {
+   "id": "forsaken_bosses:pale_hunger",
+   "required": false
+  },
+  {
+   "id": "forsaken_bosses:spore_warden",
+   "required": false
+  },
+  {
+   "id": "forsaken_bosses:stiltmother",
+   "required": false
+  },
+  {
+   "id": "forsaken_bosses:undermaw",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:cloud_golem",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:posessed_paladin",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:the_obliterator",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:ferrous_wroughtnaut",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:frostmaw",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:sculptor",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:umvuthi",
+   "required": false
+  },
+  {
+   "id": "tfascension:bellwarden",
+   "required": false
+  },
+  {
+   "id": "tfascension:gloamsmith",
+   "required": false
+  },
+  {
+   "id": "tfascension:sexton",
+   "required": false
+  },
+  {
+   "id": "tfascension:twilight_regent",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:cultist_leader",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:cultist_portal_greater",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:eldritch_golem",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:eldritch_hierophant",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:eldritch_warden",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:taintacle_giant",
+   "required": false
+  },
+  {
+   "id": "twilight_forest_final_boss:castle_keeper",
+   "required": false
+  },
+  {
+   "id": "twilightforest:alpha_yeti",
+   "required": false
+  },
+  {
+   "id": "twilightforest:hydra",
+   "required": false
+  },
+  {
+   "id": "twilightforest:knight_phantom",
+   "required": false
+  },
+  {
+   "id": "twilightforest:lich",
+   "required": false
+  },
+  {
+   "id": "twilightforest:minoshroom",
+   "required": false
+  },
+  {
+   "id": "twilightforest:naga",
+   "required": false
+  },
+  {
+   "id": "twilightforest:plateau_boss",
+   "required": false
+  },
+  {
+   "id": "twilightforest:snow_queen",
+   "required": false
+  },
+  {
+   "id": "twilightforest:ur_ghast",
+   "required": false
+  },
+  {
+   "id": "voidinspire:void_bastion",
+   "required": false
+  },
+  {
+   "id": "voidinspire:void_blade",
+   "required": false
+  }
+ ]
+}

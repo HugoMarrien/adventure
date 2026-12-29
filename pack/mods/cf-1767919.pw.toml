@@ -1,0 +1,8 @@
+name = "Altered Aether"
+filename = "altered_aether-1.5.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ec60db0de94d619b0bc50c552edd1f5cecd62a33dd16085629d3c5b241585d0d"
+url = "https://edge.forgecdn.net/files/10292/947/altered_aether-1.5.2.jar"

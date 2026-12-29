@@ -1,0 +1,8 @@
+name = "Ars Nouveau Lectern Lag Fix"
+filename = "arslecternfix-0.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "41918079fc1cdbd840140861d88152ac638e089f043c57a26c110a2fb77aa059"
+url = "https://edge.forgecdn.net/files/10309/336/arslecternfix-0.1.0-neoforge-1.21.1.jar"

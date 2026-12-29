@@ -1,0 +1,36 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/end_midland",
+ "spawners": [
+  {
+   "type": "minecraft:enderman",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 4
+  },
+  {
+   "type": "hedges_bestiary:endgel",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "mothlight:wild_moth",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "ec_ad:chorusoatl",
+   "weight": 2,
+   "minCount": 3,
+   "maxCount": 5
+  },
+  {
+   "type": "legendary_monsters:chorusling",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

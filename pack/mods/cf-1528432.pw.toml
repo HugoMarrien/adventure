@@ -1,0 +1,8 @@
+name = "Invasive Optimizations"
+filename = "invasiveopts-1.0.27.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "3f7de4f2ff6a9a7897fd5f7148e46e583fd5860bfca94621675abbd587f2253e"
+url = "https://cdn.modrinth.com/data/pynl8zUh/versions/WWfrro7F/invasiveopts-1.0.27.jar"

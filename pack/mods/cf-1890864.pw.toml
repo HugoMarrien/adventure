@@ -1,0 +1,8 @@
+name = "JEI Ars Nouveau"
+filename = "jei_ars_nouveau-1.21.1-neoforge-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "995f82d20cdcdb5a65ac9d3cd4927491e261629619c916d4f278395bb8d5fae4"
+url = "https://edge.forgecdn.net/files/10492/499/jei_ars_nouveau-1.21.1-neoforge-1.0.0.jar"

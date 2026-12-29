@@ -1,0 +1,8 @@
+name = "Colony Heavy Industries"
+filename = "colonyheavyindustries-0.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "67b157018fa58f657bb80a5eb96e6574cda16b7b1372bfdb1d9061f2e7e8500f"
+url = "https://edge.forgecdn.net/files/10387/255/colonyheavyindustries-0.1.0.jar"

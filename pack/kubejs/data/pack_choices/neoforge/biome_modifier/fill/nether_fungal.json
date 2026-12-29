@@ -1,0 +1,54 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/nether_fungal",
+ "spawners": [
+  {
+   "type": "minecraft:enderman",
+   "weight": 1,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "betternether:naga",
+   "weight": 8,
+   "minCount": 3,
+   "maxCount": 5
+  },
+  {
+   "type": "betternether:firefly",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "betternether:hydrogen_jellyfish",
+   "weight": 5,
+   "minCount": 2,
+   "maxCount": 6
+  },
+  {
+   "type": "minecraft:zombified_piglin",
+   "weight": 100,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "betternether:skull",
+   "weight": 2,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:piglin",
+   "weight": 15,
+   "minCount": 4,
+   "maxCount": 4
+  },
+  {
+   "type": "moremonstersanimals:fungal_deer",
+   "weight": 40,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

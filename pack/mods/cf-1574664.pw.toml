@@ -1,0 +1,8 @@
+name = "Create: Plenty O' Recipes - (Biomes O' Plenty + Create Compatibility Mod)"
+filename = "createplenty-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f992677c930b6b5339df5a258886fabff6fc14c1b089174671de0f856532ab69"
+url = "https://cdn.modrinth.com/data/hvS8IWLP/versions/6Hq9tCLR/createplenty-1.0.3.jar"

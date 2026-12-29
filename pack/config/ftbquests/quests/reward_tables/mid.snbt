@@ -1,0 +1,151 @@
+{
+	id: "36D2101415468F93"
+	icon: {
+		id: "minecraft:chest"
+	}
+	loot_size: 1
+	order_index: 1
+	use_title: true
+	rewards: [
+		{
+			id: "3BDF96526B73644E"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:diamond"
+			}
+			count: 2
+			weight: 8.0f
+		}
+		{
+			id: "398D59819F071919"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:gold_ingot"
+			}
+			count: 10
+			weight: 8.0f
+		}
+		{
+			id: "1D14C46B1D500290"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:iron_ingot"
+			}
+			count: 16
+			weight: 8.0f
+		}
+		{
+			id: "1ECB1F26A308F755"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:ender_pearl"
+			}
+			count: 4
+			weight: 8.0f
+		}
+		{
+			id: "33C4971FA30D6B47"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:experience_bottle"
+			}
+			count: 12
+			weight: 8.0f
+		}
+		{
+			id: "30B51767D5747097"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:golden_apple"
+			}
+			count: 2
+			weight: 7.0f
+		}
+		{
+			id: "1381664D2138CE4E"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:golden_carrot"
+			}
+			count: 12
+			weight: 7.0f
+		}
+		{
+			id: "3F872D3C024A0810"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:emerald"
+			}
+			count: 8
+			weight: 7.0f
+		}
+		{
+			id: "3135BF7C4D140594"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:amethyst_shard"
+			}
+			count: 16
+			weight: 5.0f
+		}
+		{
+			id: "19CCE0D57BA013DE"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:blaze_rod"
+			}
+			count: 3
+			weight: 5.0f
+		}
+		{
+			id: "1F22B43979B96292"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:quartz"
+			}
+			count: 24
+			weight: 5.0f
+		}
+		{
+			id: "1F31BA35E0485D3E"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:obsidian"
+			}
+			count: 8
+			weight: 5.0f
+		}
+		{
+			id: "3EBB80E5039263FB"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:name_tag"
+			}
+			count: 1
+			weight: 4.0f
+		}
+		{
+			id: "14891CB1297E402E"
+			type: "item"
+			item: {
+				count: 1.0d
+				id: "minecraft:saddle"
+			}
+			count: 1
+			weight: 4.0f
+		}
+	]
+}

@@ -1,0 +1,8 @@
+name = "Colony Lifts – A Create + MineColonies Addon"
+filename = "colonylifts-1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b4b45dd0c6b93171335cf7f6622440d6ddf0f40ef563e08f3c86d183f2c34883"
+url = "https://edge.forgecdn.net/files/8832/686/colonylifts-1.1.2.jar"

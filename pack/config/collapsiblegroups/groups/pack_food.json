@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_food",
+    "name":  "Food",
+    "enabled":  true,
+    "priority":  -20,
+    "icon":  "minecraft:cooked_beef",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "c:foods"
+                               }
+                           ]
+               }
+}

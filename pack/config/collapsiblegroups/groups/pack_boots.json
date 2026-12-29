@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_boots",
+    "name":  "Boots",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:iron_boots",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:foot_armor"
+                               },
+                               {
+                                   "item_path_ends_with":  "_boots"
+                               }
+                           ]
+               }
+}

@@ -1,0 +1,8 @@
+name = "Create Aeronautics: Curios Compat"
+filename = "CreateAeronauticsCuriosLinkedTypewriter-1.21.1-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "97aa842f810584dc9de9090a08b70bc190bb7423a1eb9f256fdddbaa7a34115d"
+url = "https://cdn.modrinth.com/data/sbx9wSAA/versions/GP5u2Fb9/CreateAeronauticsCuriosLinkedTypewriter-1.21.1-1.0.2.jar"

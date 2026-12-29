@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "altered_aether:frozen_crags",
+   "required": false
+  },
+  {
+   "id": "altered_aether:sky_tundra",
+   "required": false
+  },
+  {
+   "id": "altered_aether:tempest_peaks",
+   "required": false
+  }
+ ]
+}

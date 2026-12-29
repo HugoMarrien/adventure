@@ -1,0 +1,15 @@
+{
+    "schema_version":  1,
+    "id":  "pack_bookshelves",
+    "name":  "Bookshelves",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:bookshelf",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_ends_with":  "bookshelf"
+                               }
+                           ]
+               }
+}

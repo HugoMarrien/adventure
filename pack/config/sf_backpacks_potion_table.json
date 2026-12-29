@@ -1,0 +1,4 @@
+{
+  "//speedMultiplier": "Velocidad de destilado respecto al soporte de pociones normal (1.0 = 20 s por tanda, 2.0 = el doble de rápido).",
+  "speedMultiplier": 1.0
+}

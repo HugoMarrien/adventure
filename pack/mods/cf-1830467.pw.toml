@@ -1,0 +1,8 @@
+name = "Ars Nouveau: KubeJS Biome Scripting"
+filename = "arsjsbiomescripting-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "81d69ac5febf501b5182887aac3032ab0bc034a906184bf04b04d42d1acc78ca"
+url = "https://edge.forgecdn.net/files/9890/189/arsjsbiomescripting-1.0.2.jar"

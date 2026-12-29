@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "faerithia:dawnspire_terrace",
+   "required": false
+  },
+  {
+   "id": "faerithia:halcyon_fields",
+   "required": false
+  },
+  {
+   "id": "faerithia:seraph_grove",
+   "required": false
+  },
+  {
+   "id": "faerithia:tempest_shelf",
+   "required": false
+  }
+ ]
+}

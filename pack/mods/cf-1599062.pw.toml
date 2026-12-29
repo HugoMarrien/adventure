@@ -1,0 +1,8 @@
+name = "Ars Nouveau: Two-Way Portals (with immersive portal support)"
+filename = "ars_two_way_portals-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "616a07c0510ca7222698d90e365ae0c70b7a7c3d1f296acada8f5354a7be4166"
+url = "https://edge.forgecdn.net/files/8515/817/ars_two_way_portals-2.0.0.jar"

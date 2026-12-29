@@ -1,0 +1,8 @@
+name = "Macaw's Betters"
+filename = "mcwbetters-neoforge-1.21.1-1.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "caaf291f1ddf9d1679c29f737719a2fee3db64ce970d8a8fe69ec43ddfe85e22"
+url = "https://cdn.modrinth.com/data/YwnqoRu0/versions/GA8UzsyL/mcwbetters-neoforge-1.21.1-1.6.jar"

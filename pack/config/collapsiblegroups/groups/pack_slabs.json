@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_slabs",
+    "name":  "Slabs",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:oak_slab",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:slabs"
+                               },
+                               {
+                                   "item_path_ends_with":  "_slab"
+                               }
+                           ]
+               }
+}

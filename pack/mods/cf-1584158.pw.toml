@@ -1,0 +1,8 @@
+name = "Create: Take a seat, Piglin! - Automated Bartering"
+filename = "take_a_seat_piglin-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "3b914f6dead01fe9c9296e24999bb5fef8c3e3424b79259a6b8d1335d4582d8b"
+url = "https://edge.forgecdn.net/files/8299/251/take_a_seat_piglin-1.0.0.jar"

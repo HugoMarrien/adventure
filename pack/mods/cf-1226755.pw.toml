@@ -1,0 +1,8 @@
+name = "Sophisticated Storage Create Integration"
+filename = "sophisticatedstoragecreateintegration-1.21.1-0.1.26.279.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "35b6b349b94b61a06cec324e57268145acc3292ef77dfc8fbc9889dec10dff61"
+url = "https://edge.forgecdn.net/files/10611/36/sophisticatedstoragecreateintegration-1.21.1-0.1.26.279.jar"

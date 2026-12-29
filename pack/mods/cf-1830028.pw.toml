@@ -1,0 +1,8 @@
+name = "Ars Kingdom"
+filename = "ars_kingdom-1.21.1-0.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "235347ac8b08d97234f92a6bf60bb23eddf440126b5c6ec5ea55912a19905744"
+url = "https://edge.forgecdn.net/files/9978/496/ars_kingdom-1.21.1-0.0.3.jar"

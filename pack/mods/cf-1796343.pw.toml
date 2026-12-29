@@ -1,0 +1,8 @@
+name = "Mothlight"
+filename = "mothlight-0.6.1-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "51dc239a05bacaad2991afa1723636049be9e9f49083e77d1a9d0a75893fe1ed"
+url = "https://cdn.modrinth.com/data/vtKXm8sZ/versions/p0A7R31C/mothlight-0.6.1%2Bmc1.21.1.jar"

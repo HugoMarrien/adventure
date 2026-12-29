@@ -1,0 +1,88 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "apotheosis:gem_dust"
+  },
+  "loops": 5,
+  "transitional_item": {
+    "id": "apotheosis_create:incomplete_common_material"
+  },
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "apotheosis_create:incomplete_common_material"
+        },
+        {
+          "item": "minecraft:iron_ingot"
+        }
+      ],
+      "results": [
+        {
+          "id": "apotheosis_create:incomplete_common_material",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "apotheosis_create:incomplete_common_material"
+        },
+        {
+          "type": "neoforge:single",
+          "fluid": "minecraft:lava",
+          "amount": 100
+        }
+      ],
+      "results": [
+        {
+          "id": "apotheosis_create:incomplete_common_material",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "apotheosis_create:incomplete_common_material"
+        }
+      ],
+      "results": [
+        {
+          "id": "apotheosis_create:incomplete_common_material",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "apotheosis_create:incomplete_common_material"
+        }
+      ],
+      "results": [
+        {
+          "id": "apotheosis_create:incomplete_common_material",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "apotheosis:common_material",
+      "count": 1,
+      "chance": 95
+    },
+    {
+      "id": "minecraft:iron_nugget",
+      "count": 1,
+      "chance": 5
+    }
+  ]
+}

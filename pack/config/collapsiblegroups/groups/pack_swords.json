@@ -1,0 +1,64 @@
+{
+    "schema_version":  1,
+    "id":  "pack_swords",
+    "name":  "Swords and Melee Weapons",
+    "enabled":  true,
+    "priority":  -14,
+    "icon":  "minecraft:iron_sword",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "tag":  "minecraft:swords"
+                                               },
+                                               {
+                                                   "not":  {
+                                                               "type":  "item",
+                                                               "tag":  "c:foods"
+                                                           }
+                                               },
+                                               {
+                                                   "not":  {
+                                                               "item_path_contains":  "monster_flesh"
+                                                           }
+                                               }
+                                           ]
+                               },
+                               {
+                                   "type":  "item",
+                                   "tag":  "simplymore:weapon_types/all"
+                               },
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "tag":  "c:tools/melee_weapon"
+                                               },
+                                               {
+                                                   "not":  {
+                                                               "type":  "item",
+                                                               "tag":  "c:foods"
+                                                           }
+                                               },
+                                               {
+                                                   "not":  {
+                                                               "type":  "item",
+                                                               "id":  "supplementaries:wrench"
+                                                           }
+                                               },
+                                               {
+                                                   "not":  {
+                                                               "item_path_contains":  "monster_flesh"
+                                                           }
+                                               }
+                                           ]
+                               },
+                               {
+                                   "type":  "item",
+                                   "namespace":  "integrated_simply_swords"
+                               }
+                           ]
+               }
+}

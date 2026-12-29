@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:bog",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:moor",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:muskeg",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:pale_bog",
+   "required": false
+  }
+ ]
+}

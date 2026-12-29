@@ -1,0 +1,38 @@
+#Stun bar of the Wilden Chimera. Hits never make the boss flinch: they fill the bar, and a full bar knocks it down.
+[chimera_stun_bar]
+	#Points needed to fill the bar the first time, for one player.
+	# Default: 200.0
+	# Range: 1.0 ~ 100000.0
+	size = 200.0
+	#Extra size for each additional player nearby (0.5 = +50%).
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	extra_per_player = 0.5
+	#Extra size after each stun, up to 4 times (0.25 = +25%).
+	# Default: 0.25
+	# Range: 0.0 ~ 10.0
+	extra_per_stun = 0.25
+	#Points per point of Epic Fight impact of the hit.
+	# Default: 4.0
+	# Range: 0.0 ~ 1000.0
+	points_per_impact = 4.0
+	#Points per point of damage dealt (damage counted up to 40 per hit).
+	# Default: 0.2
+	# Range: 0.0 ~ 1000.0
+	points_per_damage = 0.2
+	#Seconds after a stun during which the bar does not fill.
+	# Default: 8
+	# Range: 0 ~ 600
+	immunity_seconds = 8
+	#Seconds without a hit before the bar starts to empty.
+	# Default: 6
+	# Range: 0 ~ 600
+	decay_delay_seconds = 6
+	#Share of the bar lost per second once it empties.
+	# Default: 0.04
+	# Range: 0.0 ~ 1.0
+	decay_per_second = 0.04
+	#Damage multiplier while the boss is stunned.
+	# Default: 1.25
+	# Range: 0.0 ~ 100.0
+	stunned_damage_multiplier = 1.25

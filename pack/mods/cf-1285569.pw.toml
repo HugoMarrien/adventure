@@ -1,0 +1,8 @@
+name = "Create: Ars Nouveau Compat"
+filename = "create_ars_nouveau_compat-1.21.1-1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "166c55ae33cd8ba56311ffdbe20fbfbec52210dd4a339e46a4581ce765d98615"
+url = "https://cdn.modrinth.com/data/4ltoyGD0/versions/nZ7IFk2r/create_ars_nouveau_compat-1.21.1-1.1.jar"

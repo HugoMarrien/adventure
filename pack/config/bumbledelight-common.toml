@@ -1,0 +1,18 @@
+#Hive offerings: right-click a bee or a honeycomb brood block with a Bumblezone Delight dish
+[offerings]
+	#Dishes tagged bumbledelight:offerings/small|fine|royal can be offered to bees and brood blocks.
+	enabled = true
+	#Multiplies how long Protection of the Hive lasts after an offering (small 5 min, fine 10 min, royal 20 min).
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	protectionMultiplier = 1.0
+
+#Royal Honeycomb Cake
+[cake]
+	#Placing the cake calms angry bees within 24 blocks and lifts Wrath of the Hive from players within 8 blocks.
+	calmsBeesWhenPlaced = true
+
+#Hive favor (1.1): offerings are remembered
+[reputation]
+	#Offerings earn favor; at 10 / 30 / 60 favor offerings give 1.25x / 1.5x / 2x Protection and calm further.
+	enabled = true

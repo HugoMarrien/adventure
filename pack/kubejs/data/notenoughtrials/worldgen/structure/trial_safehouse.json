@@ -1,0 +1,20 @@
+{
+ "dimension_padding": 10,
+ "liquid_settings": "ignore_waterlogging",
+ "max_distance_from_center": 50,
+ "size": 20,
+ "start_height": {
+  "min_inclusive": {
+   "absolute": -50
+  },
+  "max_inclusive": {
+   "absolute": 30
+  },
+  "type": "minecraft:uniform"
+ },
+ "biomes": "#pack:has_structure/notenoughtrials/trial_safehouse",
+ "spawn_overrides": {},
+ "step": "top_layer_modification",
+ "start_pool": "notenoughtrials:trial_safehouses/safehouse",
+ "type": "yungsapi:yung_jigsaw"
+}

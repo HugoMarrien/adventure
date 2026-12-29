@@ -1,0 +1,8 @@
+name = "Void Inspire (Thaumaturge Addon)"
+filename = "voidinspire-1.0.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ba8aa8125fc67031f3a333d5819dc1962d6048fcc8599f1cc7b038b8658d3aa4"
+url = "https://edge.forgecdn.net/files/10559/52/voidinspire-1.0.6.jar"

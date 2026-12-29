@@ -1,0 +1,8 @@
+name = "Ars Deco"
+filename = "ars_deco-1.21.1-5.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a3ba8e4a01e9bd0ead96f766d7d33648f2e3bf07c9feae12f20b86abb60b0060"
+url = "https://edge.forgecdn.net/files/8162/375/ars_deco-1.21.1-5.0.0.jar"

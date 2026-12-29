@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_skill_books",
+    "name":  "Epic Fight Skill Books",
+    "enabled":  true,
+    "priority":  30,
+    "icon":  "epicfight:skillbook",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "id":  "epicfight:skillbook"
+                               }
+                           ]
+               }
+}

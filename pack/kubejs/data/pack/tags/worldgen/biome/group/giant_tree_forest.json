@@ -1,0 +1,24 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:old_growth_woodland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:redwood_forest",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:redwood_thicket",
+   "required": false
+  },
+  {
+   "id": "minecraft:old_growth_pine_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:old_growth_spruce_taiga",
+   "required": false
+  }
+ ]
+}

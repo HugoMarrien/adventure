@@ -1,0 +1,8 @@
+name = "The Hordes addon for MineColonies"
+filename = "MineColonies_Hordes-1.21.1-1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "72f286c73125b583f31e4a1e1750e017eb514665ff9550726785d09eccddc32f"
+url = "https://edge.forgecdn.net/files/8035/462/MineColonies_Hordes-1.21.1-1.2.jar"

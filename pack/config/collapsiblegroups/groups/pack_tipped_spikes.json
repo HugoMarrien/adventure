@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_tipped_spikes",
+    "name":  "Tipped Bamboo Spikes",
+    "enabled":  true,
+    "priority":  30,
+    "icon":  "supplementaries:bamboo_spikes_tipped",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "id":  "supplementaries:bamboo_spikes_tipped"
+                               }
+                           ]
+               }
+}

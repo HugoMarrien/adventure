@@ -1,0 +1,8 @@
+name = "Rechiseled"
+filename = "rechiseled-1.3.0-neoforge-mc1.21.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ad6dad9b79680fd07765131f5e569422cde5b5dc2f6c30936e11defb3aa22768"
+url = "https://cdn.modrinth.com/data/B0g2vT6l/versions/khGc65S0/rechiseled-1.3.0-neoforge-mc1.21.jar"

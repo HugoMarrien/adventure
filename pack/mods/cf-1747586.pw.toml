@@ -1,0 +1,8 @@
+name = "Ars Warp to Map: JourneyMap & Ars Nouveau Addon"
+filename = "arswarptomap-1.0.0+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d50cfe7532fd7b4922eb51bdf9811686bad9a06a7506e3699539362038fec3a2"
+url = "https://edge.forgecdn.net/files/9206/662/arswarptomap-1.0.0%2Bneoforge-1.21.1.jar"

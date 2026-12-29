@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_pickaxes",
+    "name":  "Pickaxes",
+    "enabled":  true,
+    "priority":  -11,
+    "icon":  "minecraft:iron_pickaxe",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:pickaxes"
+                               }
+                           ]
+               }
+}

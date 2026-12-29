@@ -1,0 +1,8 @@
+name = "Create: Create Big Cannons × Create Aeronautics Compatibility Fix"
+filename = "sableshellfix-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f9cba07dfde35f135c7cc02dba21d0535a7666faf13d0a274d0e0ca316ed8802"
+url = "https://edge.forgecdn.net/files/10503/160/sableshellfix-1.1.0.jar"

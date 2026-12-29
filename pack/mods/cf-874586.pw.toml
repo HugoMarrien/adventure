@@ -1,0 +1,8 @@
+name = "Aether Gear Expansion"
+filename = "aethergearexpansion-neoforge-1.21.1-2.1.0.0-release.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "36ed3fa89f9776f91e2b56f9d66dab74e7e5e685322370d5b47a65f18da62e5b"
+url = "https://edge.forgecdn.net/files/10643/472/aethergearexpansion-neoforge-1.21.1-2.1.0.0-release.jar"

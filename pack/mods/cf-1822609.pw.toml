@@ -1,0 +1,8 @@
+name = "Alex's Caves (CE) Tremorzilla Crash Fix"
+filename = "acparticlefix-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5c10ce8ddf8a25d21e5be8817255ed7e53fc9b095a1965c82a2330a88748d0ff"
+url = "https://edge.forgecdn.net/files/9744/607/acparticlefix-1.21.1-1.0.0.jar"

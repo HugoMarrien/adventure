@@ -1,0 +1,44 @@
+{
+ "values": [
+  {
+   "id": "cataclysm:ruined_citadel",
+   "required": false
+  },
+  {
+   "id": "deeperdarker:ancient_temple",
+   "required": false
+  },
+  {
+   "id": "faerithia:cantor_cathedral",
+   "required": false
+  },
+  {
+   "id": "faerithia:roc_eyrie",
+   "required": false
+  },
+  {
+   "id": "faerithia:seraph_bastion",
+   "required": false
+  },
+  {
+   "id": "faerithia:serpent_spire",
+   "required": false
+  },
+  {
+   "id": "faerithia:titan_forum",
+   "required": false
+  },
+  {
+   "id": "faerithia:tyrants_throne",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:space_station",
+   "required": false
+  },
+  {
+   "id": "twilightforest:final_castle",
+   "required": false
+  }
+ ]
+}

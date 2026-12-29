@@ -1,0 +1,15 @@
+{
+    "schema_version":  1,
+    "id":  "pack_more_paintings",
+    "name":  "More Paintings",
+    "enabled":  true,
+    "priority":  -12,
+    "icon":  "minecraft:painting",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_ends_with":  "_painting"
+                               }
+                           ]
+               }
+}

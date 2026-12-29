@@ -1,0 +1,12 @@
+name = "Twilight Forest: Modern Ghasts"
+filename = "TF-Modern-Ghasts-1.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "0a6ad9700bd3dedb6b3fb127dffb419a2ea71ff54f2901798cc7442d17a648ce"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8436978
+project-id = 1611206

@@ -1,0 +1,8 @@
+name = "Apotheosis"
+filename = "Apotheosis-1.21.1-8.9.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b8a15ca0d2157fac268e6771ba631680eac1f04e0305e8dc4609782392b3a0ce"
+url = "https://cdn.modrinth.com/data/rqFWfVlz/versions/HmPKjBaR/Apotheosis-1.21.1-8.9.1.jar"

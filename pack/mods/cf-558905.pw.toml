@@ -1,0 +1,8 @@
+name = "Sodium/Embeddium Extras"
+filename = "sodium_extras-2.0.3-1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "f3211c5e63dd0c9e739276c8120c39aba3e141f73988f82dab62db6115b21bcc"
+url = "https://cdn.modrinth.com/data/vqqx0QiE/versions/TYI5qz08/sodium_extras-2.0.3%2B1.21.1-neoforge.jar"

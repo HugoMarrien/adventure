@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "#i",
+    "/ ",
+    "/ "
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:wooden_axe"
+    },
+    "i": {
+      "tag": "minecraft:planks"
+    },
+    "/": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "battle_arts:wooden_viking_axe",
+    "count": 1
+  }
+}

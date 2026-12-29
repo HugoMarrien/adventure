@@ -1,0 +1,8 @@
+name = "Climbable Ropes for Create Aeronautics"
+filename = "climbable_ropes-2.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d227c3206393c86f03599df3c5336bb66846738496c39e95f7c7de1843524c3d"
+url = "https://cdn.modrinth.com/data/jImqv1M5/versions/MQNJGin9/climbable_ropes-2.2.3.jar"

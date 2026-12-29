@@ -1,0 +1,8 @@
+name = "Epic Fight - Invincible Lib"
+filename = "invincible-21.15.8.2-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "59ecde959881f679c3c2d94771d44e5e5376bfd8b1a144288063f4deb2b8c9f5"
+url = "https://cdn.modrinth.com/data/cdaWrTra/versions/kQ8bnlol/invincible-21.15.8.2-mc1.21.1-neoforge.jar"

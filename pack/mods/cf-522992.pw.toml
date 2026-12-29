@@ -1,0 +1,8 @@
+name = "BlockUI"
+filename = "blockui-1.0.209-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "eec023231b21a606306cac6c588b5b07f51741f5e5bc831dba709d52332b82ab"
+url = "https://edge.forgecdn.net/files/7541/336/blockui-1.0.209-1.21.1.jar"

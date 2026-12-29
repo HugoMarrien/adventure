@@ -1,0 +1,18 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/twilight_highland",
+ "spawners": [
+  {
+   "type": "twilightforest:raven",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 4
+  },
+  {
+   "type": "tfascension:bramble_stag",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

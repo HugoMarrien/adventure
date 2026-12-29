@@ -1,0 +1,15 @@
+{
+    "schema_version":  1,
+    "id":  "pack_pillars",
+    "name":  "Pillars",
+    "enabled":  true,
+    "priority":  -12,
+    "icon":  "minecraft:quartz_pillar",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "item_path_ends_with":  "_pillar"
+                               }
+                           ]
+               }
+}

@@ -1,0 +1,8 @@
+name = "Epic Fight - Mobs Plus"
+filename = "MobsPlus-NeoForge-EFM-21.17.2-1.1.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1fce4b3d7cee048b9495d0c4ea95d91c066541465facd952d4516d83c44dd56a"
+url = "https://edge.forgecdn.net/files/8152/405/MobsPlus-NeoForge-EFM-21.17.2-1.1.5.jar"

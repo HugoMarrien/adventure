@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " S ",
+    "NDN",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "N": {
+      "item": "minecraft:netherite_block"
+    },
+    "D": {
+      "item": "battle_arts:dragovian_king_sword"
+    }
+  },
+  "result": {
+    "id": "battle_arts:enki",
+    "count": 1
+  }
+}

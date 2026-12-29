@@ -1,0 +1,170 @@
+[
+    {
+        "name":  "Archwood Colonies",
+        "file":  "archwoodcolonies-1.04-1.21.1.jar",
+        "size":  2102387,
+        "sha256":  "4c2935e2adcf82c345d7bef474f14fb313dc82a7303367d4a74c389632850985",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/archwood-colonies/download/9232961"
+    },
+    {
+        "name":  "Ascension Pets :  Pet Leveling and QOL",
+        "file":  "ascensionpets-1.11.0.jar",
+        "size":  231652,
+        "sha256":  "12190734cc595550dc021ef386cebe7cc7f89fb1e23a0c5514c81fa95459a874",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/ascension-pets-pet-leveling-and-qol/download/9336349"
+    },
+    {
+        "name":  "Ancient Structures: Chinese",
+        "file":  "aschinese-neoforge-1.21.1-0.2.0.jar",
+        "size":  452552,
+        "sha256":  "a4149066eaa0394686594bc2a314bf06e319b18bfeab5932038fd43809294395",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/ancient-structures-chinese/download/9494718"
+    },
+    {
+        "name":  "Awakened Mobs",
+        "file":  "awakenedmobs-1.1.6-neoforge-1.21.1.jar",
+        "size":  55164,
+        "sha256":  "dde2d97dec25711738bde5ea7608c7d152f8ef2e869f60c6f446c19b87d329e1",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/awakened-mobs/download/9641208"
+    },
+    {
+        "name":  "MineColonies: Fantasy Races \u0026 Raids",
+        "file":  "colonyraces-1.2.1.jar",
+        "size":  1388808,
+        "sha256":  "d1ba8d31fae22a80007d2f4a99a5cf631e0afaeb333676fb61d54ee77b544695",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/minecolonies-fantasy-races-raids/download/10523663"
+    },
+    {
+        "name":  "Create: FPS Optimizer",
+        "file":  "Create-FPS-Optimizer-NeoForge-1.21.1-4.0.4.jar",
+        "size":  216398,
+        "sha256":  "ed0fc0c3818f8d48571529ef17004195bc1abc6231a5f0c0bff1099c2b7d8c80",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/create-fps-optimizer/download/8815499"
+    },
+    {
+        "name":  "Create: Oh The Biomes We\u0027ve Gone Compat",
+        "file":  "create-otbwg-compat-1.0.jar",
+        "size":  517455,
+        "sha256":  "aa10666f2f0812d8af419ce60f80f8cf2629f065cb07bdfd15443d168471997c",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/create-oh-the-biomes-weve-gone-compat/download/6645097"
+    },
+    {
+        "name":  "Create: Shimmer",
+        "file":  "create-shimmer-1.3.1.jar",
+        "size":  558407,
+        "sha256":  "a0205d1ddeea996882e7b48dcc42bdc136188aa50c9d4cc493dcaa905fd4f990",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/create-shimmer/download/8640618"
+    },
+    {
+        "name":  "CreateColonies",
+        "file":  "createcolonies-2.0.7.jar",
+        "size":  141047,
+        "sha256":  "4a5bc57b82176910d445cb051f31f644f4a6c10183f84e11957070f706cca8b3",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/createcolonies/download/8956260"
+    },
+    {
+        "name":  "Create: Sky Village",
+        "file":  "create_sky_village-0.0.41-neoforge-1.21.1.jar",
+        "size":  3269173,
+        "sha256":  "d035e39517ed0daffd2c83519932795f2d3c94aa4e20f2d0219426b14b8f1f3a",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/create-sky-village/download/10504897"
+    },
+    {
+        "name":  "Create x Eternal Starlight",
+        "file":  "create_x_eternal_starlight-1.0.0-mc1.21.1-neoforge.jar",
+        "size":  33380,
+        "sha256":  "9eaba0c5b3a3fce3b9ff487ae7e34e87e69e3033d80c455cc8fc6a9c11d35d89",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/create-x-eternal-starlight/download/10334924"
+    },
+    {
+        "name":  "Epic Fight - Epic-API",
+        "file":  "epic_api-21.3.1.jar",
+        "size":  238031,
+        "sha256":  "be644e8365287bb90d399e441d8aa6972328c3b95c573ad41e541b65fcb25dd2",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/epic-api/download/8433647"
+    },
+    {
+        "name":  "Farmer\u0027s O\u0027 Plenty (Farmer\u0027s Delight x Biome\u0027s O\u0027 Plenty Compat)",
+        "file":  "farmersoplenty-1.0.0.jar",
+        "size":  165716,
+        "sha256":  "2c8c7946c582a82ffab25bbb67385d15864093aaf5958f430398ce339f26d54c",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/farmers-o-plenty/download/9173642"
+    },
+    {
+        "name":  "KubeJS Minecolonies Events",
+        "file":  "kubejsminecolonies-1.0.4.jar",
+        "size":  6237,
+        "sha256":  "0b9b0dfced14ebe6165fa17df76d5be4113d2f9165a9a463895af9c6f3fb0edf",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/kubejs-minecolonies-events/download/7686293"
+    },
+    {
+        "name":  "Mo\u0027 Creatures Delight",
+        "file":  "mocdelight-1.1.jar",
+        "size":  58200,
+        "sha256":  "f3b50fffbbcbdfb9aa3e6ad2313e7498bb8e0dc6c7c68893cce555c60b61e343",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/mo-creatures-delight/download/8772435"
+    },
+    {
+        "name":  "Create: Simulated Jet Engines | Aero Propulsion | Create Aeronautics",
+        "file":  "morepropulsion-1.4.0.jar",
+        "size":  969653,
+        "sha256":  "5d1cbab5c00d6b2c8e6bf57aae18b540722b3e8548b9174d91bce0ad6e8ef742",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/create-simulated-jet-engines-aero-propulsion/download/8746527"
+    },
+    {
+        "name":  "Polymorphic Delight",
+        "file":  "polymorphic_delight-1.0.1-neoforge-1.21.1.jar",
+        "size":  64533,
+        "sha256":  "ce0939c82e34292dde56b9920d9b840c5cfae01c0a6f63d864869390e7d6cf73",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/polymorphic-delight/download/9920866"
+    },
+    {
+        "name":  "SmallColonies for Minecolonies",
+        "file":  "smallcolonies 1.21.1 v1.8.jar",
+        "size":  1861522,
+        "sha256":  "1fd36329af0e5b6519adbaa536b1fae6dce2f8b982c98ec821479b4603f2c3e3",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/smallcolonies/download/7881682"
+    },
+    {
+        "name":  "SmallColonies ME for Minecolonies",
+        "file":  "smallcoloniesme-1.21.1-v2.0C.jar",
+        "size":  3729333,
+        "sha256":  "bd1a3878d8f03da76611907f98a49d6f0ff295c42c37b3ebd39bb6278ff3390a",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/smallcolonies-me/download/10395464"
+    },
+    {
+        "name":  "Twilight Forest: Modern Ghasts",
+        "file":  "TF-Modern-Ghasts-1.0-1.21.1-neoforge.jar",
+        "size":  22385,
+        "sha256":  "0a6ad9700bd3dedb6b3fb127dffb419a2ea71ff54f2901798cc7442d17a648ce",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/twilight-forest-modern-ghasts/download/8436978"
+    },
+    {
+        "name":  "Twilight Forest - Ascension",
+        "file":  "tfascension-1.21.1-1.2.0.jar",
+        "size":  1502393,
+        "sha256":  "41d5266230bc23773c02c8c24f53246505626f9c8b6750e941582eb5be7be256",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/twilight-forest-ascension/download/10523463"
+    },
+    {
+        "name":  "Epic Fight × Twilight Forest",
+        "file":  "TwilightForestEFCompat-1.1.9.Fix.1.R.1-1.21.1-Neoforge.jar",
+        "size":  13310848,
+        "sha256":  "b5a5bfc94c33898255a631625dd5d8d1d21685d7bb9b911098638a5d78a811e7",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/epic-fight-twilight-forest-compat/download/10398606"
+    },
+    {
+        "name":  "UNI-APO-SPAWNS",
+        "file":  "UniversalApothicSpawns-0.3.0-beta.jar",
+        "size":  8555,
+        "sha256":  "15dd14a91f2553cefb86af0a051ce6fae89c59d6a927aeea8d3cf9585c2025b9",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/uni-apo-spawns/download/9509265"
+    },
+    {
+        "name":  "Whaling (Alex\u0027s Mobs)",
+        "file":  "whaling-2.0.0-neoforge-1.21.1.jar",
+        "size":  79789,
+        "sha256":  "18859cdeef48414dc56812e8dbba9a9cd5401e4cbb2acd4b491c422889007103",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/whaling-alexs-mobs/download/8385615"
+    }
+]

@@ -1,0 +1,8 @@
+name = "BetterEnd: New Dawn"
+filename = "BetterEnd-21.0.47.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5f8ae1d816659726bb8137358e6899c7c74bfc35ace6e7715bdeaeb7c9e2d651"
+url = "https://cdn.modrinth.com/data/IcERKldh/versions/HuMQy9JO/BetterEnd-21.0.47.jar"

@@ -1,0 +1,12 @@
+name = "Awakened Mobs"
+filename = "awakenedmobs-1.1.6-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "dde2d97dec25711738bde5ea7608c7d152f8ef2e869f60c6f446c19b87d329e1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9641208
+project-id = 1571679

@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_seed_pouches",
+    "name":  "Seed Pouches",
+    "enabled":  true,
+    "priority":  30,
+    "icon":  "quark:seed_pouch",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "id":  "quark:seed_pouch"
+                               }
+                           ]
+               }
+}

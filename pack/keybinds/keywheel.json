@@ -1,0 +1,290 @@
+{
+  "schema": 3,
+  "compatKeyEvents": true,
+  "armOnRelease": false,
+  "showHud": true,
+  "presetsAdded": [],
+  "activeProfile": 0,
+  "profiles": [
+    {
+      "name": "Profile 1",
+      "active": 0,
+      "pages": [
+        {
+          "name": "Personnage",
+          "count": 5,
+          "slots": {
+            "1": {
+              "keybind": "key.ascensionpets.menu",
+              "label": "Pet ascension",
+              "icon": "ascensionpets:pet_core_1"
+            },
+            "2": {
+              "keybind": "key.epicskills.open_skill_tree",
+              "label": "Compétences",
+              "icon": "iceandfire:dreadwood_sapling"
+            },
+            "3": {
+              "keybind": "key.epicfight.switch_mode",
+              "label": "Mode bagarre ON/OFF",
+              "icon": "epicfight_dd:blood_ritus_dagger"
+            },
+            "0": {
+              "keybind": "key.voxelshift.radial_menu",
+              "label": "Morph",
+              "icon": "minecraft:creeper_head"
+            },
+            "4": {
+              "keybind": "key.togglePerspective"
+            }
+          }
+        },
+        {
+          "name": "Menus",
+          "count": 7,
+          "slots": {
+            "0": {
+              "keybind": "key.voice_chat",
+              "label": "Vocal",
+              "icon": "ars_nouveau:glyph_redstone_signal"
+            },
+            "5": {
+              "keybind": "key.apotheosis.open_world_tier_select",
+              "label": "Niveau de danger",
+              "icon": "minecraft:ominous_bottle"
+            },
+            "1": {
+              "keybind": "key.corpse.death_history",
+              "icon": "born_in_chaos_v1:shattered_skull"
+            },
+            "2": {
+              "keybind": "key.ftbquests.quests",
+              "label": "Quêtes",
+              "icon": "minecraft:written_book"
+            },
+            "3": {
+              "keybind": "key.thaumaturge.thaumonomicon",
+              "label": "Thaumonomicon",
+              "icon": "thaumaturge:thaumonomicon"
+            },
+            "4": {
+              "keybind": "key.ftbteams.open_gui",
+              "icon": "minecraft:player_head"
+            },
+            "6": {
+              "keybind": "key.voxelshift.open_codex",
+              "label": "Tuto Morph",
+              "icon": "minecraft:creeper_head"
+            }
+          }
+        },
+        {
+          "name": "Emotes",
+          "count": 12,
+          "slots": {
+            "0": {
+              "keybind": "quark.emote.facepalm"
+            },
+            "1": {
+              "keybind": "quark.emote.cheer"
+            },
+            "2": {
+              "keybind": "quark.emote.clap"
+            },
+            "3": {
+              "keybind": "quark.emote.headbang"
+            },
+            "4": {
+              "keybind": "quark.emote.no"
+            },
+            "5": {
+              "keybind": "quark.emote.point"
+            },
+            "6": {
+              "keybind": "quark.emote.salute"
+            },
+            "7": {
+              "keybind": "quark.emote.shrug"
+            },
+            "8": {
+              "keybind": "quark.emote.think"
+            },
+            "9": {
+              "keybind": "quark.emote.wave"
+            },
+            "10": {
+              "keybind": "quark.emote.weep"
+            },
+            "11": {
+              "keybind": "quark.emote.yes"
+            }
+          }
+        },
+        {
+          "name": "Toggles",
+          "count": 6,
+          "slots": {
+            "0": {
+              "keybind": "key.apotheosis.toggle_radial_mining",
+              "label": "Apotheosis multiminage",
+              "icon": "minecraft:iron_pickaxe"
+            },
+            "5": {
+              "keybind": "key.apotheosis.toggle_attribute_bonuses",
+              "label": "Apotheosis bottes",
+              "icon": "block_factorys_bosses:dragon_bones_boots"
+            },
+            "1": {
+              "keybind": "artifacts.key.scarf_of_invisibility.toggle",
+              "label": "Collier"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Profile 2",
+      "active": 0,
+      "pages": [
+        {
+          "name": "Page 1",
+          "count": 6,
+          "slots": {}
+        }
+      ]
+    }
+  ],
+  "active": 0,
+  "pages": [
+    {
+      "name": "Personnage",
+      "count": 5,
+      "slots": {
+        "1": {
+          "keybind": "key.ascensionpets.menu",
+          "label": "Pet ascension",
+          "icon": "ascensionpets:pet_core_1"
+        },
+        "2": {
+          "keybind": "key.epicskills.open_skill_tree",
+          "label": "Compétences",
+          "icon": "iceandfire:dreadwood_sapling"
+        },
+        "3": {
+          "keybind": "key.epicfight.switch_mode",
+          "label": "Mode bagarre ON/OFF",
+          "icon": "epicfight_dd:blood_ritus_dagger"
+        },
+        "0": {
+          "keybind": "key.voxelshift.radial_menu",
+          "label": "Morph",
+          "icon": "minecraft:creeper_head"
+        },
+        "4": {
+          "keybind": "key.togglePerspective"
+        }
+      }
+    },
+    {
+      "name": "Menus",
+      "count": 7,
+      "slots": {
+        "0": {
+          "keybind": "key.voice_chat",
+          "label": "Vocal",
+          "icon": "ars_nouveau:glyph_redstone_signal"
+        },
+        "5": {
+          "keybind": "key.apotheosis.open_world_tier_select",
+          "label": "Niveau de danger",
+          "icon": "minecraft:ominous_bottle"
+        },
+        "1": {
+          "keybind": "key.corpse.death_history",
+          "icon": "born_in_chaos_v1:shattered_skull"
+        },
+        "2": {
+          "keybind": "key.ftbquests.quests",
+          "label": "Quêtes",
+          "icon": "minecraft:written_book"
+        },
+        "3": {
+          "keybind": "key.thaumaturge.thaumonomicon",
+          "label": "Thaumonomicon",
+          "icon": "thaumaturge:thaumonomicon"
+        },
+        "4": {
+          "keybind": "key.ftbteams.open_gui",
+          "icon": "minecraft:player_head"
+        },
+        "6": {
+          "keybind": "key.voxelshift.open_codex",
+          "label": "Tuto Morph",
+          "icon": "minecraft:creeper_head"
+        }
+      }
+    },
+    {
+      "name": "Emotes",
+      "count": 12,
+      "slots": {
+        "0": {
+          "keybind": "quark.emote.facepalm"
+        },
+        "1": {
+          "keybind": "quark.emote.cheer"
+        },
+        "2": {
+          "keybind": "quark.emote.clap"
+        },
+        "3": {
+          "keybind": "quark.emote.headbang"
+        },
+        "4": {
+          "keybind": "quark.emote.no"
+        },
+        "5": {
+          "keybind": "quark.emote.point"
+        },
+        "6": {
+          "keybind": "quark.emote.salute"
+        },
+        "7": {
+          "keybind": "quark.emote.shrug"
+        },
+        "8": {
+          "keybind": "quark.emote.think"
+        },
+        "9": {
+          "keybind": "quark.emote.wave"
+        },
+        "10": {
+          "keybind": "quark.emote.weep"
+        },
+        "11": {
+          "keybind": "quark.emote.yes"
+        }
+      }
+    },
+    {
+      "name": "Toggles",
+      "count": 6,
+      "slots": {
+        "0": {
+          "keybind": "key.apotheosis.toggle_radial_mining",
+          "label": "Apotheosis multiminage",
+          "icon": "minecraft:iron_pickaxe"
+        },
+        "5": {
+          "keybind": "key.apotheosis.toggle_attribute_bonuses",
+          "label": "Apotheosis bottes",
+          "icon": "block_factorys_bosses:dragon_bones_boots"
+        },
+        "1": {
+          "keybind": "artifacts.key.scarf_of_invisibility.toggle",
+          "label": "Collier"
+        }
+      }
+    }
+  ]
+}

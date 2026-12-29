@@ -1,0 +1,8 @@
+name = "Create: Rubberworks"
+filename = "rubberworks-neoforge-1.21.1-1.1.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6726670c7cbd3b6ab78029cc3e84e085c71ca5748df1021bc05769c7a254071b"
+url = "https://edge.forgecdn.net/files/10370/230/rubberworks-neoforge-1.21.1-1.1.6.jar"

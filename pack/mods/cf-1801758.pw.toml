@@ -1,0 +1,8 @@
+name = "Thaumaturge Tech Compats"
+filename = "ThaumaturgeTechCompats-1.21.1-1.0.13-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f4ca7054613c3fd534311d3dee36fff3b358f53188ffb28041be23c3befd82cf"
+url = "https://edge.forgecdn.net/files/10669/230/ThaumaturgeTechCompats-1.21.1-1.0.13-NeoForge.jar"

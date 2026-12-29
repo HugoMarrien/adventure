@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_saplings",
+    "name":  "Saplings",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:oak_sapling",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:saplings"
+                               },
+                               {
+                                   "item_path_ends_with":  "_sapling"
+                               }
+                           ]
+               }
+}

@@ -1,0 +1,8 @@
+name = "Integrated Simply Swords"
+filename = "integrated_simply_swords-1.4.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6cc6ae2c3d18a1970e1d29cf6f0c4cd700619d32caa787f725cb22cd552e3da6"
+url = "https://cdn.modrinth.com/data/X6XpwjH5/versions/3n9GNXGh/integrated_simply_swords-1.4.0%2B1.21.1-neoforge.jar"

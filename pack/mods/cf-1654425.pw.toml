@@ -1,0 +1,8 @@
+name = "Laputa : Skybound"
+filename = "Laputa for Neoforge 1.21.1 (v1.0.2).jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f8588447c944d3382781e0157fd71595bfe36af33a968290366e5cbb0bc9de20"
+url = "https://cdn.modrinth.com/data/VXjF2ICr/versions/WOTQe4ko/Laputa%20for%20Neoforge%201.21.1%20%28v1.0.2%29.jar"

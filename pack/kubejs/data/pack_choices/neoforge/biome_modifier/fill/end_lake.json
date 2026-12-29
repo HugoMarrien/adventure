@@ -1,0 +1,36 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#pack:group/end_lake",
+ "spawners": [
+  {
+   "type": "betterend:end_slime",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "moremonstersanimals:void_whale",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "betterend:dragonfly",
+   "weight": 50,
+   "minCount": 1,
+   "maxCount": 5
+  },
+  {
+   "type": "betterend:end_fish",
+   "weight": 35,
+   "minCount": 2,
+   "maxCount": 8
+  },
+  {
+   "type": "betterend:cubozoa",
+   "weight": 50,
+   "minCount": 3,
+   "maxCount": 8
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+#Enable passive & active mob abilities (Blaze firebolt, Ghast fireball, Enderman blink, Bee flight, water/fire traits, etc.).
+enableMobAbilities = true
+#Allow small morphed mobs (< 0.8 blocks wide) while crouching to squeeze past Iron Bars, Fences, and Doors.
+enableGapPhasing = true
+#Enable short-range Voxel Transfer marker warp (J) and instant blink (H / Shift+J).
+enableTransferTeleport = true
+#Maximum block distance for Voxel Transfer projection.
+# Default: 24
+# Range: 6 ~ 48
+transferRange = 24
+#Explosion power of Ghast morph fireballs.
+# Default: 1
+# Range: 1 ~ 3
+ghastFireballPower = 1
+#Multiplier for active mob ability cooldowns (1.0 = default 10s Blaze/Ghast fireball cooldown).
+# Default: 1.0
+# Range: 0.1 ~ 3.0
+abilityCooldownScale = 1.0
+#Maximum third-person mouse wheel camera zoom distance when pressing F5.
+# Default: 24.0
+# Range: 6.0 ~ 48.0
+maxF5Zoom = 24.0

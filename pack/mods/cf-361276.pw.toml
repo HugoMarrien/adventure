@@ -1,0 +1,8 @@
+name = "Lootr (Forge & NeoForge)"
+filename = "lootr-neoforge-1.21.1-1.11.38.128.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "88d46dc29d9f269ece5d1887113ae82bf5612200627adc80c7d504c64dcc404d"
+url = "https://cdn.modrinth.com/data/EltpO5cN/versions/ptToQiRD/lootr-neoforge-1.21.1-1.11.38.128.jar"

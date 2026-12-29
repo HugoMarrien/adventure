@@ -1,0 +1,8 @@
+name = "Integrated Patches"
+filename = "integrated_patches-v1.3.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "043d857dd6a101a4ee90c45cfa1031813313a62d82c56253cf6eb3f128b6998b"
+url = "https://cdn.modrinth.com/data/Yysh5NsL/versions/vz1717Cz/integrated_patches%20v1.3.0-1.21.1.jar"

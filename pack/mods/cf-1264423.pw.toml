@@ -1,0 +1,8 @@
+name = "BaguetteLib"
+filename = "baguettelib-1.21.1-NeoForge-2.0.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5d1a394e28b9b18f8b7a6fe76005136d0e9c0339657e8ee5f44e462a9dd14b0d"
+url = "https://cdn.modrinth.com/data/OfKzpbRU/versions/uo6luGMV/baguettelib-1.21.1-NeoForge-2.0.9.jar"

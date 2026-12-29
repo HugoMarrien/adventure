@@ -1,0 +1,8 @@
+name = "Redirected"
+filename = "redirected-2.0.1-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "93f8db91b6e51322bfda9851419e33c6a28406e206286b5b294f96cbb1e037ba"
+url = "https://cdn.modrinth.com/data/hhnR8xqU/versions/pXGlNbru/redirected-2.0.1%2B1.21.1-neoforge.jar"

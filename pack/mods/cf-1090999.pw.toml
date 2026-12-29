@@ -1,0 +1,8 @@
+name = "AddonsLib"
+filename = "addonslib-neoforge-1.21.1-1.14.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "788323e3a19258a073112f3b89161d51f3f9e283eee8d662a8c61c428fea8639"
+url = "https://cdn.modrinth.com/data/cl5ec0Qm/versions/7SEGJEQj/addonslib-neoforge-1.21.1-1.14.jar"

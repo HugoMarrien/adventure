@@ -1,0 +1,8 @@
+name = "Jade: Ars Nouveau Progress Bars | Ritual Timers, Source Jars & Imbuement"
+filename = "jade-ars-nouveau-progress-1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "06bdd5fb39d69932761793b6db91787c874bc4e2e73254819011ddba5f306adb"
+url = "https://edge.forgecdn.net/files/9645/335/jade-ars-nouveau-progress-1.0-neoforge-1.21.1.jar"

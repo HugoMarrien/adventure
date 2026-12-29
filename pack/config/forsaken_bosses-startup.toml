@@ -1,0 +1,324 @@
+#Multipliers on top of the per-boss values below. 1.0 = unchanged.
+[global]
+	#Multiplies the health of every boss.
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	healthMultiplier = 1.0
+	#Multiplies the damage of every boss.
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	damageMultiplier = 1.0
+
+#Balancing for bellwether.
+[bellwether]
+	#Maximum health in half-hearts (20 = ten hearts). Default 400.
+	# Default: 400.0
+	# Range: 1.0 ~ 100000.0
+	health = 400.0
+	#Damage multiplier for everything this boss does: bites, slams, projectiles, hazards. 1.0 = stock, 0.5 = half, 2.0 = double.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	damageMultiplier = 1.0
+
+#Balancing for stiltmother.
+[stiltmother]
+	#Maximum health in half-hearts (20 = ten hearts). Default 450.
+	# Default: 450.0
+	# Range: 1.0 ~ 100000.0
+	health = 450.0
+	#Damage multiplier for everything this boss does: bites, slams, projectiles, hazards. 1.0 = stock, 0.5 = half, 2.0 = double.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	damageMultiplier = 1.0
+
+#Balancing for hollow_twin.
+[hollow_twin]
+	#Maximum health in half-hearts (20 = ten hearts). Default 260.
+	# Default: 260.0
+	# Range: 1.0 ~ 100000.0
+	health = 260.0
+	#Damage multiplier for everything this boss does: bites, slams, projectiles, hazards. 1.0 = stock, 0.5 = half, 2.0 = double.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	damageMultiplier = 1.0
+
+#Balancing for carrion_condor.
+[carrion_condor]
+	#Maximum health in half-hearts (20 = ten hearts). Default 400.
+	# Default: 400.0
+	# Range: 1.0 ~ 100000.0
+	health = 400.0
+	#Damage multiplier for everything this boss does: bites, slams, projectiles, hazards. 1.0 = stock, 0.5 = half, 2.0 = double.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	damageMultiplier = 1.0
+
+#Balancing for fathom_kraken.
+[fathom_kraken]
+	#Maximum health in half-hearts (20 = ten hearts). Default 520.
+	# Default: 520.0
+	# Range: 1.0 ~ 100000.0
+	health = 520.0
+	#Damage multiplier for everything this boss does: bites, slams, projectiles, hazards. 1.0 = stock, 0.5 = half, 2.0 = double.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	damageMultiplier = 1.0
+
+#Balancing for frost_lord.
+[frost_lord]
+	#Maximum health in half-hearts (20 = ten hearts). Default 640.
+	# Default: 640.0
+	# Range: 1.0 ~ 100000.0
+	health = 640.0
+	#Damage multiplier for everything this boss does: bites, slams, projectiles, hazards. 1.0 = stock, 0.5 = half, 2.0 = double.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	damageMultiplier = 1.0
+
+#Balancing for undermaw.
+[undermaw]
+	#Maximum health in half-hearts (20 = ten hearts). Default 900.
+	# Default: 900.0
+	# Range: 1.0 ~ 100000.0
+	health = 900.0
+	#Damage multiplier for everything this boss does: bites, slams, projectiles, hazards. 1.0 = stock, 0.5 = half, 2.0 = double.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	damageMultiplier = 1.0
+
+#Balancing for pale_hunger.
+[pale_hunger]
+	#Maximum health in half-hearts (20 = ten hearts). Default 600.
+	# Default: 600.0
+	# Range: 1.0 ~ 100000.0
+	health = 600.0
+	#Damage multiplier for everything this boss does: bites, slams, projectiles, hazards. 1.0 = stock, 0.5 = half, 2.0 = double.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	damageMultiplier = 1.0
+
+#Balancing for spore_warden.
+[spore_warden]
+	#Maximum health in half-hearts (20 = ten hearts). Default 660.
+	# Default: 660.0
+	# Range: 1.0 ~ 100000.0
+	health = 660.0
+	#Damage multiplier for everything this boss does: bites, slams, projectiles, hazards. 1.0 = stock, 0.5 = half, 2.0 = double.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	damageMultiplier = 1.0
+
+#Balancing for dune_sovereign.
+[dune_sovereign]
+	#Maximum health in half-hearts (20 = ten hearts). Default 650.
+	# Default: 650.0
+	# Range: 1.0 ~ 100000.0
+	health = 650.0
+	#Damage multiplier for everything this boss does: bites, slams, projectiles, hazards. 1.0 = stock, 0.5 = half, 2.0 = double.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	damageMultiplier = 1.0
+
+	[items.heart_bell]
+		#Damage of the Heart-Bell toll to creatures in its ring. Default 8.0.
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		damage = 8.0
+		#Damage of the toll to undead. Default 14.0.
+		# Default: 14.0
+		# Range: 0.0 ~ 1000.0
+		undeadDamage = 14.0
+		#Radius of the toll in blocks. Default 8.0.
+		# Default: 8.0
+		# Range: 1.0 ~ 64.0
+		radius = 8.0
+		#Cooldown in ticks (20 = one second). Default 300.
+		# Default: 300
+		# Range: 0 ~ 72000
+		cooldownTicks = 300
+
+	[items.weavers_spinneret]
+		#How far the silk line reaches, in blocks. Default 34.0.
+		# Default: 34.0
+		# Range: 4.0 ~ 128.0
+		range = 34.0
+		#Cooldown after a hit, in ticks. Default 30.
+		# Default: 30
+		# Range: 0 ~ 72000
+		cooldownTicks = 30
+		#Cooldown after a miss, in ticks. Default 12.
+		# Default: 12
+		# Range: 0 ~ 72000
+		missCooldownTicks = 12
+
+	[items.hollow_mirror]
+		#Health of your mirror twin (half-hearts). Default 60.0.
+		# Default: 60.0
+		# Range: 1.0 ~ 10000.0
+		echoHealth = 60.0
+		#Armour of your mirror twin. Default 14.0.
+		# Default: 14.0
+		# Range: 0.0 ~ 30.0
+		echoArmor = 14.0
+		#Damage of your mirror twin per strike. Default 10.0.
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		echoDamage = 10.0
+		#How long the twin stays, in ticks. Default 1200.
+		# Default: 1200
+		# Range: 20 ~ 72000
+		echoLifetimeTicks = 1200
+		#Damage of the shard burst when the twin shatters. Default 8.0.
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		shatterDamage = 8.0
+		#Cooldown in ticks. Default 1200.
+		# Default: 1200
+		# Range: 0 ~ 72000
+		cooldownTicks = 1200
+
+	[items.condor_pinion]
+		#Longest glide, in ticks. Default 120.
+		# Default: 120
+		# Range: 20 ~ 72000
+		flightTicks = 120
+		#Rest after a flight, in ticks. Default 200.
+		# Default: 200
+		# Range: 0 ~ 72000
+		restTicks = 200
+
+	[items.kraken_siphon]
+		#Range of the water jet on land, in blocks. Default 14.0.
+		# Default: 14.0
+		# Range: 2.0 ~ 64.0
+		jetRange = 14.0
+		#Jet damage to most hostile creatures. Default 2.0.
+		# Default: 2.0
+		# Range: 0.0 ~ 1000.0
+		monsterDamage = 2.0
+		#Jet damage to creatures that hate water (Blaze, Enderman ...). Default 5.0.
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		waterHaterDamage = 5.0
+		#Durability (needs a game restart; shown on new items). Default 480.
+		# Default: 480
+		# Range: 1 ~ 100000
+		durability = 480
+
+	[items.heart_of_winter]
+		#Damage of each spike of the Rime Line. Default 10.0.
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		spikeDamage = 10.0
+		#Cooldown of the Rime Line, in ticks. Default 50.
+		# Default: 50
+		# Range: 0 ~ 72000
+		lineCooldownTicks = 50
+		#Cooldown of Winter's Grasp, in ticks. Default 300.
+		# Default: 300
+		# Range: 0 ~ 72000
+		graspCooldownTicks = 300
+
+	[items.wyrmfang_auger]
+		#Damage to creatures you bore through (every few ticks). Default 5.0.
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		grindDamage = 5.0
+		#Damage of the burst when you break out of the ground. Default 12.0.
+		# Default: 12.0
+		# Range: 0.0 ~ 1000.0
+		burstDamage = 12.0
+		#Longest dive, in ticks. Default 160.
+		# Default: 160
+		# Range: 20 ~ 72000
+		maxDiveTicks = 160
+		#Cooldown after a dive, in ticks. Default 120.
+		# Default: 120
+		# Range: 0 ~ 72000
+		cooldownTicks = 120
+		#Durability (needs a game restart; shown on new items). Default 640.
+		# Default: 640
+		# Range: 1 ~ 100000
+		durability = 640
+
+	[items.pale_antler]
+		#How long the Stalk fog lasts, in ticks. Default 120.
+		# Default: 120
+		# Range: 20 ~ 72000
+		stalkTicks = 120
+		#Cooldown of the Stalk, in ticks. Default 500.
+		# Default: 500
+		# Range: 0 ~ 72000
+		stalkCooldownTicks = 500
+		#Damage multiplier of the ambush hit out of the fog. Default 2.0.
+		# Default: 2.0
+		# Range: 1.0 ~ 20.0
+		ambushMultiplier = 2.0
+		#Flat damage added to the ambush hit. Default 6.0.
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		ambushBonus = 6.0
+		#Radius of the Famine Howl, in blocks. Default 10.0.
+		# Default: 10.0
+		# Range: 2.0 ~ 64.0
+		howlRadius = 10.0
+		#Cooldown of the Famine Howl, in ticks. Default 400.
+		# Default: 400
+		# Range: 0 ~ 72000
+		howlCooldownTicks = 400
+
+	[items.mycelial_crozier]
+		#Impact damage of each bouncing Spore Orb. Default 9.0.
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		orbDamage = 9.0
+		#Cooldown of Spore Volley, in ticks. Default 40.
+		# Default: 40
+		# Range: 0 ~ 72000
+		orbCooldownTicks = 40
+		#Damage dealt by erupting Root Surge cages. Default 8.0.
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		rootDamage = 8.0
+		#Radius of Root Surge, in blocks. Default 8.0.
+		# Default: 8.0
+		# Range: 2.0 ~ 64.0
+		rootRadius = 8.0
+		#Cooldown of Root Surge, in ticks. Default 280.
+		# Default: 280
+		# Range: 0 ~ 72000
+		rootCooldownTicks = 280
+		#Duration of Fungal Regeneration from Root Surge, in ticks. Default 80.
+		# Default: 80
+		# Range: 0 ~ 72000
+		regenTicks = 80
+		#Durability (needs a game restart; shown on new items). Default 360.
+		# Default: 360
+		# Range: 1 ~ 100000
+		durability = 360
+
+	[items.sun_glass_scepter]
+		#Impact damage of each fired Glass Shard. Default 7.5.
+		# Default: 7.5
+		# Range: 0.0 ~ 1000.0
+		shardDamage = 7.5
+		#Cooldown of Glass Volley, in ticks. Default 30.
+		# Default: 30
+		# Range: 0 ~ 72000
+		shardCooldownTicks = 30
+		#Damage of each falling Glass Rain shard. Default 9.0.
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		rainDamage = 9.0
+		#Radius of Glass Rain, in blocks. Default 4.5.
+		# Default: 4.5
+		# Range: 2.0 ~ 64.0
+		rainRadius = 4.5
+		#Cooldown of Glass Rain, in ticks. Default 240.
+		# Default: 240
+		# Range: 0 ~ 72000
+		rainCooldownTicks = 240
+		#Durability (needs a game restart; shown on new items). Default 400.
+		# Default: 400
+		# Range: 1 ~ 100000
+		durability = 400

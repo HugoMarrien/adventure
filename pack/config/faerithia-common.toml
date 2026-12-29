@@ -1,0 +1,72 @@
+#Fae Sparks consumed per Waygate trip. 0 = free.
+# Default: 1
+# Range: 0 ~ 64
+waygateCost = 1
+#Seconds a player must wait between Waygate trips.
+# Default: 30
+# Range: 0 ~ 3600
+waygateCooldownSeconds = 30
+#Block Waygate travel shortly after taking damage, near a boss, or near a Champion.
+waygateBlockInCombat = true
+#Chance (0 to 1) that a hostile Faerithia mob spawns as a Champion. 0.04 = 4%.
+# Default: 0.04
+# Range: 0.0 ~ 1.0
+championChance = 0.04
+#Maximum Champions allowed within 64 blocks of each other.
+# Default: 1
+# Range: 0 ~ 16
+championMaxNearby = 1
+#Champion health compared to the normal mob.
+# Default: 3.0
+# Range: 1.0 ~ 50.0
+championHealthMultiplier = 3.0
+#Champion damage compared to the normal mob.
+# Default: 1.5
+# Range: 1.0 ~ 20.0
+championDamageMultiplier = 1.5
+#Multiplies every boss's health. 1.0 is the default (tougher than the Wither).
+# Default: 1.0
+# Range: 0.1 ~ 50.0
+bossHealthMultiplier = 1.0
+#Multiplies every boss's damage.
+# Default: 1.0
+# Range: 0.1 ~ 50.0
+bossDamageMultiplier = 1.0
+#Extra boss health for each additional player nearby when it is summoned. 0.5 = +50% per extra player.
+# Default: 0.5
+# Range: 0.0 ~ 10.0
+bossHealthPerExtraPlayer = 0.0
+#Boss health when only ONE player is at the altar, compared to the normal amount. 0.65 = 35% less. Set to 1.0 for no solo discount.
+# Default: 0.65
+# Range: 0.1 ~ 5.0
+bossSoloHealthMultiplier = 0.65
+#Boss damage when only ONE player is at the altar. 0.7 = 30% less.
+# Default: 0.7
+# Range: 0.1 ~ 5.0
+bossSoloDamageMultiplier = 0.7
+#Extra boss damage for each additional player nearby when it is summoned. 0.1 = +10% per extra player.
+# Default: 0.1
+# Range: 0.0 ~ 5.0
+bossDamagePerExtraPlayer = 0.0
+#Multiplayer only: a player who would die in a boss fight becomes a ghost instead, and a living friend can revive them.
+bossRevive = true
+#How many seconds a friend must stand by a fallen player's light to revive them.
+# Default: 4
+# Range: 1 ~ 60
+bossReviveSeconds = 4
+#How long after a Leviathan fight ends the Sunken Temple rebuilds itself. 0 = never.
+# Default: 90
+# Range: 0 ~ 36000
+templeRebuildSeconds = 90
+#Storm Wyrm only: multiplies its health, on top of bossHealthMultiplier. 1.0 = 900 health (585 for a lone player). Lower is easier.
+# Default: 1.0
+# Range: 0.1 ~ 20.0
+stormWyrmHealthMultiplier = 1.0
+#Storm Wyrm only: multiplies the damage of all its attacks, on top of bossDamageMultiplier. Lower is easier.
+# Default: 1.0
+# Range: 0.1 ~ 20.0
+stormWyrmDamageMultiplier = 1.0
+#Storm Wyrm only: how fast it flies and dives. 1.0 is normal, 0.7 is clearly slower, 1.5 is frantic.
+# Default: 1.0
+# Range: 0.3 ~ 3.0
+stormWyrmSpeedMultiplier = 1.0

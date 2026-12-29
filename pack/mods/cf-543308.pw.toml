@@ -1,0 +1,8 @@
+name = "Does It Tick?"
+filename = "does_it_tick-2.0.2-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c568ad6835e6899c450324010af5a8aba0bee01c2cd4f2952c8cfc479e72f713"
+url = "https://cdn.modrinth.com/data/vmg6jaPW/versions/QJLQ5pRI/does_it_tick-2.0.2%2B1.21.1-neoforge.jar"

@@ -1,0 +1,8 @@
+name = "Apotheosis Boss Scaling"
+filename = "apothboss_scaling-0.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "4414e777955213e946e82b283390319548e3396c623b4e44608a91c193e5dd51"
+url = "https://edge.forgecdn.net/files/9753/205/apothboss_scaling-0.1.0.jar"

@@ -1,0 +1,8 @@
+name = "Goblin Traders"
+filename = "goblintraders-neoforge-1.21.1-1.11.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "523aebc80baab377072fe26c5ff9d1c3649764f185131e7849acd99833d406dd"
+url = "https://edge.forgecdn.net/files/6427/515/goblintraders-neoforge-1.21.1-1.11.2.jar"

@@ -1,0 +1,3 @@
+[edible]
+	#Items that get an edible copy (crafted with sugar) while edible_everything is off in config/ThaumaturgeTechCompats/thaumaturgetechcompats-compats.toml, for example "minecraft:stick". Ids of items that do not exist, that are already edible or that are air are ignored with a warning. Needs a game restart.
+	extra_items = []

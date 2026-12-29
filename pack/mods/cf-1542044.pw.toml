@@ -1,0 +1,8 @@
+name = "Epic Fight - Mod Compat"
+filename = "epicfightcompat-1.1.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "df4df816cf8b8faab48bd0e5ca74b5943a8d00d48e8869136626d3e6598b74fa"
+url = "https://cdn.modrinth.com/data/hjgBurqe/versions/tI0fnvPU/epicfightcompat-1.1.0-mc1.21.1-neoforge.jar"

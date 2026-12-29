@@ -1,0 +1,8 @@
+name = "NetherPortalFix"
+filename = "netherportalfix-neoforge-1.21.1-21.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c1077de0c7f1ff5289d1852e0674d9c477247d4318c9809b21c60e56a31ae31a"
+url = "https://edge.forgecdn.net/files/5623/547/netherportalfix-neoforge-1.21.1-21.1.1.jar"

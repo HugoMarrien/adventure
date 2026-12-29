@@ -1,0 +1,8 @@
+name = "Thaumaturge Tinkerer (Thaumic Tinkerer)"
+filename = "thaumaturge_tinkerer-1.21.1-0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e635ef2086279f94e217e76dcc288c26bfc8b1210a172ced7ed9cc443d43a459"
+url = "https://edge.forgecdn.net/files/9905/587/thaumaturge_tinkerer-1.21.1-0.5.jar"

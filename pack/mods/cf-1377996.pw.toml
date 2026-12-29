@@ -1,0 +1,12 @@
+name = "Ancient Structures: Chinese"
+filename = "aschinese-neoforge-1.21.1-0.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a4149066eaa0394686594bc2a314bf06e319b18bfeab5932038fd43809294395"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9494718
+project-id = 1377996

@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_knowledge_fragments",
+    "name":  "Knowledge Fragments",
+    "enabled":  true,
+    "priority":  30,
+    "icon":  "echo_warrior:knowledge_fragment",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "id":  "echo_warrior:knowledge_fragment"
+                               }
+                           ]
+               }
+}

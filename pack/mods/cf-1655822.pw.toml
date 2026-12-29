@@ -1,0 +1,8 @@
+name = "Ultimate Ponder Additions"
+filename = "Ultimate Ponder Additions-1.21.1-1.4.0-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e4951e0d4b2de439ad7664f6cdd6c59c992afff05b0a0dbd12261cc9e573b53c"
+url = "https://edge.forgecdn.net/files/8703/593/Ultimate%20Ponder%20Additions-1.21.1-1.4.0-NeoForge.jar"

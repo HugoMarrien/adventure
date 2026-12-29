@@ -1,0 +1,16 @@
+{
+    "schema_version":  1,
+    "id":  "pack_deco_createdeco",
+    "name":  "Create Deco",
+    "enabled":  true,
+    "priority":  -30,
+    "icon":  "minecraft:copper_block",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "namespace":  "createdeco"
+                               }
+                           ]
+               }
+}

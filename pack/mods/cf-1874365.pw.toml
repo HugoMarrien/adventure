@@ -1,0 +1,8 @@
+name = "ApotheosisJS"
+filename = "apotheosisjs-1.21.1-neoforge-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d89dcac9a2fcc480b88561686b9c2b4fece6ec8d29256097eecee010a6a825d6"
+url = "https://edge.forgecdn.net/files/10300/201/apotheosisjs-1.21.1-neoforge-1.0.0.jar"

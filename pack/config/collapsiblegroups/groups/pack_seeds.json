@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_seeds",
+    "name":  "Seeds",
+    "enabled":  true,
+    "priority":  -12,
+    "icon":  "minecraft:wheat_seeds",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "c:seeds"
+                               },
+                               {
+                                   "item_path_ends_with":  "_seeds"
+                               }
+                           ]
+               }
+}

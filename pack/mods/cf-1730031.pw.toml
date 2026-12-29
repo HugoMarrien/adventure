@@ -1,0 +1,8 @@
+name = "Ars Nouveau Performance Optimization"
+filename = "ArsNouveauPerformanceOptimization-1.21.1-1.5.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "fe3593008b05e5cdec60b155214a84c6a38a7915f5eeb8012b61076e7f694934"
+url = "https://edge.forgecdn.net/files/10642/126/ArsNouveauPerformanceOptimization-1.21.1-1.5.5.jar"

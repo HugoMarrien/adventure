@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_planks",
+    "name":  "Planks",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:oak_planks",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:planks"
+                               },
+                               {
+                                   "item_path_ends_with":  "_planks"
+                               }
+                           ]
+               }
+}

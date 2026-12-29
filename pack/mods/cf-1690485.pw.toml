@@ -1,0 +1,8 @@
+name = "Accessories Compat: Elytra & Totem"
+filename = "AccessoriesCompatVanilla-1.0.4-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e96533232b0ead5e9a10cf223418303beddee58cc06faefc41dced2eddf18cf3"
+url = "https://cdn.modrinth.com/data/qWoiYCbs/versions/GGU6F1wa/AccessoriesCompatVanilla-1.0.4%2B1.21.1-neoforge.jar"

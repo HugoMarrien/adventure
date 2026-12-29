@@ -1,0 +1,8 @@
+name = "Royal Variations"
+filename = "royal-variations-NeoForge-_1.21.1_2.0.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "cf88feec63f7c6f704b37d9771e4c83be903027551fadd8b5437a67c351eabd6"
+url = "https://edge.forgecdn.net/files/9428/165/royal-variations-NeoForge-_1.21.1_2.0.7.jar"

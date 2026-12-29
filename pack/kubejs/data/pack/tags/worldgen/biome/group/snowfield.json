@@ -1,0 +1,28 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:auroral_garden",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:cold_desert",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:wintry_origin_valley",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:shattered_glacier",
+   "required": false
+  },
+  {
+   "id": "minecraft:ice_spikes",
+   "required": false
+  },
+  {
+   "id": "minecraft:snowy_plains",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+name = "Aether Dragon"
+filename = "aether_dragon-1.4.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "546483d8c8723a5e452774072de7bc5127dda936f372a33247b29be09ed97ecf"
+url = "https://edge.forgecdn.net/files/9750/22/aether_dragon-1.4.3.jar"

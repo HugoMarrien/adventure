@@ -1,0 +1,116 @@
+{
+ "values": [
+  {
+   "id": "ars_zero:blight_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:aspen_glade",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:dead_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:jacaranda_glade",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:mediterranean_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:old_growth_dead_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:ominous_woods",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:origin_valley",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:pumpkin_patch",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:redwood_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowblossom_grove",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:allium_shrubland",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:amaranth_grassland",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:aspen_boreal",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:coconino_meadow",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:ebony_woods",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:orchard",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:overgrowth_woodlands",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:redwood_thicket",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:rose_fields",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:sakura_grove",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:weeping_witch_forest",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:zelkova_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:dappled_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:meadow",
+   "required": false
+  },
+  {
+   "id": "minecraft:pale_garden",
+   "required": false
+  },
+  {
+   "id": "minecraft:sunflower_plains",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:magical_forest",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+name = "KubeJS Minecolonies Events"
+filename = "kubejsminecolonies-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "0b9b0dfced14ebe6165fa17df76d5be4113d2f9165a9a463895af9c6f3fb0edf"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 7686293
+project-id = 1400413

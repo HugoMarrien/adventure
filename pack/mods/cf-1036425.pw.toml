@@ -1,0 +1,8 @@
+name = "Epic Fight - Rapier Moveset Addon"
+filename = "refm-0.3.13-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c7ef49618133500735fff5bd2aa7a11f5b1a7457e928f1c5aaf40e5f38f3e79e"
+url = "https://cdn.modrinth.com/data/ivpOJhFM/versions/LxlqLOD2/refm-0.3.13-1.21.1.jar"

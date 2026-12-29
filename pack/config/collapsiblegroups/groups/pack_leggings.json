@@ -1,0 +1,19 @@
+{
+    "schema_version":  1,
+    "id":  "pack_leggings",
+    "name":  "Leggings",
+    "enabled":  true,
+    "priority":  -10,
+    "icon":  "minecraft:iron_leggings",
+    "filter":  {
+                   "any":  [
+                               {
+                                   "type":  "item",
+                                   "tag":  "minecraft:leg_armor"
+                               },
+                               {
+                                   "item_path_ends_with":  "_leggings"
+                               }
+                           ]
+               }
+}

@@ -1,0 +1,8 @@
+name = "Nether Trials & Chambers"
+filename = "HellishTrials-neoforge-1.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7f28724652eedd275970455e37629758f7279bd3918a4f1d852676dcf392db63"
+url = "https://cdn.modrinth.com/data/Wws4qHxK/versions/1dy6PZgZ/HellishTrials-neoforge-1.0.5.jar"
