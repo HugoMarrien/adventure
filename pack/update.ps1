@@ -127,4 +127,37 @@ if ($code -eq 0) {
         }
     } catch { Write-Output "Could not set the standard keys: $($_.Exception.Message)" }     # never a reason to stop the game
 }
+# 4. The pack's server, added once at the top of the player's own server list (servers.dat).
+#    server-applied.txt remembers the address, so a player who removes the server does not get it back.
+if ($code -eq 0 -and (Test-Path -LiteralPath "$game\server.txt")) {
+    try {
+        $utf8 = New-Object Text.UTF8Encoding($false); $latin = [Text.Encoding]::GetEncoding(28591); $dat = "$game\servers.dat"
+        $name, $ip = [IO.File]::ReadAllLines("$game\server.txt")
+        $done = if (Test-Path -LiteralPath "$game\server-applied.txt") { [IO.File]::ReadAllText("$game\server-applied.txt").Trim() } else { '' }
+        if ($ip -and $done -ne $ip) {
+            $old = if (Test-Path -LiteralPath $dat) { [IO.File]::ReadAllBytes($dat) } else { [byte[]](@(10, 0, 0, 9, 0, 7) + $utf8.GetBytes('servers') + @(10, 0, 0, 0, 0, 0)) }
+            $text = $latin.GetString($old); $known = $true
+            if (-not $text.Contains($ip)) {
+                # the file is one list named "servers": 13 bytes, the kind of its items, their number (4 bytes), the items
+                $known = $old.Length -ge 19 -and $text.StartsWith("$([char]10)$([char]0)$([char]0)$([char]9)$([char]0)$([char]7)servers") -and $old[13] -in 0, 10
+                if ($known) {
+                    $n = ([int]$old[14] -shl 24) + ([int]$old[15] -shl 16) + ([int]$old[16] -shl 8) + $old[17] + 1
+                    $out = New-Object IO.MemoryStream
+                    $add = { param([byte[]]$b) $out.Write($b, 0, $b.Length) }
+                    & $add $old[0..12]
+                    & $add (10, ($n -shr 24), (($n -shr 16) -band 255), (($n -shr 8) -band 255), ($n -band 255))
+                    foreach ($p in @('name', $name), @('ip', $ip)) {
+                        $v = $utf8.GetBytes($p[1])
+                        & $add (8, 0, $p[0].Length); & $add $utf8.GetBytes($p[0]); & $add (($v.Length -shr 8), ($v.Length -band 255)); & $add $v
+                    }
+                    & $add 0
+                    & $add $old[18..($old.Length - 1)]
+                    [IO.File]::WriteAllBytes("$dat.new", $out.ToArray())
+                    Move-Item -LiteralPath "$dat.new" $dat -Force -ErrorAction Stop
+                } else { Write-Output 'The server list has an unknown form and was left as it is.' }
+            }
+            if ($known) { [IO.File]::WriteAllText("$game\server-applied.txt", $ip, $utf8) }
+        }
+    } catch { Write-Output "Could not add the server to the list: $($_.Exception.Message)" }     # never a reason to stop the game
+}
 exit $code

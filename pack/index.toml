@@ -10161,5 +10161,14 @@ hash = "9662a59e427031f9005b9f7ce999c78647e83fc4aa37a3f5db075f95083d7c55"
 preserve = true
 
 [[files]]
+file = "server.txt"
+hash = "cfe57b415761e7a7ef0d429fcea95c4606e6b58804c004afd32df0574cc05ffe"
+
+[[files]]
+file = "servers.dat"
+hash = "1c01ec03bcef72fb99e197f07fa09682a5090b792f5fdf9a97f0fe289969fcbd"
+preserve = true
+
+[[files]]
 file = "update.ps1"
-hash = "080600446a81e2fec789442b7f630a9445db478005be35599a5cf25db84c3152"
+hash = "5bb4e70da99f58f89d9e3e09e195ce6288a83eedd160310ae1847097f8d49117"
