@@ -1909,7 +1909,7 @@ hash = "4a9cd37863c26859ac84d949fb46855e1e0d27401611b171353c5d9933c76f26"
 
 [[files]]
 file = "config/badmobs-common.toml"
-hash = "ab9a225fb1451a436bfac078919b2a0de3d14a102b80afbe3367304b9c9d62e7"
+hash = "9a711cce847660ad7e8afe2c95b38eb4e88b53f8e242609d81992a7f3b7e0ea1"
 
 [[files]]
 file = "config/badoptimizations.txt"
@@ -4817,7 +4817,7 @@ hash = "e6bad926a5597933f680b01afd906f7bb3bd95a782f2be088b09c48ee24e636b"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "a41ba347de9e805a3ae29d5bcb0f4500dda08186b66538b6fe191886cd26037b"
+hash = "0cec00462fa8243d1efbde45a0eb7cdddad62ac3727dce780eb8b863c5b42d64"
 
 [[files]]
 file = "config/packperf.properties"
@@ -5277,7 +5277,7 @@ hash = "d72bb539cd973f798cff330aad70c46d22df16c96247bc7e44f1d1386fabbd53"
 
 [[files]]
 file = "config/thaumictwilight-common.toml"
-hash = "d442793300becddfffdec130e5b7cb2ec075ce13b5cfa3b06e2703f8b14967bd"
+hash = "77c24c9fdb4b61ab4d38219762e865abfe22c8317dd6044ec287d004445feb9b"
 
 [[files]]
 file = "config/the_bumblezone/bee_aggression.toml"
@@ -5364,7 +5364,7 @@ hash = "2b9785195a56043869d4a3701c8af5e84901126eff414d21a129b54f36d2e2c1"
 
 [[files]]
 file = "config/voxelshiftfix-common.toml"
-hash = "c11010a6ba9623793a09bbec0ab3d5beb7517fef7c86578f53906454a07b7a50"
+hash = "ce7991df3acc5099fa110117ac2267f9446b7bd0d6f24b5e1b6248ef68006a5d"
 
 [[files]]
 file = "config/wom-client.toml"
@@ -10149,7 +10149,7 @@ hash = "792410bd133e87bea290681226c99be19cf5aaaf1e683e589a8350fdd89fb48b"
 
 [[files]]
 file = "mods/voxelshiftfix-1.0.0.jar"
-hash = "bc53c6ed310f9b6d58f9db35bb8ecca005caed813097409cd631e2fc30bbc909"
+hash = "95b7dd9155526d71f0d577aabf17357a7d30746ef7ed7bb0189dcbaa36845ae1"
 
 [[files]]
 file = "mods/weaponryfix-1.0.0.jar"

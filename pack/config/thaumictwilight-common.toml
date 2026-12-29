@@ -169,7 +169,7 @@
 	# Range: 0.1 ~ 10.0
 	rodCapacityMultiplier = 1.0
 	#Builds the Twilight Hut once per world: at world origin when its chunk is new, otherwise in the next new chunk. Never built again in the same world.
-	twilightHut = true
+	twilightHut = false
 
 #Hardmode: after enough Twilight Forest bosses die, the world changes for good
 [hardmode]
