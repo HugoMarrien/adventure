@@ -489,3 +489,7 @@ key_key.dashpanels.hold_to_open_wiki:key.keyboard.left.shift
 key_key.walkerpistons.extend:key.keyboard.page.up
 key_key.walkerpistons.retract:key.keyboard.page.down
 key_key.entityculling.toggle:key.keyboard.unknown
+key_iris.keybind.reload:key.keyboard.unknown
+key_iris.keybind.toggleShaders:key.keyboard.unknown
+key_iris.keybind.shaderPackSelection:key.keyboard.unknown
+key_iris.keybind.wireframe:key.keyboard.unknown

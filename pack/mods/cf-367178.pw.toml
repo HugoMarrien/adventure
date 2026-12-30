@@ -1,0 +1,8 @@
+name = "Tree Harvester"
+filename = "treeharvester-1.21.1-11.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1516b3d1558449b6abcc504e2231493664a16d06e5d5552a496dd09fcc6bb2d2"
+url = "https://cdn.modrinth.com/data/abooMhox/versions/KArMrypC/treeharvester-1.21.1-11.2.jar"

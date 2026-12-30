@@ -1,0 +1,8 @@
+name = "Collective"
+filename = "collective-1.21.1-9.11.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ae10dee8b92d92b2ad4b42377b0e4a18db0c81f5d12d01e2a66923c6a0f0226c"
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/vGwZDl8E/collective-1.21.1-9.11.jar"

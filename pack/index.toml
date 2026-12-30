@@ -4499,6 +4499,11 @@ file = "config/invincible-common.toml"
 hash = "6084c492ece2a624173726f16eb830373931b29760f87ef2b623029793594f41"
 
 [[files]]
+file = "config/iris.properties"
+hash = "078ba689186f4d1fb2ab6b1e10923065dfb1c1aa9246d0a4d290804d443278aa"
+preserve = true
+
+[[files]]
 file = "config/jade/hide-blocks.json"
 hash = "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa"
 preserve = true
@@ -5367,6 +5372,10 @@ file = "config/voxelshiftfix-common.toml"
 hash = "ce7991df3acc5099fa110117ac2267f9446b7bd0d6f24b5e1b6248ef68006a5d"
 
 [[files]]
+file = "config/waystones-common.toml"
+hash = "17f59e138cd640c35cfa1863d1830a6a9de764aae2182bedd03de5c150cdff1a"
+
+[[files]]
 file = "config/wom-client.toml"
 hash = "d4e7f48bd3d1bb99d2aa03e49a72416246183a19ae95d7e13df73955f000939d"
 preserve = true
@@ -5401,7 +5410,7 @@ hash = "7f1e58be2cf7db18181869804bb09823ee93a4ea863d560036e8a05954bcf806"
 
 [[files]]
 file = "keybinds/keybinds.txt"
-hash = "c9bbaf2cd4ef20c29d195e34fb0ed0fc243a533dd5ff4384d38e521fe7fb66fc"
+hash = "9a67f55ee052bbd2d028495329c54d05e475cf7d70d54b9d6542b0ab00f809c7"
 
 [[files]]
 file = "keybinds/keywheel.json"
@@ -7561,6 +7570,10 @@ file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
+file = "look/resourcepacks.txt"
+hash = "2ca93887c26014e937f4e910f623a812fca84c714b28eaeaeef909a02ca2b265"
+
+[[files]]
 file = "mods/ars_epicfight-1.0.0.jar"
 hash = "3a66d134bd694b8836aecfdf841f4f5e942ae23335d338eaeb4802fed8a35791"
 
@@ -7940,6 +7953,11 @@ hash = "2a00c0fdc35b6a902bb088e6e998e7f81cea81d003ccd273b13f02a7073bd7b5"
 metafile = true
 
 [[files]]
+file = "mods/cf-1254143.pw.toml"
+hash = "fb6b244d79ae1f301a8adddaf740022697b0d47dd68fc3e0c7d28dd68fe833ab"
+metafile = true
+
+[[files]]
 file = "mods/cf-1264423.pw.toml"
 hash = "9b6f58f6ae5627916f37b955291b9ea1301a448ef85414fc94440a4f83bf7a22"
 metafile = true
@@ -8246,7 +8264,7 @@ metafile = true
 
 [[files]]
 file = "mods/cf-1463482.pw.toml"
-hash = "86d3783628077e515729e2c0acbeab1b6cbb67670dfdeaf8d33e6f222c1b5353"
+hash = "75f6688479f7510610a586b4eae6ad63ee089493bcc6c8163c5c8a3313c1cd0d"
 metafile = true
 
 [[files]]
@@ -9115,6 +9133,11 @@ hash = "ff0511f9b3b7b7221ffbdee522db13a963f587d6ecab81cf5199d686152a48e8"
 metafile = true
 
 [[files]]
+file = "mods/cf-245755.pw.toml"
+hash = "eedde8267ad30fb1197f6fa06c9c0e563564b102ad479e072d30965f31216295"
+metafile = true
+
+[[files]]
 file = "mods/cf-248787.pw.toml"
 hash = "b74023fd5abb2ba404d0d8ea0fdaac123169de91d7564f7cae55063482176c6f"
 metafile = true
@@ -9225,6 +9248,11 @@ hash = "670bdda84aad2838254d522e712912da510a0b628d7257913d80c961b506cdb2"
 metafile = true
 
 [[files]]
+file = "mods/cf-342584.pw.toml"
+hash = "532e6a888cc023ca24fe7d0800d41a1abbbce1ead3d265a95de3c3e3c8d14e60"
+metafile = true
+
+[[files]]
 file = "mods/cf-348521.pw.toml"
 hash = "bd84a2b0291dd28fe92292a2fd855bcc5cc17b50cda286f3e0e0adf8a528db3f"
 metafile = true
@@ -9292,6 +9320,11 @@ metafile = true
 [[files]]
 file = "mods/cf-363703.pw.toml"
 hash = "97f88e05d40cac2024ea1b8f841d3083765ced3cd30c4f8fb6278408bbb225dc"
+metafile = true
+
+[[files]]
+file = "mods/cf-367178.pw.toml"
+hash = "d6bf9a9fe02798a38ab164492331eb2f240b45ceacab40f1e601facdbc6d8154"
 metafile = true
 
 [[files]]
@@ -9432,6 +9465,11 @@ metafile = true
 [[files]]
 file = "mods/cf-454372.pw.toml"
 hash = "c1fd5b033bc79fbec4893a390efa3734416a279cbddb8573a5728f721ea104be"
+metafile = true
+
+[[files]]
+file = "mods/cf-455508.pw.toml"
+hash = "d31f81657a2e5bb57e411ce60de52f05329f1443f7bfad5a964b1f5788f55b48"
 metafile = true
 
 [[files]]
@@ -10157,7 +10195,7 @@ hash = "e0f50bd9b151c60c0e85d63983b4ab73e3bc07b0cbdcdc683403506eb287759d"
 
 [[files]]
 file = "options.txt"
-hash = "9662a59e427031f9005b9f7ce999c78647e83fc4aa37a3f5db075f95083d7c55"
+hash = "703554127c45ba17d03b6636de0f28d431cffe39c29b4a1e8203634107df222f"
 preserve = true
 
 [[files]]
@@ -10170,5 +10208,10 @@ hash = "1c01ec03bcef72fb99e197f07fa09682a5090b792f5fdf9a97f0fe289969fcbd"
 preserve = true
 
 [[files]]
+file = "shaderpacks/mr-izsIPI7a.pw.toml"
+hash = "27f187968733bf990e3b11674972335a2c5deadcb0c650213f75bc621dd4d263"
+metafile = true
+
+[[files]]
 file = "update.ps1"
-hash = "5bb4e70da99f58f89d9e3e09e195ce6288a83eedd160310ae1847097f8d49117"
+hash = "c74f416a4c774c8217e850f255817a9e10783c792462141df5123b687edcdc16"

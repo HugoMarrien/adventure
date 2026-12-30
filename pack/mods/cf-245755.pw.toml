@@ -1,0 +1,8 @@
+name = "Waystones"
+filename = "waystones-neoforge-1.21.1-21.1.48.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "55d35d06bc273a97324c0a24728d199dc9e42f43c57f62d3ec61969eb09bae06"
+url = "https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar"

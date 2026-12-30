@@ -127,6 +127,34 @@ if ($code -eq 0) {
         }
     } catch { Write-Output "Could not set the standard keys: $($_.Exception.Message)" }     # never a reason to stop the game
 }
+# 3b. The resource packs that are on by default. Given again only when that list changes, so a pack the player turned off
+#     stays off. The player's own packs stay, above the others. look\applied-resourcepacks.txt remembers what was given.
+function Read-Packs($path, $key) {
+    $r = @()
+    if (Test-Path -LiteralPath $path) { foreach ($l in [IO.File]::ReadAllLines($path)) { if ($l.StartsWith("${key}:")) { $r = @(($l.Substring($key.Length + 1) | ConvertFrom-Json) | ForEach-Object { $_ }) } } }
+    , @($r | Where-Object { $_ })
+}
+if ($code -eq 0 -and (Test-Path -LiteralPath "$game\look\resourcepacks.txt") -and (Test-Path -LiteralPath "$game\options.txt")) {
+    try {
+        $utf8 = New-Object Text.UTF8Encoding($false); $std = "$game\look\resourcepacks.txt"; $app = "$game\look\applied-resourcepacks.txt"
+        $first = -not (Test-Path -LiteralPath $app)
+        if ($first -or [IO.File]::ReadAllText($app) -cne [IO.File]::ReadAllText($std)) {
+            $lines = New-Object Collections.Generic.List[string]
+            foreach ($key in 'resourcePacks', 'incompatibleResourcePacks') {
+                $want = Read-Packs $std $key; $given = Read-Packs $app $key; $have = Read-Packs "$game\options.txt" $key
+                # what was given before and is off now was turned off by the player
+                $want = @($want | Where-Object { $have -ccontains $_ -or $given -cnotcontains $_ })
+                # full paths come from mods, which add them again by themselves
+                $own = @($have | Where-Object { $want -cnotcontains $_ -and $given -cnotcontains $_ -and $_ -notmatch '^([A-Za-z]:)?[\\/]' })
+                $lines.Add("${key}:[" + ((@($want + $own) | ForEach-Object { '"' + $_.Replace('\', '\\').Replace('"', '\"') + '"' }) -join ',') + ']')
+            }
+            foreach ($l in [IO.File]::ReadAllLines("$game\options.txt")) { if ($l -notmatch '^(resourcePacks|incompatibleResourcePacks):') { $lines.Add($l) } }
+            [IO.File]::WriteAllText("$game\options.txt.new", ($lines -join "`n") + "`n", $utf8)
+            Move-Item -LiteralPath "$game\options.txt.new" "$game\options.txt" -Force -ErrorAction Stop
+            Copy-Item -LiteralPath $std $app -Force -ErrorAction Stop
+        }
+    } catch { Write-Output "Could not turn on the resource packs: $($_.Exception.Message)" }     # never a reason to stop the game
+}
 # 4. The pack's server, added once at the top of the player's own server list (servers.dat).
 #    server-applied.txt remembers the address, so a player who removes the server does not get it back.
 if ($code -eq 0 -and (Test-Path -LiteralPath "$game\server.txt")) {

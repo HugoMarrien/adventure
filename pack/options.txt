@@ -1,3 +1,5 @@
+resourcePacks:["16xTrails","mod/the_bumblezone:resourcepacks/shader_emissive","mod/the_bumblezone:resourcepacks/modern_spawn_egg_textures","vanilla","generated/fragmentum_layer","mod_resources","mod/towntalk:respack","mod/eternal_starlight:resourcepacks/starlight_3d_mace","builtin/overrides/deep_aether_emissivity","moonlight:merged_pack","DawnDay3D Weapon Pack","forixaim_rapiers","builtin/aether_tooltips","builtin/overrides/deep_aether_additional_assets","railways:legacy_semaphore","mod/thaumaturgetechcompats:resourcepacks/textures_16x"]
+incompatibleResourcePacks:["16xTrails","builtin/overrides/deep_aether_emissivity","DawnDay3D Weapon Pack"]
 version:3955
 ao:true
 biomeBlendRadius:2
@@ -47,8 +49,6 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:[]
-incompatibleResourcePacks:[]
 lang:en_us
 chatVisibility:0
 chatOpacity:1.0
@@ -593,3 +593,7 @@ key_key.dashpanels.hold_to_open_wiki:key.keyboard.left.shift
 key_key.walkerpistons.extend:key.keyboard.page.up
 key_key.walkerpistons.retract:key.keyboard.page.down
 key_key.entityculling.toggle:key.keyboard.unknown
+key_iris.keybind.reload:key.keyboard.unknown
+key_iris.keybind.toggleShaders:key.keyboard.unknown
+key_iris.keybind.shaderPackSelection:key.keyboard.unknown
+key_iris.keybind.wireframe:key.keyboard.unknown
