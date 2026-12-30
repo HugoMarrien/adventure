@@ -13,6 +13,18 @@ $java = if ($env:INST_JAVA) { $env:INST_JAVA } else { 'java' }
 $fr = (Get-UICulture).TwoLetterISOLanguageName -eq 'fr'
 function T($en, $french) { if ($fr) { $french } else { $en } }
 
+# A mod can damage options.txt: the last 10 different versions stay in options-backup
+try {
+    if (Test-Path -LiteralPath "$game\options.txt") {
+        [void][IO.Directory]::CreateDirectory("$game\options-backup")
+        $old = @(Get-ChildItem -LiteralPath "$game\options-backup" -Filter 'options-*.txt' | Sort-Object Name)
+        if (-not $old.Count -or (Get-FileHash -LiteralPath $old[-1].FullName).Hash -ne (Get-FileHash -LiteralPath "$game\options.txt").Hash) {
+            Copy-Item -LiteralPath "$game\options.txt" "$game\options-backup\options-$(Get-Date -Format 'yyyy-MM-dd_HH-mm-ss').txt"
+            if ($old.Count -gt 9) { $old[0..($old.Count - 10)] | Remove-Item }
+        }
+    }
+} catch { Write-Output "Could not save a copy of options.txt: $($_.Exception.Message)" }
+
 function Test-Mod($path, $m) {
     try {
         if ((Get-Item -LiteralPath $path -ErrorAction Stop).Length -ne $m.size) { return $false }
@@ -91,8 +103,8 @@ $ErrorActionPreference = 'Continue'
 & $java @opts "$source/pack.toml"
 $code = $LASTEXITCODE
 
-# 3. The pack's standard keys. A key is only set when the standard for it changed since the last time,
-#    so what a player changed stays. keybinds\applied-* remembers what was given.
+# 3. Keys. The keys a player has are NEVER changed. Only keys that their options.txt does not have at all (a mod that is new
+#    to them) get the pack's value, so that a new mod does not land on a key they use.
 function Read-Keys($path) {
     $r = New-Object 'Collections.Generic.Dictionary[string,string]'
     if (Test-Path -LiteralPath $path) { foreach ($l in [IO.File]::ReadAllLines($path)) { if ($l -match '^(key_.+?):((?:key|scancode)\..*)$') { $r[$Matches[1]] = $Matches[2] } } }
@@ -102,30 +114,14 @@ if ($code -eq 0) {
     try {
         $utf8 = New-Object Text.UTF8Encoding($false); $k = "$game\keybinds"
         if ((Test-Path -LiteralPath "$k\keybinds.txt") -and (Test-Path -LiteralPath "$game\options.txt")) {
-            $want = Read-Keys "$k\keybinds.txt"; $given = Read-Keys "$k\applied-keybinds.txt"
-            $set = New-Object 'Collections.Generic.Dictionary[string,string]'
-            foreach ($n in $want.Keys) { if (-not $given.ContainsKey($n) -or $given[$n] -cne $want[$n]) { $set[$n] = $want[$n] } }
-            if ($set.Count) {
-                $out = New-Object Collections.Generic.List[string]
-                foreach ($l in [IO.File]::ReadAllLines("$game\options.txt")) {
-                    if ($l -match '^(key_.+?):(?:key|scancode)\.' -and $set.ContainsKey($Matches[1])) { $n = $Matches[1]; $l = "${n}:$($set[$n])"; [void]$set.Remove($n) }
-                    $out.Add($l)
-                }
-                foreach ($n in $set.Keys) { $out.Add("${n}:$($set[$n])") }
-                [IO.File]::WriteAllText("$game\options.txt.new", ($out -join "`n") + "`n", $utf8)
+            $want = Read-Keys "$k\keybinds.txt"; $have = Read-Keys "$game\options.txt"
+            $add = @(foreach ($n in $want.Keys) { if (-not $have.ContainsKey($n)) { "${n}:$($want[$n])" } })
+            if ($add.Count) {
+                [IO.File]::WriteAllText("$game\options.txt.new", [IO.File]::ReadAllText("$game\options.txt").TrimEnd() + "`n" + ($add -join "`n") + "`n", $utf8)
                 Move-Item -LiteralPath "$game\options.txt.new" "$game\options.txt" -Force -ErrorAction Stop
             }
-            Copy-Item -LiteralPath "$k\keybinds.txt" "$k\applied-keybinds.txt" -Force -ErrorAction Stop
         }
-        if (Test-Path -LiteralPath "$k\keywheel.json") {
-            $wheel = [IO.File]::ReadAllText("$k\keywheel.json")
-            if (-not (Test-Path -LiteralPath "$k\applied-keywheel.json") -or [IO.File]::ReadAllText("$k\applied-keywheel.json") -cne $wheel) {
-                [void][IO.Directory]::CreateDirectory("$game\config")
-                Copy-Item -LiteralPath "$k\keywheel.json" "$game\config\keywheel.json" -Force -ErrorAction Stop
-                Copy-Item -LiteralPath "$k\keywheel.json" "$k\applied-keywheel.json" -Force -ErrorAction Stop
-            }
-        }
-    } catch { Write-Output "Could not set the standard keys: $($_.Exception.Message)" }     # never a reason to stop the game
+    } catch { Write-Output "Could not add the keys of new mods: $($_.Exception.Message)" }     # never a reason to stop the game
 }
 # 3b. The resource packs that are on by default. Given again only when that list changes, so a pack the player turned off
 #     stays off. The player's own packs stay, above the others. look\applied-resourcepacks.txt remembers what was given.

@@ -5155,6 +5155,10 @@ file = "config/snsarsenal-touche-accessoires-liberee"
 hash = "3651ad6cd66bb51c7e2333f6fc026f6f3907745db9aa1cf51d89ec78a22e59ac"
 
 [[files]]
+file = "config/snsarsenal-touche-shaders-liberee"
+hash = "c7ad22d07e5d243e1ca5b2427552d4d34201a5b05341859ec45b8fa37dc85571"
+
+[[files]]
 file = "config/sodium-mixins.properties"
 hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
@@ -10214,4 +10218,4 @@ metafile = true
 
 [[files]]
 file = "update.ps1"
-hash = "c74f416a4c774c8217e850f255817a9e10783c792462141df5123b687edcdc16"
+hash = "af5bda374d81ea298ca00d0e851df18d02d7579229af17ce034131df5913875e"
