@@ -146,6 +146,9 @@
   "quark": {
     "oretoise_eating_cooldown": true
   },
+  "waystones": {
+    "waystone": true
+  },
   "colonycontracts": {
     "obelisk": true,
     "board": true

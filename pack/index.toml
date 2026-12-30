@@ -3215,7 +3215,7 @@ hash = "0b05a8814f09fead55b1901b7efab7d3ab87227ea3fc6b5e65a6197261832710"
 
 [[files]]
 file = "config/biomeswevegone/world_generation.json"
-hash = "4e644f8324221022aed71d39b3d56a6cd189d5bd3f67c4aa72b889fb208421da"
+hash = "6fb6ff3e2cb4d1c47431b2e9fb48090fd985e0b43777949ec0c346cda85e532d"
 
 [[files]]
 file = "config/bits_n_bobs-common.toml"
@@ -3627,6 +3627,11 @@ hash = "5a78c631689eab348c46ffd739b5a98998f62ec99d6bc1c4cc12c382def19c8f"
 [[files]]
 file = "config/colonyraces-common.toml"
 hash = "a43f07e80af57aa9f9d7f1aae13412fffd05475ed19fe3c47eb12e927cfe23a5"
+
+[[files]]
+file = "config/colorwheel-client.toml"
+hash = "3cb43d65a1c4aa8a62fc1bf76661c065f9e886e44932ed584a5dffe97fb2e67b"
+preserve = true
 
 [[files]]
 file = "config/combat_evolution-client.toml"
@@ -4499,6 +4504,10 @@ file = "config/invincible-common.toml"
 hash = "6084c492ece2a624173726f16eb830373931b29760f87ef2b623029793594f41"
 
 [[files]]
+file = "config/iris-excluded.json"
+hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
+
+[[files]]
 file = "config/iris.properties"
 hash = "078ba689186f4d1fb2ab6b1e10923065dfb1c1aa9246d0a4d290804d443278aa"
 preserve = true
@@ -4520,12 +4529,12 @@ preserve = true
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "5012dab7fa11534f69425adb5ec530107d7c22529a4c65f8ae08ea02bed0a256"
+hash = "564430da01e1d36b4ad0dc91b5963091c7cca43ea59a7d7f2f4013f2c7fb52f2"
 preserve = true
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "da8aea71dd4b8367b481ba75ff11ba917c98581f06152b48cfa374f4b28af060"
+hash = "dd59dcf6ee429b7eeadf5e6be91d8e0a258ab7ac7d8864cd66995f6421129c2d"
 preserve = true
 
 [[files]]
@@ -4822,7 +4831,7 @@ hash = "e6bad926a5597933f680b01afd906f7bb3bd95a782f2be088b09c48ee24e636b"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "7aa598106e07ae17ab8a3ed3691673ef74a5d6a519942621698c4bdf6a3593ba"
+hash = "0f14ae7b1cf9803f14a2b2054e3eb667892846855f9b216a085937b3b38698dc"
 
 [[files]]
 file = "config/packperf.properties"
@@ -5041,6 +5050,14 @@ hash = "4e71aa46661b461100c7f71fc134213a167ab2b2c9fc5d8f20d46feeb48077b6"
 [[files]]
 file = "config/sauce-startup.toml"
 hash = "8d3b81bd9c12cefce965196bc430d22e9b90733f1bca7acec3734f3d52eb49c1"
+
+[[files]]
+file = "config/serilum/collective.json"
+hash = "cc532a44cfb6b888b151d6fe59856f63876f8d0d02a9bff7d0ea0af7ddfe8552"
+
+[[files]]
+file = "config/serilum/treeharvester.json"
+hash = "4e2f107c82525ff20826afb1a835b1a88c8ed2fbeacaf5b6665cf03976cb9cc1"
 
 [[files]]
 file = "config/sf_backpacks_potion_table.json"
@@ -10131,7 +10148,7 @@ hash = "807cebf6adf63c0c71868e9efc6a8b4956f6a20ecad98156669021c650a94b5f"
 
 [[files]]
 file = "mods/pack_epicfight-1.0.0.jar"
-hash = "793c4b0dadc08a4a581b2220cc955b8cab1d2b56a169cc95058f1be76331a393"
+hash = "c9c905b30bc7d584b08d4c11d4d0d647ad7e32239927516291eed8e664fc2622"
 
 [[files]]
 file = "mods/pack_french-1.0.0.jar"
@@ -10155,7 +10172,7 @@ hash = "20e5d7d014ce952c5b37cf46addc0365f458b7b7902dcce5cecb803a78ffdbe9"
 
 [[files]]
 file = "mods/pack_tooltips-1.0.0.jar"
-hash = "9b46249cc33847b6f5eccd652c4ab253791bca6fbf0b39b450b09aff751d3d53"
+hash = "569c788fdac3a62546a3059f1a7fe8f969ba866915406144fec725d163c9491b"
 
 [[files]]
 file = "mods/pack_unify-1.0.0.jar"
@@ -10199,7 +10216,7 @@ hash = "e0f50bd9b151c60c0e85d63983b4ab73e3bc07b0cbdcdc683403506eb287759d"
 
 [[files]]
 file = "options.txt"
-hash = "703554127c45ba17d03b6636de0f28d431cffe39c29b4a1e8203634107df222f"
+hash = "3cf3adc6fbabc846eab4c4d3bbc51a1cabe905b1d4f056a274a62c709a9d2f11"
 preserve = true
 
 [[files]]
