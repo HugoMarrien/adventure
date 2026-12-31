@@ -1,0 +1,27 @@
+{
+ "type": "gateways:gate_recipe",
+ "group": "gateways",
+ "pattern": [
+  "MGM",
+  "BEB",
+  "MGM"
+ ],
+ "key": {
+  "M": {
+   "item": "minecraft:magma_cream"
+  },
+  "G": {
+   "tag": "c:ingots/gold"
+  },
+  "B": {
+   "tag": "c:rods/blaze"
+  },
+  "E": {
+   "item": "minecraft:ender_eye"
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "pack:ember_rift"
+}

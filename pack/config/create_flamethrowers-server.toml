@@ -1,0 +1,57 @@
+[burning]
+	#Flames burn away wood, leaves, plants, wool, snow ... (false = only fire and damage)
+	burnBlocks = true
+	#Flames also light fires on the ground where they hit
+	placeFire = true
+	#A burning log or leaf sets the connected logs/leaves of the same tree on fire, so whole trees collapse quickly
+	treeCascade = true
+	#How far a tree fire crawls from the hit block (logs cost 1, leaves 3)
+	# Default: 24
+	# Range: 0 ~ 128
+	cascadeDepth = 24
+	#Upper limit of blocks burned away per tick and dimension (protects the server)
+	# Default: 96
+	# Range: 1 ~ 4096
+	maxBurnsPerTick = 96
+	#Chance that a burned log drops charcoal
+	# Default: 0.08
+	# Range: 0.0 ~ 1.0
+	charcoalChance = 0.08
+	#Also burn flammable blocks that hold a block entity (chests, lecterns ...)
+	burnBlockEntities = false
+	#Multiplies how fast blocks burn
+	# Default: 1.0
+	# Range: 0.05 ~ 20.0
+	heatMultiplier = 1.0
+
+[flamethrower]
+	#Multiplies the range of all flamethrowers
+	# Default: 1.0
+	# Range: 0.1 ~ 4.0
+	rangeMultiplier = 1.0
+	#Multiplies the lava consumption
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	lavaMultiplier = 1.0
+	#Fire damage per hit to mobs/players in the flame (at 64 RPM)
+	# Default: 3.0
+	# Range: 0.0 ~ 100.0
+	entityDamage = 3.0
+	#Flames also hurt entities standing on / riding the same ship or walker
+	hurtCrew = false
+	#Stress impact (SU per RPM) of the jet flamethrower
+	# Default: 8.0
+	# Range: 0.0 ~ 1024.0
+	stress_jet = 8.0
+	#Stress impact (SU per RPM) of the fan flamethrower
+	# Default: 6.0
+	# Range: 0.0 ~ 1024.0
+	stress_fan = 6.0
+	#Stress impact (SU per RPM) of the tornado flamethrower
+	# Default: 12.0
+	# Range: 0.0 ~ 1024.0
+	stress_tornado = 12.0
+	#Stress impact (SU per RPM) of the napalm flamethrower
+	# Default: 10.0
+	# Range: 0.0 ~ 1024.0
+	stress_napalm = 10.0

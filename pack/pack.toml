@@ -1,11 +1,11 @@
 name = "Aventure & technologie"
-version = "2026.12.30-1932"
+version = "2026.12.31-1142"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "b9822983bbad3a71e419757aeeb227a0fa3b1d287d3a08fbef54ceb663ada4cd"
+hash = "c4077ae4af185768162128bbd5e4b62ec81aaf05f60496e50516db9780ca48c3"
 
 [versions]
 minecraft = "1.21.1"

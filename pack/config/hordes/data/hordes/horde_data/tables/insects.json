@@ -1,0 +1,86 @@
+[
+ {
+  "entity": "minecraft:spider",
+  "weight": 13,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:baby_spider",
+  "weight": 6,
+  "first_day": 0,
+  "last_day": 30
+ },
+ {
+  "entity": "fangs_n_claws:scorpion",
+  "weight": 8,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "twilightforest:hedge_spider",
+  "weight": 6,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "twilightforest:swarm_spider",
+  "weight": 5,
+  "first_day": 0,
+  "last_day": 30
+ },
+ {
+  "entity": "moremonstersanimals:sand_spider",
+  "weight": 5,
+  "first_day": 10,
+  "last_day": 0
+ },
+ {
+  "entity": "eternal_starlight:nightfall_spider",
+  "weight": 5,
+  "first_day": 10,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:cave_spider",
+  "weight": 5,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "alexscaves:corrodent",
+  "weight": 4,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "twilightforest:king_spider",
+  "weight": 2,
+  "first_day": 30,
+  "last_day": 0
+ },
+ {
+  "entity": "twilightforest:pinch_beetle",
+  "weight": 3,
+  "first_day": 30,
+  "last_day": 0
+ },
+ {
+  "entity": "twilightforest:fire_beetle",
+  "weight": 2,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "moremonstersanimals:wither_scorpion",
+  "weight": 3,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:mother_spider",
+  "weight": 1,
+  "first_day": 50,
+  "last_day": 0
+ }
+]

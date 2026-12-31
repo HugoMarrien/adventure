@@ -1,0 +1,238 @@
+{
+ "type": "gateways:normal",
+ "size": "large",
+ "color": "#E8622A",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "fangs_n_claws:imp",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "born_in_chaos_v1:bone_imp",
+     "count": 3
+    }
+   ],
+   "modifiers": [],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "fangs_n_claws:imp",
+     "rolls": 10
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "born_in_chaos_v1:bone_imp",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 40,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1200,
+   "setup_time": 100
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "moremonstersanimals:magma_spitter",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "faerithia:soot_imp",
+     "count": 3
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.1
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "moremonstersanimals:magma_spitter",
+     "rolls": 8
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "faerithia:soot_imp",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 80,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 300
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "faerithia:cinder_hound",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "fangs_n_claws:nether_scorpion",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:blaze",
+     "count": 2
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.15
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_value",
+     "value": 1.5
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "faerithia:cinder_hound",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "fangs_n_claws:nether_scorpion",
+     "rolls": 12
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:blaze",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 120,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1600,
+   "setup_time": 300
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "faerithia:ash_revenant",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "asedojapan:wither_raijin_samurai",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "faerithia:soot_imp",
+     "count": 3
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.25
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.knockback_resistance",
+     "operation": "add_value",
+     "value": 0.3
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.armor",
+     "operation": "add_value",
+     "value": 3
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_value",
+     "value": 2
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "faerithia:ash_revenant",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "asedojapan:wither_raijin_samurai",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "faerithia:soot_imp",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 160,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 2000,
+   "setup_time": 300
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "minecraft:chests/nether_bridge",
+   "rolls": 10,
+   "desc": "rewards.pack.loot_table.nether_bridge"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:slowness",
+   "duration": 400
+  }
+ ],
+ "rules": {
+  "allow_discarding": true
+ }
+}

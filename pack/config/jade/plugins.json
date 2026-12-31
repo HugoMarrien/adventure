@@ -222,6 +222,11 @@
   "jadeaddons.lootr": {
     "info": true
   },
+  "toms_storage": {
+    "inventory_hopper": true,
+    "inventory_config": true,
+    "inventory_connector": true
+  },
   "betterend": {
     "plant_growth": true
   },

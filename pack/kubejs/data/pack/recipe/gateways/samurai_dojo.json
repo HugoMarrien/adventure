@@ -1,0 +1,24 @@
+{
+ "type": "gateways:gate_recipe",
+ "group": "gateways",
+ "pattern": [
+  "BIB",
+  "IEI",
+  "BIB"
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:bamboo"
+  },
+  "I": {
+   "tag": "c:ingots/iron"
+  },
+  "E": {
+   "item": "minecraft:ender_eye"
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "pack:samurai_dojo"
+}

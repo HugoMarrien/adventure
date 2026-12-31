@@ -1,0 +1,238 @@
+{
+ "type": "gateways:normal",
+ "size": "medium",
+ "color": "#2B6C78",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:drowned",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:deepling",
+     "count": 2
+    }
+   ],
+   "modifiers": [],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:drowned",
+     "rolls": 10
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "cataclysm:deepling",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 40,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1200,
+   "setup_time": 100
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "block_factorys_bosses:pirate_rook",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:drowned",
+     "count": 3
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.1
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "block_factorys_bosses:pirate_rook",
+     "rolls": 8
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:drowned",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 80,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 300
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:deepling",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:deepling_angler",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "aquamirae:tortured_soul",
+     "count": 3
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.15
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_value",
+     "value": 1.5
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "cataclysm:deepling",
+     "rolls": 12
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "cataclysm:deepling_angler",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "aquamirae:tortured_soul",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 120,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1600,
+   "setup_time": 300
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:deepling_brute",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "block_factorys_bosses:pirate_rook",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "hollowmarch:corsair",
+     "count": 2
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.25
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.knockback_resistance",
+     "operation": "add_value",
+     "value": 0.3
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.armor",
+     "operation": "add_value",
+     "value": 3
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_value",
+     "value": 2
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "cataclysm:deepling_brute",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "block_factorys_bosses:pirate_rook",
+     "rolls": 12
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "hollowmarch:corsair",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 160,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 2000,
+   "setup_time": 300
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "minecraft:chests/shipwreck_treasure",
+   "rolls": 6,
+   "desc": "rewards.pack.loot_table.shipwreck_treasure"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:slowness",
+   "duration": 400
+  }
+ ],
+ "rules": {
+  "allow_discarding": true
+ }
+}

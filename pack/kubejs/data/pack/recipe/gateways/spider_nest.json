@@ -1,0 +1,24 @@
+{
+ "type": "gateways:gate_recipe",
+ "group": "gateways",
+ "pattern": [
+  "SCS",
+  "CPC",
+  "SCS"
+ ],
+ "key": {
+  "S": {
+   "tag": "c:strings"
+  },
+  "C": {
+   "item": "minecraft:spider_eye"
+  },
+  "P": {
+   "tag": "c:ender_pearls"
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "pack:spider_nest"
+}

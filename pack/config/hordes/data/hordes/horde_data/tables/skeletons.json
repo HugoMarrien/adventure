@@ -1,34 +1,132 @@
 [
-	"minecraft:skeleton-10-0-20",
-	{
-		"entity": "minecraft:skeleton",
-		"weight": 20,
-		"first_day": 0,
-		"last_day": 30,
-		"nbt": "{HandItems:[{id:stone_sword,Count:1}]}"
-	},
-	{
-		"entity": "minecraft:skeleton_horse",
-		"weight": 5,
-		"first_day": 20,
-		"last_day": 50,
-		"nbt": "{Passengers:[{id:skeleton,HandItems:[{id:bow,Count:1b}]}]}"
-	},
-	"minecraft:stray-8-20-0",
-	"minecraft:bogged-2-20-0",
-	"minecraft:wither_skeleton-10-40-0",
-	{
-		"entity": "minecraft:skeleton_horse",
-		"weight": 3,
-		"first_day": 40,
-		"last_day": 0,
-		"nbt": "{Passengers:[{id:stray,HandItems:[{id:bow,Count:1b}]}]}"
-	},
-	{
-		"entity": "minecraft:skeleton_horse",
-		"weight": 2,
-		"first_day": 40,
-		"last_day": 0,
-		"nbt": "{Passengers:[{id:bogged,HandItems:[{id:bow,Count:1b}]}]}"
-	}
+ {
+  "entity": "minecraft:skeleton",
+  "weight": 10,
+  "first_day": 0,
+  "last_day": 20
+ },
+ {
+  "entity": "minecraft:skeleton",
+  "weight": 14,
+  "first_day": 0,
+  "last_day": 30,
+  "nbt": "{HandItems:[{id:stone_sword,Count:1}]}"
+ },
+ {
+  "entity": "born_in_chaos_v1:decrepit_skeleton",
+  "weight": 8,
+  "first_day": 0,
+  "last_day": 40
+ },
+ {
+  "entity": "born_in_chaos_v1:baby_skeleton",
+  "weight": 4,
+  "first_day": 0,
+  "last_day": 20
+ },
+ {
+  "entity": "asedojapan:skeleton_samurai",
+  "weight": 6,
+  "first_day": 10,
+  "last_day": 0
+ },
+ {
+  "entity": "asedojapan:skeleton_oyumi",
+  "weight": 4,
+  "first_day": 10,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:stray",
+  "weight": 8,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:bogged",
+  "weight": 3,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:siamese_skeletons",
+  "weight": 4,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "fangs_n_claws:silver_skeleton",
+  "weight": 5,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:skeleton_horse",
+  "weight": 4,
+  "first_day": 20,
+  "last_day": 50,
+  "nbt": "{Passengers:[{id:skeleton,HandItems:[{id:bow,Count:1b}]}]}"
+ },
+ {
+  "entity": "asedojapan:skeleton_o_yoroi_samurai",
+  "weight": 5,
+  "first_day": 30,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:wither_skeleton",
+  "weight": 8,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "asedojapan:wither_raijin_samurai",
+  "weight": 3,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "asedojapan:wither_raijin_oyumi",
+  "weight": 2,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "thaumictwilight:furious_skeleton",
+  "weight": 3,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "royalvariations:royal_skeleton",
+  "weight": 2,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "block_factorys_bosses:soul_skeleton",
+  "weight": 3,
+  "first_day": 50,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:skeleton_thrasher",
+  "weight": 1,
+  "first_day": 50,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:skeleton_horse",
+  "weight": 3,
+  "first_day": 40,
+  "last_day": 0,
+  "nbt": "{Passengers:[{id:stray,HandItems:[{id:bow,Count:1b}]}]}"
+ },
+ {
+  "entity": "minecraft:skeleton_horse",
+  "weight": 2,
+  "first_day": 40,
+  "last_day": 0,
+  "nbt": "{Passengers:[{id:bogged,HandItems:[{id:bow,Count:1b}]}]}"
+ }
 ]

@@ -1,0 +1,24 @@
+{
+ "type": "gateways:gate_recipe",
+ "group": "gateways",
+ "pattern": [
+  "LGL",
+  "GPG",
+  "LGL"
+ ],
+ "key": {
+  "L": {
+   "item": "minecraft:leather"
+  },
+  "G": {
+   "tag": "c:nuggets/gold"
+  },
+  "P": {
+   "tag": "c:ender_pearls"
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "pack:goblin_camp"
+}

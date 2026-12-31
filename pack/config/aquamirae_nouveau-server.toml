@@ -1,0 +1,150 @@
+[mana]
+	#Additional mana per written Amplify augment, paid on each successful activation.
+	# Default: 10
+	# Range: 0 ~ 1000000
+	amplify = 10
+	# Default: 40
+	# Range: 0 ~ 1000000
+	armor_shatter = 40
+	# Default: 60
+	# Range: 0 ~ 1000000
+	fury_of_the_depths = 60
+	# Default: 60
+	# Range: 0 ~ 1000000
+	resilience_of_the_depths = 60
+	# Default: 80
+	# Range: 0 ~ 1000000
+	abyssal_shard = 80
+	# Default: 40
+	# Range: 0 ~ 1000000
+	scyphoid_sting = 40
+	# Default: 40
+	# Range: 0 ~ 1000000
+	terrible_chakram = 40
+	# Default: 50
+	# Range: 0 ~ 1000000
+	maze_rose = 50
+	# Default: 20
+	# Range: 0 ~ 1000000
+	armor_burst = 20
+	# Default: 15
+	# Range: 0 ~ 1000000
+	health_burst = 15
+	# Default: 80
+	# Range: 0 ~ 1000000
+	eel_roar = 80
+	# Default: 140
+	# Range: 0 ~ 1000000
+	eel_bite = 140
+	# Default: 120
+	# Range: 0 ~ 1000000
+	cornelia_vortex = 120
+
+[duration]
+	#Ticks added per Extend Time augment to status effects and granted creature actions.
+	# Default: 200
+	# Range: 0 ~ 72000
+	extendTicks = 200
+	# Default: 240
+	# Range: 1 ~ 72000
+	armor_shatter = 240
+	# Default: 600
+	# Range: 1 ~ 72000
+	fury_of_the_depths = 600
+	# Default: 600
+	# Range: 1 ~ 72000
+	resilience_of_the_depths = 600
+	# Default: 60
+	# Range: 1 ~ 72000
+	scyphoid_sting = 60
+	# Default: 100
+	# Range: 1 ~ 72000
+	eel_roar = 100
+	# Default: 100
+	# Range: 1 ~ 72000
+	eel_bite = 100
+	# Default: 200
+	# Range: 1 ~ 72000
+	cornelia_vortex = 200
+
+[shatterBursts]
+	#Additional bridge damage only after the native full-stack ability qualifies; does not change Shatterspike.
+	# Default: 2.0
+	# Range: 0.0 ~ 1000000.0
+	armorExtraDamage = 2.0
+	#Additional bridge damage only after the native full-stack ability qualifies; does not change Shatterblade.
+	# Default: 2.0
+	# Range: 0.0 ~ 1000000.0
+	healthExtraDamage = 2.0
+
+[creatureActions]
+	#Siphoning Bite base damage; the native eel's default attack damage is 8.
+	# Default: 8.0
+	# Range: 0.0 ~ 1000000.0
+	biteDamage = 8.0
+	#Mana prepaid per additional second of Eel Roar.
+	# Default: 12
+	# Range: 0 ~ 1000000
+	roarUpkeep = 12
+	#Mana prepaid per additional second of Cornelia's Vortex.
+	# Default: 16
+	# Range: 0 ~ 1000000
+	vortexUpkeep = 16
+	#Maximum granted duration including Extend Time, in ticks.
+	# Default: 300
+	# Range: 1 ~ 72000
+	roarMaxTicks = 300
+	# Default: 400
+	# Range: 1 ~ 72000
+	vortexMaxTicks = 400
+	#Minimum seconds after roar ends before a new active cast; ongoing branches remain valid. Includes ten seconds of lingering debuffs.
+	# Default: 20
+	# Range: 0 ~ 3600
+	roarRecoverySeconds = 20
+	#Minimum seconds after vortex ends before a new active cast; ongoing branches remain valid.
+	# Default: 15
+	# Range: 0 ~ 3600
+	vortexRecoverySeconds = 15
+
+[cooldowns]
+	#Gate new active casts through Ars Conflux. Ongoing branches are unaffected.
+	enabled = true
+	creativeCooldown = false
+
+	[cooldowns.seconds]
+		# Default: 2
+		# Range: 0 ~ 3600
+		armor_shatter = 2
+		# Default: 5
+		# Range: 0 ~ 3600
+		fury_of_the_depths = 5
+		# Default: 5
+		# Range: 0 ~ 3600
+		resilience_of_the_depths = 5
+		# Default: 2
+		# Range: 0 ~ 3600
+		abyssal_shard = 2
+		# Default: 5
+		# Range: 0 ~ 3600
+		scyphoid_sting = 5
+		# Default: 3
+		# Range: 0 ~ 3600
+		terrible_chakram = 3
+		# Default: 5
+		# Range: 0 ~ 3600
+		maze_rose = 5
+		# Default: 3
+		# Range: 0 ~ 3600
+		armor_burst = 3
+		# Default: 3
+		# Range: 0 ~ 3600
+		health_burst = 3
+		# Default: 30
+		# Range: 0 ~ 3600
+		eel_roar = 30
+		# Default: 5
+		# Range: 0 ~ 3600
+		eel_bite = 5
+		# Default: 45
+		# Range: 0 ~ 3600
+		cornelia_vortex = 45

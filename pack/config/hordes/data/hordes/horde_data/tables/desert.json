@@ -1,0 +1,68 @@
+[
+ {
+  "entity": "minecraft:husk",
+  "weight": 24,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "cataclysm:koboleton",
+  "weight": 7,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "fangs_n_claws:desert_scorpion",
+  "weight": 8,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "moremonstersanimals:sand_spider",
+  "weight": 6,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "fangs_n_claws:hyena",
+  "weight": 5,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "thaumaturge:brainy_husk",
+  "weight": 5,
+  "first_day": 10,
+  "last_day": 0
+ },
+ {
+  "entity": "asedojapan:skeleton_samurai",
+  "weight": 5,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:skeleton",
+  "weight": 6,
+  "first_day": 0,
+  "last_day": 20
+ },
+ {
+  "entity": "moremonstersanimals:wither_scorpion",
+  "weight": 3,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:wither_skeleton",
+  "weight": 5,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "royalvariations:royal_zombie",
+  "weight": 1,
+  "first_day": 50,
+  "last_day": 0
+ }
+]

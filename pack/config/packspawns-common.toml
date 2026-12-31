@@ -1,0 +1,4 @@
+#Nights without any horde, for the whole server, after a night with a horde.
+# Default: 5
+# Range: 0 ~ 1000
+nightsBetweenHordes = 5

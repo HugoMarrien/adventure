@@ -1,52 +1,112 @@
 [
-	{
-		"entity": "minecraft:pillager",
-		"weight": 15,
-		"first_day": 0,
-		"last_day": 0
-	},
-	{
-		"entity": "minecraft:vindicator",
-		"weight": 10,
-		"first_day": 0,
-		"last_day": 0
-	},
-	{
-		"entity": "minecraft:witch",
-		"weight": 5,
-		"first_day": 20,
-		"last_day": 0
-	},
-	{
-		"entity": "minecraft:ravager",
-		"weight": 5,
-		"first_day": 30,
-		"last_day": 40
-	},
-	{
-		"entity": "minecraft:evoker",
-		"weight": 3,
-		"first_day": 40,
-		"last_day": 40
-	},
-	{
-		"entity": "minecraft:illusioner",
-		"weight": 5,
-		"first_day": 50,
-		"last_day": 0
-	},
-	{
-		"entity": "minecraft:ravager",
-		"weight": 3,
-		"first_day": 50,
-		"last_day": 0,
-		"nbt": "{Passengers:[{id:evoker}]}"
-	},
-	{
-		"entity": "minecraft:ravager",
-		"weight": 5,
-		"first_day": 50,
-		"last_day": 0,
-		"nbt": "{Passengers:[{id:pillager}]}"
-	}
+ {
+  "entity": "fangs_n_claws:goblin",
+  "weight": 14,
+  "first_day": 0,
+  "last_day": 10
+ },
+ {
+  "entity": "twilightforest:redcap",
+  "weight": 8,
+  "first_day": 0,
+  "last_day": 10
+ },
+ {
+  "entity": "minecraft:pillager",
+  "weight": 6,
+  "first_day": 0,
+  "last_day": 10
+ },
+ {
+  "entity": "hollowmarch:reaver",
+  "weight": 5,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:pillager",
+  "weight": 13,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:vindicator",
+  "weight": 8,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "asedojapan:pillager_oyumi",
+  "weight": 6,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "asedojapan:vindicator_samurai",
+  "weight": 5,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "thaumaturge:cultist_knight",
+  "weight": 4,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:witch",
+  "weight": 4,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "hollowmarch:gearsmith",
+  "weight": 3,
+  "first_day": 30,
+  "last_day": 0
+ },
+ {
+  "entity": "thaumaturge:cultist_cleric",
+  "weight": 2,
+  "first_day": 30,
+  "last_day": 0
+ },
+ {
+  "entity": "block_factorys_bosses:pirate_rook",
+  "weight": 4,
+  "first_day": 30,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:ravager",
+  "weight": 3,
+  "first_day": 30,
+  "last_day": 40
+ },
+ {
+  "entity": "minecraft:evoker",
+  "weight": 2,
+  "first_day": 40,
+  "last_day": 40
+ },
+ {
+  "entity": "minecraft:illusioner",
+  "weight": 3,
+  "first_day": 50,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:ravager",
+  "weight": 2,
+  "first_day": 50,
+  "last_day": 0,
+  "nbt": "{Passengers:[{id:evoker}]}"
+ },
+ {
+  "entity": "minecraft:ravager",
+  "weight": 3,
+  "first_day": 50,
+  "last_day": 0,
+  "nbt": "{Passengers:[{id:pillager}]}"
+ }
 ]

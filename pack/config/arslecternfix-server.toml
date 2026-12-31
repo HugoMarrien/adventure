@@ -1,0 +1,3 @@
+# Default: 10
+# Range: 1 ~ 40
+rescanIntervalTicks = 10

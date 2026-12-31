@@ -1,0 +1,218 @@
+{
+ "type": "gateways:normal",
+ "size": "large",
+ "color": "#0E6E75",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "deeperdarker:sculk_leech",
+     "count": 6
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "faerithia:cave_skitter",
+     "count": 3
+    }
+   ],
+   "modifiers": [],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "deeperdarker:sculk_leech",
+     "rolls": 12
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "faerithia:cave_skitter",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 40,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1200,
+   "setup_time": 100
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "deeperdarker:sculk_snapper",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "faerithia:cave_skitter",
+     "count": 3
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.1
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "deeperdarker:sculk_snapper",
+     "rolls": 8
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "faerithia:cave_skitter",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 80,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 300
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "deeperdarker:shattered",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "deeperdarker:sculk_leech",
+     "count": 4
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.15
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_value",
+     "value": 1.5
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "deeperdarker:shattered",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "deeperdarker:sculk_leech",
+     "rolls": 12
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 120,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1600,
+   "setup_time": 300
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "deeperdarker:shattered",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "deeperdarker:sculk_snapper",
+     "count": 4
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.25
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.knockback_resistance",
+     "operation": "add_value",
+     "value": 0.3
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.armor",
+     "operation": "add_value",
+     "value": 3
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_value",
+     "value": 2
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "deeperdarker:shattered",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "deeperdarker:sculk_snapper",
+     "rolls": 12
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 160,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 2000,
+   "setup_time": 300
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "minecraft:chests/ancient_city",
+   "rolls": 5,
+   "desc": "rewards.pack.loot_table.ancient_city"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:slowness",
+   "duration": 400
+  }
+ ],
+ "rules": {
+  "allow_discarding": true
+ }
+}

@@ -1,42 +1,230 @@
 [
-    {
-        "function": "hordes:set_spawntable",
-        "value": [
-            "hordes:default"
-        ],
-        "conditions": []
-    },
-    {
-        "function": "hordes:multiple",
-        "value": [
-            {
-                "function": "hordes:set_spawntable",
-                "value": [
-                    "hordes:drowned"
-                ],
-                "conditions": []
-            },
-            {
-                "function": "hordes:set_spawn_type",
-                "value": "prefer_water",
-                "conditions": []
-            }
-        ],
-        "conditions": [
-            {
-                "name": "hordes:biome",
-                "value": "#minecraft:is_ocean"
-            },
-            {
-                "name": "hordes:not",
-                "value": {
-                    "name": "hordes:biome",
-                    "value": [
-                        "minecraft:frozen_ocean",
-                        "minecraft:deep_frozen_ocean"
-                    ]
-                }
-            }
-        ]
+ {
+  "function": "hordes:set_spawntable",
+  "value": "hordes:default",
+  "conditions": []
+ },
+ {
+  "function": "hordes:weighted_random",
+  "conditions": [],
+  "value": [
+   {
+    "function": "hordes:multiple",
+    "value": [
+     {
+      "function": "hordes:set_spawntable",
+      "value": "hordes:default",
+      "conditions": []
+     }
+    ],
+    "conditions": [],
+    "weight": 30
+   },
+   {
+    "function": "hordes:multiple",
+    "value": [
+     {
+      "function": "hordes:set_spawntable",
+      "value": "hordes:skeletons",
+      "conditions": []
+     },
+     {
+      "function": "hordes:set_start_message",
+      "value": "message.pack.horde.skeletons",
+      "conditions": []
+     }
+    ],
+    "conditions": [],
+    "weight": 16
+   },
+   {
+    "function": "hordes:multiple",
+    "value": [
+     {
+      "function": "hordes:set_spawntable",
+      "value": "hordes:goblins",
+      "conditions": []
+     },
+     {
+      "function": "hordes:set_start_message",
+      "value": "message.pack.horde.goblins",
+      "conditions": []
+     }
+    ],
+    "conditions": [],
+    "weight": 14
+   },
+   {
+    "function": "hordes:multiple",
+    "value": [
+     {
+      "function": "hordes:set_spawntable",
+      "value": "hordes:beasts",
+      "conditions": []
+     },
+     {
+      "function": "hordes:set_start_message",
+      "value": "message.pack.horde.beasts",
+      "conditions": []
+     }
+    ],
+    "conditions": [],
+    "weight": 13
+   },
+   {
+    "function": "hordes:multiple",
+    "value": [
+     {
+      "function": "hordes:set_spawntable",
+      "value": "hordes:insects",
+      "conditions": []
+     },
+     {
+      "function": "hordes:set_start_message",
+      "value": "message.pack.horde.insects",
+      "conditions": []
+     }
+    ],
+    "conditions": [],
+    "weight": 12
+   },
+   {
+    "function": "hordes:multiple",
+    "value": [
+     {
+      "function": "hordes:set_spawntable",
+      "value": "hordes:mixed_mobs",
+      "conditions": []
+     },
+     {
+      "function": "hordes:set_start_message",
+      "value": "message.pack.horde.mixed_mobs",
+      "conditions": []
+     }
+    ],
+    "conditions": [],
+    "weight": 12
+   },
+   {
+    "function": "hordes:multiple",
+    "value": [
+     {
+      "function": "hordes:set_spawntable",
+      "value": "hordes:illagers",
+      "conditions": []
+     },
+     {
+      "function": "hordes:set_start_message",
+      "value": "message.pack.horde.illagers",
+      "conditions": []
+     }
+    ],
+    "conditions": [],
+    "weight": 10
+   },
+   {
+    "function": "hordes:multiple",
+    "value": [
+     {
+      "function": "hordes:set_spawntable",
+      "value": "hordes:nightmares",
+      "conditions": []
+     },
+     {
+      "function": "hordes:set_start_message",
+      "value": "message.pack.horde.nightmares",
+      "conditions": []
+     }
+    ],
+    "conditions": [],
+    "weight": 9
+   }
+  ]
+ },
+ {
+  "function": "hordes:multiple",
+  "value": [
+   {
+    "function": "hordes:set_spawntable",
+    "value": "hordes:desert",
+    "conditions": []
+   },
+   {
+    "function": "hordes:set_start_message",
+    "value": "message.pack.horde.desert",
+    "conditions": []
+   }
+  ],
+  "conditions": [
+   {
+    "name": "hordes:biome",
+    "value": "#c:is_desert"
+   },
+   {
+    "name": "hordes:random",
+    "value": 0.6
+   }
+  ]
+ },
+ {
+  "function": "hordes:multiple",
+  "value": [
+   {
+    "function": "hordes:set_spawntable",
+    "value": "hordes:frost",
+    "conditions": []
+   },
+   {
+    "function": "hordes:set_start_message",
+    "value": "message.pack.horde.frost",
+    "conditions": []
+   }
+  ],
+  "conditions": [
+   {
+    "name": "hordes:biome",
+    "value": "#c:is_snowy"
+   },
+   {
+    "name": "hordes:random",
+    "value": 0.6
+   }
+  ]
+ },
+ {
+  "function": "hordes:multiple",
+  "value": [
+   {
+    "function": "hordes:set_spawntable",
+    "value": "hordes:drowned",
+    "conditions": []
+   },
+   {
+    "function": "hordes:set_start_message",
+    "value": "message.pack.horde.drowned",
+    "conditions": []
+   },
+   {
+    "function": "hordes:set_spawn_type",
+    "value": "prefer_water",
+    "conditions": []
+   }
+  ],
+  "conditions": [
+   {
+    "name": "hordes:biome",
+    "value": "#minecraft:is_ocean"
+   },
+   {
+    "name": "hordes:not",
+    "value": {
+     "name": "hordes:biome",
+     "value": [
+      "minecraft:frozen_ocean",
+      "minecraft:deep_frozen_ocean"
+     ]
     }
+   }
+  ]
+ }
 ]

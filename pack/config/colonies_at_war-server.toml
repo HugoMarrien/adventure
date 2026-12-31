@@ -1,0 +1,383 @@
+#Colonies at War
+[war]
+	#How far a war may go: skirmish, siege or conquest.
+	#skirmish  - a warband marches and a battle is fought, in the world or as a number, and the
+	#            winner carries off plunder; but no wall is breached, nobody is taken captive, and
+	#            peace is a white peace or gold - the war goals raze and conquer are refused.
+	#siege     - breaches (the raze goal), captives and ransom, mercenaries.
+	#conquest  - all of the above, plus the conquer goal: a town overrun becomes the victor's
+	#            vassal and pays tribute out of its warehouse every day for a while.
+	warLevel = "siege"
+	#Raiders and enemy warbands may break wall blocks. Off makes walls scenery;
+	#on is the point of them - a wall you cannot lose is a wall nobody attacks.
+	wallsCanBreak = true
+	#Standing at or below which the declare-war button unlocks. War is never declared
+	#by the game; this only decides when a person is allowed to declare it.
+	# Default: -40
+	# Range: -100 ~ 0
+	warThreshold = -40
+	#Count walls built from other style packs, not only this mod's own pieces.
+	#Nearly every MineColonies style pack ships a walls/ category - Caledonia's
+	#curtain walls, the Fortress ramparts, Nordic's palisade. With this on, a town
+	#ringed with those scores as walled, measured inside the decoration's own
+	#corners. Off leaves only blocks this mod placed itself counting.
+	countStylePackWalls = true
+	#Extra blueprint folder names that mean 'this is a wall', comma separated.
+	#Only needed for a style pack that files its walls under a name of its own;
+	#walls, wall, gate, gates, fortifications, rampart, ramparts and palisade are
+	#always counted, and moat, fence, misc, hedge and path never are.
+	extraWallFolders = ""
+	#What the Find the Raiders research does. While a town is raided, its patrolling
+	#guards are told every few seconds where the nearest raider is and go to him, and
+	#any idle or napping guard with a raider within reach is set on him at once. Off
+	#leaves the research in the tree doing nothing.
+	findTheRaiders = true
+
+#Campaigns - the warband that marches when a war is declared
+[campaigns]
+	#When the warband arrives at a colony somebody is watching, fight it for real: a raid
+	#at their gate, their guards against your soldiers. Off, every battle is a number and
+	#a report, even with the defender standing on the wall.
+	siegeInWorld = true
+	#What a warband's soldiers look like: barbarian, norsemen, pirate or amazon.
+	#They are MineColonies' raiders with a colony's name; a model of their own is later.
+	armyLook = "barbarian"
+	#How many nights a warband stays at the walls before the fight is decided.
+	#Soldiers still standing when the last night ends have overrun the town.
+	# Default: 1
+	# Range: 1 ~ 3
+	siegeNights = 1
+	#Minutes of real time a warband needs per 200 blocks, each way.
+	# Default: 1.0
+	# Range: 0.1 ~ 30.0
+	marchMinutesPer200Blocks = 1.0
+	#The shortest march there is, in minutes, however close the two towns stand.
+	# Default: 3.0
+	# Range: 0.1 ~ 60.0
+	marchMinimumMinutes = 3.0
+	#Rolls of the plunder loot table a decisive victory over a poor town earns;
+	#a rich town and the 'plunder' war goal add to it.
+	# Default: 3
+	# Range: 1 ~ 12
+	plunderRolls = 3
+	#Food taken from the warehouse per guard when a warband musters. Short of it the men
+	#still march, hungry, at three quarters of their strength. 0 turns supply off.
+	# Default: 2
+	# Range: 0 ~ 16
+	rationsPerGuard = 2
+	#With The Waking World installed, a warband may march on one of its kingdoms: a number,
+	#never a raid, and the kingdom holds it against the colony's owner afterwards.
+	marchOnKingdoms = true
+	#How much of a kingdom's standing with the player an attack on it costs; a sack costs it twice.
+	# Default: 10
+	# Range: 0 ~ 50
+	kingdomStandingCost = 10
+	#The men who fell in a lost fight are held by the colony or kingdom that beat them, up to half the
+	#warband, until a ransom is paid (/war ransom) or they are let go. Nobody dies. Off, and they all limp home.
+	captives = true
+	#Gold ingots a held man costs to buy back. A colony that holds him gets the gold.
+	# Default: 4
+	# Range: 0 ~ 64
+	ransomGold = 4
+	#Days a held man is kept before he is let go for nothing.
+	# Default: 3
+	# Range: 1 ~ 30
+	ransomDays = 3
+	#Experience every guard who fought earns when the warband is home (half again for a victory),
+	#on his guard job's own skills, so a warband that has been out is worth more. 0 turns it off.
+	# Default: 20
+	# Range: 0 ~ 200
+	campaignExperience = 20
+	#A warband may march on a raider camp (the camp is cleared - its spawners smashed) or a
+	#village (robbed). What counts as which is the structure tags #colonies_at_war:camp and :village.
+	marchOnCamps = true
+	#What one of Guard Villagers' guards adds to a village's defence (an iron golem adds 15, a
+	#villager 2). A warband that fights a village with guards loses men to them. Without Guard
+	#Villagers installed this does nothing.
+	# Default: 12
+	# Range: 0 ~ 60
+	villageGuardWeight = 12
+	#A kingdom that was marched on sends its own men to the colony some days later - a real raid,
+	#fought when somebody is there. Off, and a kingdom only holds a grudge.
+	kingdomsStrikeBack = true
+	#A camp or a village that was marched on (won or lost) sends its survivors to the colony some
+	#days later - raiders, or a militia led by its surviving Guard Villagers' guards - as a real raid,
+	#fought when somebody is there, on the same days as a kingdom's. Off, and nobody comes.
+	placesStrikeBack = true
+	#Days until a kingdom's, a camp's or a village's men arrive after an attack on it; a sack is
+	#answered in half the time. Unpaid for a week (nobody home), the debt is forgotten.
+	# Default: 2
+	# Range: 1 ~ 14
+	reprisalDays = 2
+	#Days a truce holds after a peace: neither side may declare war again until it runs out.
+	# Default: 7
+	# Range: 1 ~ 60
+	truceDays = 7
+	#Days a peace offer, or an offer of alliance, stands before it lapses unanswered.
+	# Default: 2
+	# Range: 1 ~ 30
+	offerDays = 2
+	#Gold ingots a sellsword costs to hire for one campaign (at siege depth or deeper).
+	#Sellswords wait at the War Room and go with the next warband; they are not citizens,
+	#they cannot be held captive, and they take a share of the plunder.
+	# Default: 3
+	# Range: 0 ~ 64
+	mercenaryGold = 3
+	#How many sellswords a War Room may keep waiting, per level of the War Room.
+	# Default: 2
+	# Range: 0 ~ 10
+	mercenariesPerLevel = 2
+	#Days sellswords wait for a campaign before they take their pay and leave.
+	# Default: 3
+	# Range: 1 ~ 30
+	mercenaryDays = 3
+	#Days a town overrun by a warband whose war goal was 'conquer' stays the victor's vassal
+	#(at conquest depth). While it does it pays tribute daily and cannot march on its lord.
+	# Default: 7
+	# Range: 1 ~ 60
+	vassalDays = 7
+	#Stacks of goods (16 a stack) a vassal's warehouse pays its lord every day.
+	# Default: 2
+	# Range: 0 ~ 12
+	tributeStacks = 2
+	#Standing at or above which two colonies read as warm - the mirror of warThreshold. An
+	#alliance, once sworn, lifts standing to at least this; with alliances.allianceNeedsWarm on,
+	#it is also the standing needed to offer one. An alliance is never made by the game.
+	# Default: 40
+	# Range: 0 ~ 100
+	allyThreshold = 40
+
+#Alliances - offered and accepted by hand, left with notice, and betrayal remembered.
+#Every time below is in hours of server time: 72,000 ticks of overworld game time. The clock
+#runs only while the server runs and is not paused, so downtime does not use it up; on a
+#server that is always on it reads as wall-clock hours, and a lagging server stretches it.
+[alliances]
+	#Whether an alliance may only be offered at warm standing (allyThreshold or more), as in
+	#0.3.0. Off, any two colonies not at war, not lord and vassal and not already allied may
+	#offer one: an alliance is something players agree on, not something standing earns.
+	allianceNeedsWarm = false
+	#Hours an offer of an alliance stays on the table before it lapses.
+	# Default: 48
+	# Range: 1 ~ 336
+	allyOfferHours = 48
+	#Hours a colony whose alliance was refused waits before it may offer the same colony again.
+	# Default: 12
+	# Range: 0 ~ 168
+	allyOfferCooldownHours = 12
+	#Hours of notice before an alliance one side leaves is over. While it runs the two are
+	#still allies (an attack is still a betrayal) and the leaver may take the notice back.
+	#0 ends an alliance at once.
+	# Default: 24
+	# Range: 0 ~ 336
+	allianceNoticeHours = 24
+	#Standing every witness of a betrayal loses toward the betrayer; the victim's own allies
+	#lose twice this.
+	# Default: 15
+	# Range: 0 ~ 100
+	betrayalWitnessCost = 15
+	#How far a betrayal is seen: every colony whose centre is within this many blocks (flat,
+	#same dimension) of the victim's or the betrayer's centre is a witness, besides both sides'
+	#allies. 0 makes every colony in that dimension a witness.
+	# Default: 1500
+	# Range: 0 ~ 30000
+	betrayalSightBlocks = 1500
+	#Hours the victim of a betrayal remembers it: until then the betrayer may not offer it an
+	#alliance. The victim may still offer one.
+	# Default: 168
+	# Range: 0 ~ 1440
+	betrayalMemoryHours = 168
+	#Letters kept per colony for owners who were away; older ones go first, and every letter
+	#goes after 14 x 24 hours.
+	# Default: 30
+	# Range: 5 ~ 100
+	lettersKept = 30
+
+#Convoys - goods sent to another colony or a kingdom, with an escort, for standing
+[convoys]
+	#Whether the War Room may send convoys at all.
+	convoys = true
+	#Stacks of goods (16 a stack) a convoy carries out of the warehouse; an ally gets three times as many.
+	# Default: 4
+	# Range: 1 ~ 24
+	convoyStacks = 4
+	#Standing a convoy that arrives earns with the colony or kingdom it went to.
+	# Default: 8
+	# Range: 0 ~ 40
+	convoyStanding = 8
+	#How many convoys a colony may send to the same partner in seven days. An alliance
+	#should be a season's work, not an afternoon's.
+	# Default: 2
+	# Range: 1 ~ 20
+	convoysPerWeek = 2
+
+#Caravans - goods carried between colonies by the Caravan Post's carter, a pack llama or a wagon,
+#and the guards assigned to the post (or lent by the War Room). Sending is free; the road is a number,
+#the time it takes.
+[caravans]
+	#Whether Caravan Posts may send caravans at all. Trips already on the road finish either way.
+	caravans = true
+	#Minutes a caravan takes for every 200 blocks between the two posts, one way.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	caravanMinutesPer200 = 1.0
+	#The shortest a caravan's trip may be, one way, in minutes, however near and however fast.
+	# Default: 2.0
+	# Range: 0.5 ~ 30.0
+	caravanMinimumMinutes = 2.0
+	#How much faster each post level past the first makes the trip: 0.10 takes a level 5 post
+	#there in six tenths of a level 1 post's time.
+	# Default: 0.1
+	# Range: 0.0 ~ 0.18
+	caravanLevelSpeedup = 0.1
+	#The post's load per trip, in percent of the table (4, 6, 9, 12 and 16 stacks by level),
+	#before the Axles research adds its stacks.
+	# Default: 100
+	# Range: 25 ~ 400
+	caravanLoadPercent = 100
+	#No longer used since 0.4.1: caravanGuardSlots below says how many guards ride along.
+	#Kept so that a config file from 0.4.0 still reads.
+	# Default: 2
+	# Range: 0 ~ 8
+	caravanEscortPerLevel = 2
+	#Guards a Caravan Post may have assigned in its Guards tab, by post level 1 to 5. They ride with
+	#every caravan of the post; with none assigned, the War Room lends up to this many of its own.
+	#Five whole numbers from 0 to 16; anything else reads as the default [1, 2, 4, 5, 8].
+	caravanGuardSlots = [1, 2, 4, 5, 8]
+	#Blocks the carter walks the caravan out past the post's road before it is on its way.
+	#0 leaves from the road itself.
+	# Default: 48
+	# Range: 0 ~ 128
+	caravanWalkOut = 48
+	#Whether a pack llama walks out beside the carter. It is for the eye only: the goods are
+	#in the trip, never in the llama, and it is gone once the caravan is on the road.
+	caravanBeast = true
+	#Whether a caravan from a Caravan Post of level 2 or more leaves town as a wagon pulled by animals:
+	#a donkey at level 2, a horse at 3, a pair of horses at 4 and 5. False keeps the pack llama of
+	#0.4.0 at every level. The wagon is for the eye only, like the llama. It needs caravanBeast on;
+	#on a server with animals off the carter draws the wagon himself.
+	caravanWagons = true
+	#Whether supporters of Lovkar's mods may give their colony's wagons another look (Country, Painted or
+	#Mantle; cosmetic only). True reads the supporter list from supporters.lovkarsquid.com (a salted hash of each
+	#listed UUID, never a name), off the game thread, at start and every 10 minutes; nothing about it is sent
+	#to players. False reads nothing and every wagon is the Merchant wagon.
+	supporterLooks = true
+	#How much a Mantle wagon (a supporter look) moves and glows while its caravan leaves town: all (its eyes
+	#blink, its tentacles sway and reach, its wheels turn, and a few motes, code glyphs and signal rings of its
+	#own rise from it), calm (it moves, without particles or sounds) or off (it stands still as one model).
+	#Other wagons are not affected.
+	caravanWagonEffects = "all"
+	#Only a caravan whose trip takes at least this many minutes one way can be ambushed by bandits on
+	#the road. 0 turns ambushes off. Never a bird.
+	# Default: 6.0
+	# Range: 0.0 ~ 60.0
+	caravanAmbushMinMinutes = 6.0
+	#Percent of the trips long enough (see caravanAmbushMinMinutes) that are ambushed. The escort decides
+	#how it ends: a strong one drives the bandits off, a weak one or none loses up to half of the goods
+	#and its guards come home wounded.
+	# Default: 8
+	# Range: 0 ~ 100
+	caravanAmbushChance = 8
+	#Whether a guard of an escort that lost an ambush may die (one chance in four) instead of coming
+	#home wounded. Off: no guard is ever lost to bandits.
+	caravanGuardsCanDie = false
+	#Standing a caravan that arrives earns with the colony it went to, at most once a day
+	#(24 hours of server time) between the same two colonies.
+	# Default: 2
+	# Range: 0 ~ 10
+	caravanStanding = 2
+	#Whether a caravan may carry a gift to a colony that is not an ally. Never to a colony at
+	#war with the sender, nor to one in notice with it.
+	caravansToNonAllies = true
+	#Hours a trade offer waits for its answer, and then again, once accepted, for both halves to
+	#be packed. Until both are packed either side may call it off; the goods go back to their post.
+	# Default: 48
+	# Range: 1 ~ 336
+	tradeHours = 48
+	#Hours an ask for goods (or a builder's request passed to the allies) waits for an ally to
+	#take it on, and then again for the ally's caravan to set out with it.
+	# Default: 48
+	# Range: 1 ~ 336
+	askHours = 48
+	#Trades that may be open between the same two allies at one time.
+	# Default: 3
+	# Range: 1 ~ 10
+	tradesPerPair = 3
+	#Asks and builder's requests a colony may have open with its allies at one time.
+	# Default: 5
+	# Range: 1 ~ 20
+	asksOpen = 5
+	#Whether an ask or a builder's help that is small enough for a bird goes by the post's pigeon or
+	#eagle instead of waiting for a carter. Trades always go by caravan.
+	helpByBird = true
+
+#Birds - the Caravan Post's loft: pigeons from level 1, eagles later, for small loads that
+#should not wait for a caravan. No carter, no escort; the bird is back after as long again.
+[birds]
+	#Whether Caravan Posts keep birds at all. Birds already in the air finish their trip either way.
+	birds = true
+	#Items in the one stack a pigeon carries.
+	# Default: 16
+	# Range: 1 ~ 64
+	pigeonItems = 16
+	#Whole stacks an eagle carries.
+	# Default: 2
+	# Range: 1 ~ 9
+	eagleStacks = 2
+	#How much of a caravan's time a pigeon takes: 0.35 is a little over a third.
+	# Default: 0.35
+	# Range: 0.05 ~ 1.0
+	pigeonSpeed = 0.35
+	#How much of a caravan's time an eagle takes.
+	# Default: 0.25
+	# Range: 0.05 ~ 1.0
+	eagleSpeed = 0.25
+	#The shortest a bird's trip may be, one way, in minutes, however near.
+	# Default: 0.5
+	# Range: 0.1 ~ 10.0
+	birdMinimumMinutes = 0.5
+	#The post level at which the loft keeps an eagle without the Falconry research (two at level 5).
+	#With Falconry the loft keeps one from level 2.
+	# Default: 4
+	# Range: 1 ~ 5
+	eagleLevel = 4
+
+#Expeditions - the War Room's Explorer, sent out to a biome with an escort
+[expeditions]
+	#Whether the War Room may send expeditions at all.
+	expeditions = true
+	#How far round the colony the Explorer looks for a biome, in blocks. The country is
+	#sampled every 64 blocks off the world's noise; nothing is loaded to ask.
+	# Default: 2048
+	# Range: 256 ~ 8192
+	expeditionRange = 2048
+	#Minutes spent out there per level of difficulty, once the party has arrived:
+	#easy is one level, deadly is four. The walk there and back is on top, at the
+	#campaign's own rate.
+	# Default: 2.0
+	# Range: 0.1 ~ 60.0
+	exploreMinutesPerLevel = 2.0
+	#Base rolls on the biome's own loot table; a harder trip, a bigger escort and a
+	#better Explorer each add to it, up to fourteen.
+	# Default: 2
+	# Range: 0 ~ 10
+	expeditionRolls = 2
+
+#Captains - one named man at the head of every raid on a colony
+[captains]
+	#Every raid on a colony - MineColonies' barbarians, pirates, Egyptians, Norsemen and Amazons,
+	#a neighbour's warband, a kingdom's men - is led by a named captain: its chief if it brought
+	#one, else its first fighting man. He wears a full set of armour and carries a weapon a tier
+	#above his men (neither ever drops), and the town is told when he takes the field and when he
+	#falls. Off, raids have no captains; a captain already in the field keeps his name and gear.
+	captains = true
+	#How much more health a captain has than the raid gave him, in percent: 100 doubles it.
+	# Default: 100
+	# Range: 0 ~ 1000
+	captainExtraHealth = 100
+	#A red bar with the captain's name and health, on the screen of every player within 64 blocks
+	#of him, gone when he dies or the raid ends.
+	captainBossBar = true
+	#What a captain leaves when a player or a colony guard kills him, once: banner (a banner in
+	#his raid's colours, named for him, saying which raid on which colony and on what day he
+	#fell) or weapon (his weapon, named for him, with the same words).
+	captainTrophy = "banner"

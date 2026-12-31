@@ -1,0 +1,228 @@
+{
+ "type": "gateways:normal",
+ "size": "medium",
+ "color": "#B5272D",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "asedojapan:zombie_samurai",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "asedojapan:skeleton_oyumi",
+     "count": 2
+    }
+   ],
+   "modifiers": [],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "asedojapan:zombie_samurai",
+     "rolls": 10
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "asedojapan:skeleton_oyumi",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 40,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1200,
+   "setup_time": 100
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "asedojapan:skeleton_samurai",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "asedojapan:skeleton_oyumi",
+     "count": 3
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.1
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "asedojapan:skeleton_samurai",
+     "rolls": 10
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "asedojapan:skeleton_oyumi",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 80,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 300
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "asedojapan:vindicator_samurai",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "asedojapan:pillager_oyumi",
+     "count": 3
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.15
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_value",
+     "value": 1.5
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "asedojapan:vindicator_samurai",
+     "rolls": 12
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "asedojapan:pillager_oyumi",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 120,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1600,
+   "setup_time": 300
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "asedojapan:skeleton_o_yoroi_samurai",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "asedojapan:wither_raijin_samurai",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "asedojapan:skeleton_oyumi",
+     "count": 3
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.25
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.knockback_resistance",
+     "operation": "add_value",
+     "value": 0.3
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.armor",
+     "operation": "add_value",
+     "value": 3
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_value",
+     "value": 2
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "asedojapan:skeleton_o_yoroi_samurai",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "asedojapan:wither_raijin_samurai",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "asedojapan:skeleton_oyumi",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 160,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 2000,
+   "setup_time": 300
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "minecraft:chests/pillager_outpost",
+   "rolls": 10,
+   "desc": "rewards.pack.loot_table.pillager_outpost"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:slowness",
+   "duration": 400
+  }
+ ],
+ "rules": {
+  "allow_discarding": true
+ }
+}

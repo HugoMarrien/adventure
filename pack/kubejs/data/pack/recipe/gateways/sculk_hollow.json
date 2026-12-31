@@ -1,0 +1,27 @@
+{
+ "type": "gateways:gate_recipe",
+ "group": "gateways",
+ "pattern": [
+  "SAS",
+  "AEA",
+  "SHS"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:sculk"
+  },
+  "A": {
+   "tag": "c:gems/amethyst"
+  },
+  "E": {
+   "item": "minecraft:ender_eye"
+  },
+  "H": {
+   "item": "minecraft:echo_shard"
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "pack:sculk_hollow"
+}

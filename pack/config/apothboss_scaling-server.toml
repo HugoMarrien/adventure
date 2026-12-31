@@ -1,0 +1,205 @@
+[general]
+	#Interruptor geral do scaling.
+	enabled = true
+	#Escala monstros comuns (hostis que não são boss).
+	scale_common_mobs = true
+	#Escala bosses.
+	scale_bosses = true
+	#Escala Max Health (modificador de atributo).
+	max_health = true
+	#Escala Attack Damage (multiplicador aplicado no evento de dano).
+	attack_damage = true
+	#Escala Armor (multiplicador de atributo).
+	armor = true
+	#Logs detalhados de scaling (entidade, tier e multiplicadores).
+	debug_log = false
+	#Entidades excluídas do scaling (ex.: "minecraft:zombie"). Formato "modid:entidade".
+	excluded_entities = []
+	#Entidades tratadas explicitamente como boss (ex.: "iceandfire:fire_dragon"). Formato "modid:entidade".
+	boss_entities = []
+
+[boss_detection]
+	#Vida base máxima mínima (antes do scaling) para classificar uma entidade como boss.
+	# Default: 100.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	health_threshold = 100.0
+
+[player_scaling]
+	#Escala vida/dano conforme o número de jogadores próximos.
+	enabled = true
+	#Raio (blocos) para contar jogadores próximos.
+	# Default: 100.0
+	# Range: 1.0 ~ 512.0
+	radius = 100.0
+	#Expoente da fórmula: multiplicador = jogadoresPróximos ^ expoente (0.5 = raiz quadrada, como o ScalingMobs).
+	# Default: 0.5
+	# Range: 0.0 ~ 4.0
+	exponent = 0.5
+	#Reavalia dinamicamente conforme jogadores se aproximam/afastam.
+	dynamic = true
+
+[limits]
+	#Teto máximo da armadura produzida pelo nosso scaling para BOSSES (30 = 80% de redução de dano).
+	# Default: 30.0
+	# Range: 0.0 ~ 100.0
+	boss_armor_cap = 30.0
+	#Teto máximo da armadura produzida pelo nosso scaling para MOBS COMUNS (armadura alta 'mura' armas de dano baixo).
+	# Default: 10.0
+	# Range: 0.0 ~ 100.0
+	mob_armor_cap = 10.0
+
+[mod_scaling]
+	#Multiplicador extra para mobs vanilla (minecraft:*) aplicado sobre o multiplicador do tier.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	minecraft = 1.0
+	#Multiplicador extra para mobs de outros mods (fallback) aplicado sobre o multiplicador do tier.
+	# Default: 1.2
+	# Range: 0.0 ~ 100.0
+	default = 1.2
+	#Multiplicador extra para bosses do Apotheosis (Invaders/Elites), aplicado sobre o multiplicador do tier.
+	# Default: 0.7
+	# Range: 0.0 ~ 100.0
+	apotheosis = 0.7
+	#Overrides por mod no formato "modid:multiplicador" (ex.: "iceandfire:1.7").
+	overrides = []
+
+	[multipliers.haven]
+		#Multiplicador de Max Health no tier haven.
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		max_health = 1.0
+		#Multiplicador de Attack Damage no tier haven.
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		attack_damage = 1.0
+		#Multiplicador de Armor no tier haven.
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		armor = 1.0
+
+	[multipliers.frontier]
+		#Multiplicador de Max Health no tier frontier.
+		# Default: 1.08
+		# Range: 0.0 ~ 1000.0
+		max_health = 1.08
+		#Multiplicador de Attack Damage no tier frontier.
+		# Default: 1.05
+		# Range: 0.0 ~ 1000.0
+		attack_damage = 1.05
+		#Multiplicador de Armor no tier frontier.
+		# Default: 1.05
+		# Range: 0.0 ~ 1000.0
+		armor = 1.05
+
+	[multipliers.ascent]
+		#Multiplicador de Max Health no tier ascent.
+		# Default: 1.16
+		# Range: 0.0 ~ 1000.0
+		max_health = 1.16
+		#Multiplicador de Attack Damage no tier ascent.
+		# Default: 1.1
+		# Range: 0.0 ~ 1000.0
+		attack_damage = 1.1
+		#Multiplicador de Armor no tier ascent.
+		# Default: 1.1
+		# Range: 0.0 ~ 1000.0
+		armor = 1.1
+
+	[multipliers.summit]
+		#Multiplicador de Max Health no tier summit.
+		# Default: 1.25
+		# Range: 0.0 ~ 1000.0
+		max_health = 1.25
+		#Multiplicador de Attack Damage no tier summit.
+		# Default: 1.15
+		# Range: 0.0 ~ 1000.0
+		attack_damage = 1.15
+		#Multiplicador de Armor no tier summit.
+		# Default: 1.15
+		# Range: 0.0 ~ 1000.0
+		armor = 1.15
+
+	[multipliers.pinnacle]
+		#Multiplicador de Max Health no tier pinnacle.
+		# Default: 1.35
+		# Range: 0.0 ~ 1000.0
+		max_health = 1.35
+		#Multiplicador de Attack Damage no tier pinnacle.
+		# Default: 1.2
+		# Range: 0.0 ~ 1000.0
+		attack_damage = 1.2
+		#Multiplicador de Armor no tier pinnacle.
+		# Default: 1.2
+		# Range: 0.0 ~ 1000.0
+		armor = 1.2
+
+	[boss_multipliers.haven]
+		#Multiplicador de Max Health para BOSSES no tier haven.
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		max_health = 1.0
+		#Multiplicador de Attack Damage para BOSSES no tier haven.
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		attack_damage = 1.0
+		#Multiplicador de Armor para BOSSES no tier haven.
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		armor = 1.0
+
+	[boss_multipliers.frontier]
+		#Multiplicador de Max Health para BOSSES no tier frontier.
+		# Default: 1.1
+		# Range: 0.0 ~ 1000.0
+		max_health = 1.1
+		#Multiplicador de Attack Damage para BOSSES no tier frontier.
+		# Default: 1.08
+		# Range: 0.0 ~ 1000.0
+		attack_damage = 1.08
+		#Multiplicador de Armor para BOSSES no tier frontier.
+		# Default: 1.05
+		# Range: 0.0 ~ 1000.0
+		armor = 1.05
+
+	[boss_multipliers.ascent]
+		#Multiplicador de Max Health para BOSSES no tier ascent.
+		# Default: 1.2
+		# Range: 0.0 ~ 1000.0
+		max_health = 1.2
+		#Multiplicador de Attack Damage para BOSSES no tier ascent.
+		# Default: 1.15
+		# Range: 0.0 ~ 1000.0
+		attack_damage = 1.15
+		#Multiplicador de Armor para BOSSES no tier ascent.
+		# Default: 1.12
+		# Range: 0.0 ~ 1000.0
+		armor = 1.12
+
+	[boss_multipliers.summit]
+		#Multiplicador de Max Health para BOSSES no tier summit.
+		# Default: 1.35
+		# Range: 0.0 ~ 1000.0
+		max_health = 1.35
+		#Multiplicador de Attack Damage para BOSSES no tier summit.
+		# Default: 1.25
+		# Range: 0.0 ~ 1000.0
+		attack_damage = 1.25
+		#Multiplicador de Armor para BOSSES no tier summit.
+		# Default: 1.2
+		# Range: 0.0 ~ 1000.0
+		armor = 1.2
+
+	[boss_multipliers.pinnacle]
+		#Multiplicador de Max Health para BOSSES no tier pinnacle.
+		# Default: 1.5
+		# Range: 0.0 ~ 1000.0
+		max_health = 1.5
+		#Multiplicador de Attack Damage para BOSSES no tier pinnacle.
+		# Default: 1.35
+		# Range: 0.0 ~ 1000.0
+		attack_damage = 1.35
+		#Multiplicador de Armor para BOSSES no tier pinnacle.
+		# Default: 1.3
+		# Range: 0.0 ~ 1000.0
+		armor = 1.3

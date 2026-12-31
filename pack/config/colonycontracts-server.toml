@@ -1,0 +1,55 @@
+#Who may interact with the contracts board and the obelisk.
+[permissions]
+	#Plain colony members may claim completed contracts.
+	memberCanClaim = true
+	#Plain colony members may reroll contracts. Officers always can.
+	memberCanReroll = false
+	#Players outside the colony may open the board (they still cannot claim).
+	nonMembersCanView = false
+	#Players with permission level 2 bypass colony checks.
+	opBypass = true
+
+#Contracts that react to the state of the colony.
+[living_colony]
+	#Enable colony-aware contract requirements and weighting.
+	enabled = true
+	#How long cached colony data (population, buildings, needs) is reused before it is read again, in game ticks.
+	# Default: 600
+	# Range: 100 ~ 24000
+	contextRefreshTicks = 600
+	#Weight multiplier for a contract whose colony_priority matches a full colony need (food: hungry citizens, building: open work orders, mining: no mine, defense: raid). 1.0 = priorities off.
+	# Default: 2.0
+	# Range: 1.0 ~ 10.0
+	priorityMultiplierMax = 2.0
+	#If colony data cannot be read: true = offer only contracts without colony_requirements, false = ignore requirements and offer the whole pool.
+	fallbackToLegacyPool = true
+
+#The contracts board.
+[board]
+	#How many contract offers the board shows at once.
+	# Default: 10
+	# Range: 3 ~ 12
+	offerCount = 10
+	#How many contracts a colony can have accepted at the same time. Never more than offerCount.
+	# Default: 3
+	# Range: 1 ~ 12
+	maxActive = 3
+	#Players who may claim contracts can deliver missing items straight from the colony Warehouse.
+	warehouseDelivery = true
+
+#Contract Seals, the shop at the board and the bonuses of the obelisk.
+[rewards]
+	#Show the shop at the contracts board. Its offers come from data packs (data/<namespace>/contract_shop).
+	shopEnabled = true
+	#One big contract for the whole colony every week, from Monday (server time). Data packs: data/<namespace>/weekly_contracts.
+	weeklyContract = true
+	#Extra Contract Seals for contracts finished in a row without abandoning any.
+	streakBonus = true
+	#Higher obelisk levels make the citizens of the colony happier.
+	obeliskHappiness = true
+	#Colony stories: chains of tasks with one big reward at the end. Data packs: data/<namespace>/stories.
+	stories = true
+	#In-game days before a finished story can be told again. 0 = every story only once per colony.
+	# Default: 14
+	# Range: 0 ~ 1000
+	storyRepeatDays = 14

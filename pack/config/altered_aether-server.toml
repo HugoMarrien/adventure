@@ -1,0 +1,86 @@
+#Campfires.
+[campfires]
+	#Whether every lit campfire (any block in #minecraft:campfires) sets your respawn
+	#point in the Aether, rather than only the ambrosium campfire. The Aether still puts out
+	#ordinary campfires placed there.
+	any_campfire_sets_respawn = false
+
+#Gravitite golems.
+[gravitite_golem]
+	#Most golems one network can hold. A golem that would take a network past this
+	#rests until there is room.
+	# Default: 6
+	# Range: 1 ~ 16
+	max_network_golems = 6
+
+#Essence sources.
+[essence]
+	#Blocks a Dowsing Rod reaches for an Essence Channel or Wellspring.
+	# Default: 256
+	# Range: 16 ~ 4096
+	dowsing_range = 256
+
+#The solar thermal plant (with Create): zanite lenses aim sunlight at a solar receiver, which boils
+#water into steam; a Create boiler piped the steam takes it as heat and water. t is a game tick.
+[solar]
+	#Zanite lenses a solar receiver needs for one heat level (a full boiler is 18).
+	# Default: 16
+	# Range: 1 ~ 10000
+	lenses_per_heat = 16
+	#Most heat each block of a solar receiver can carry.
+	# Default: 6
+	# Range: 1 ~ 1000
+	heat_per_block = 6
+	#Most heat one solar receiver can make, however many lenses and blocks it has
+	#(18 is a full Create boiler).
+	# Default: 18
+	# Range: 1 ~ 10000
+	max_heat = 18
+	#Steam (mB per tick) one heat level makes at the receiver and takes in a boiler;
+	#the receiver boils the same amount of water, and the boiler counts the steam as water.
+	# Default: 10
+	# Range: 1 ~ 1000
+	steam_per_heat = 10
+	#Farthest a counting lens may stand from the receiver, in blocks across.
+	# Default: 48
+	# Range: 1 ~ 256
+	max_radius = 48
+	#A lens may stand this many times the receiver's height above the lens
+	#field away from it (up to max_radius).
+	# Default: 2.0
+	# Range: 0.1 ~ 100.0
+	radius_per_height = 2.0
+	#Sun height, in degrees above the horizon, at which the plant reaches full
+	#output; it rises evenly from nothing at sunrise. The Aether's eternal day is always full sun.
+	# Default: 30.0
+	# Range: 0.0 ~ 90.0
+	full_sun_angle = 30.0
+	#Share of output left in rain. Weather never dims the plant in the Aether.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	rain_factor = 0.5
+	#Share of output left in a thunderstorm, outside the Aether.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	thunder_factor = 0.25
+	#Lenses each receiver checks for sky and sight line per tick.
+	# Default: 16
+	# Range: 1 ~ 10000
+	raycasts_per_tick = 16
+
+#Aether sails (with Create and Sable): big enough sheets push a ship on the currents of essence.
+[aether_sail]
+	#Push of one sail at the currents' base strength (low down, away from essence channels),
+	#in Sable's force units. Up to 2.5x higher up and 2x near a channel.
+	# Default: 3.0
+	# Range: 0.0 ~ 10000.0
+	thrust_per_sail = 3.0
+	#Whether sails ease off, and then hold the ship back, as it nears the edge of
+	#the loaded world, so it can't outrun chunk loading. Turned off, sails push on regardless.
+	slow_near_unloaded = true
+	#Sails per step of thrust, as with Create's windmills: a sheet (sails touching and facing the
+	#same way) needs at least this many to catch the currents, and its thrust only climbs with each
+	#whole step more (by default 8 to 15 sails push as 8, 16 to 23 as 16).
+	# Default: 8
+	# Range: 1 ~ 1024
+	min_sheet = 8

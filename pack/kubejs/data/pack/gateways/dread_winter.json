@@ -1,0 +1,228 @@
+{
+ "type": "gateways:normal",
+ "size": "medium",
+ "color": "#9FD8EA",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:stray",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_thrall",
+     "count": 3
+    }
+   ],
+   "modifiers": [],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:stray",
+     "rolls": 8
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "iceandfire:dread_thrall",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 40,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1200,
+   "setup_time": 100
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "hollowmarch:frozen_zombie",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "fangs_n_claws:frost_scorpion",
+     "count": 3
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.1
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "hollowmarch:frozen_zombie",
+     "rolls": 8
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "fangs_n_claws:frost_scorpion",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 80,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 300
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_ghoul",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "twilightforest:winter_wolf",
+     "count": 3
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.15
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_value",
+     "value": 1.5
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "iceandfire:dread_ghoul",
+     "rolls": 12
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "twilightforest:winter_wolf",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 120,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1600,
+   "setup_time": 300
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_knight",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_beast",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:elite_draugr",
+     "count": 2
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.25
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.knockback_resistance",
+     "operation": "add_value",
+     "value": 0.3
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.armor",
+     "operation": "add_value",
+     "value": 3
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_value",
+     "value": 2
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "iceandfire:dread_knight",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "iceandfire:dread_beast",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "cataclysm:elite_draugr",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 160,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 2000,
+   "setup_time": 300
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "minecraft:chests/igloo_chest",
+   "rolls": 12,
+   "desc": "rewards.pack.loot_table.igloo_chest"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:slowness",
+   "duration": 400
+  }
+ ],
+ "rules": {
+  "allow_discarding": true
+ }
+}

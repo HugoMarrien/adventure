@@ -1,0 +1,62 @@
+[
+ {
+  "entity": "fangs_n_claws:wild_wolf",
+  "weight": 12,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "fangs_n_claws:hyena",
+  "weight": 8,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:dread_hound",
+  "weight": 7,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "twilightforest:hostile_wolf",
+  "weight": 7,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "fangs_n_claws:werewolf",
+  "weight": 5,
+  "first_day": 10,
+  "last_day": 0
+ },
+ {
+  "entity": "mowziesmobs:elokosa_howler",
+  "weight": 4,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "twilightforest:mist_wolf",
+  "weight": 4,
+  "first_day": 30,
+  "last_day": 0
+ },
+ {
+  "entity": "twilightforest:winter_wolf",
+  "weight": 3,
+  "first_day": 30,
+  "last_day": 0
+ },
+ {
+  "entity": "moremonstersanimals:sabertooth",
+  "weight": 3,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "wom:lycanth",
+  "weight": 1,
+  "first_day": 50,
+  "last_day": 0
+ }
+]

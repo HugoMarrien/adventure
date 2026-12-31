@@ -1,0 +1,74 @@
+[
+ {
+  "entity": "born_in_chaos_v1:pumpkin_dunce",
+  "weight": 10,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:decrepit_skeleton",
+  "weight": 6,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:decaying_zombie",
+  "weight": 6,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:spiritof_chaos",
+  "weight": 6,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:zombie_clown",
+  "weight": 6,
+  "first_day": 0,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:krampus_henchman",
+  "weight": 5,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:witch",
+  "weight": 3,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:mrs_pumpkin",
+  "weight": 3,
+  "first_day": 30,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:door_knight",
+  "weight": 4,
+  "first_day": 30,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:swarmer",
+  "weight": 2,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:nightmare_stalker",
+  "weight": 1,
+  "first_day": 50,
+  "last_day": 0
+ },
+ {
+  "entity": "born_in_chaos_v1:seared_spirit",
+  "weight": 1,
+  "first_day": 50,
+  "last_day": 0
+ }
+]

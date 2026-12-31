@@ -1,0 +1,218 @@
+{
+ "type": "gateways:normal",
+ "size": "medium",
+ "color": "#8FA3C7",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "fangs_n_claws:wild_wolf",
+     "count": 5
+    }
+   ],
+   "modifiers": [],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "fangs_n_claws:wild_wolf",
+     "rolls": 10
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 40,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1200,
+   "setup_time": 100
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "fangs_n_claws:wild_wolf",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "born_in_chaos_v1:dread_hound",
+     "count": 3
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.1
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "fangs_n_claws:wild_wolf",
+     "rolls": 8
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "born_in_chaos_v1:dread_hound",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 80,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 300
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "fangs_n_claws:werewolf",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "twilightforest:hostile_wolf",
+     "count": 4
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.15
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_value",
+     "value": 1.5
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "fangs_n_claws:werewolf",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "twilightforest:hostile_wolf",
+     "rolls": 12
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 120,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1600,
+   "setup_time": 300
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "wom:lycanth",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "fangs_n_claws:werewolf",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "born_in_chaos_v1:dread_hound",
+     "count": 3
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.25
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.knockback_resistance",
+     "operation": "add_value",
+     "value": 0.3
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.armor",
+     "operation": "add_value",
+     "value": 3
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_value",
+     "value": 2
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "wom:lycanth",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "fangs_n_claws:werewolf",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "born_in_chaos_v1:dread_hound",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 160,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 2000,
+   "setup_time": 300
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "minecraft:chests/simple_dungeon",
+   "rolls": 8,
+   "desc": "rewards.gateways.loot_table.simple_dungeon"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:slowness",
+   "duration": 400
+  }
+ ],
+ "rules": {
+  "allow_discarding": true
+ }
+}

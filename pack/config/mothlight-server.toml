@@ -1,0 +1,120 @@
+#PRODUCTION: about one in-game day per stage (eggs, cocoons, growing up, breeding rest, scale shedding).
+#DEV: ten times faster (about 2 minutes per stage) for testing.
+#Allowed Values: PRODUCTION, DEV
+timings = "PRODUCTION"
+
+#Riding a Great Lumen
+[riding]
+	#Saddled Great Lumens can be flown (real flight, in survival too).
+	#Permission node: mothlight.ride.fly (default: this setting).
+	greatLumenFlight = true
+	#Unsaddled Great Lumens can be hung from to glide down (no climbing).
+	#Permission node: mothlight.ride.glide (default: this setting).
+	gliding = true
+
+#Your Lumen companion
+[lumen]
+	#A tamed Lumen chimes and points glow dust at hostile mobs near its owner.
+	warningChime = true
+	#A tamed Lumen leaves a glowing trail back to the home its owner marked with a compass.
+	waypointDust = true
+	#Wild Lumens visit players at night in forests, cherry groves, lush caves and the Deep Dark.
+	wildLumens = true
+	#Percent chance, every 30 seconds per player in a Lumen biome, that a wild Lumen turns up nearby
+	#(at most two wild Lumens around a player at once).
+	# Default: 25
+	# Range: 0 ~ 100
+	wildLumenChance = 25
+	#1 in this many new Lumens is the rare Vesper (wild spawns, cocoons, breeding).
+	# Default: 256
+	# Range: 1 ~ 100000
+	vesperOdds = 256
+	#1 in this many wild Lumens in the Deep Dark is a Vesper.
+	# Default: 4
+	# Range: 1 ~ 100000
+	vesperOddsDeepDark = 4
+
+#Your Dawnwing companion (day-flying pollinator)
+[dawnwing]
+	#A tamed Dawnwing gives crops, saplings and berry bushes near it an extra growth tick every 5 seconds by day.
+	#Saplings only with the mobGriefing gamerule on (a sapling that grows becomes a tree).
+	dawnwingPollination = true
+	#Flowers a tamed Dawnwing visits sometimes spread a copy onto a free grass block next to them.
+	#Also needs the mobGriefing gamerule, and the owner online and allowed to build there.
+	dawnwingFlowerSpread = true
+	#Show a tamed Dawnwing a flower and it flies to the nearest bee nest or beehive and leaves a trail back to you.
+	dawnwingNestFinding = true
+	#How far (blocks) from its owner a Dawnwing can sense a bee nest or beehive.
+	# Default: 32
+	# Range: 4 ~ 64
+	dawnwingNestRange = 32
+	#By day, a tamed Dawnwing within 3 blocks of a bee nest calms its bees like campfire smoke,
+	#so honey and honeycomb can be taken without angering them.
+	dawnwingCalmsBees = true
+	#Wild Dawnwings visit players by day in flower forests, meadows and sunflower plains.
+	wildDawnwings = true
+	#Percent chance, every 30 seconds per player in a Dawnwing biome by day, that one turns up nearby
+	#(at most one wild Dawnwing around a player at once).
+	# Default: 10
+	# Range: 0 ~ 100
+	wildDawnwingChance = 10
+
+#Wild moths
+[wild]
+	#Most wild creatures of the whole insect family (Mothlight, Flutterlight, Hoplight, Mantislight,
+	#Scarablight, Twiglight, Pondlight and later sisters) around one player, within 48 blocks, before
+	#wild moths stop coming (the game's own ambient limit applies too). Each family mod has this setting
+	#and checks its own copy: set the same number in each. Kept, named and jarred creatures don't count,
+	#and moths drawn to a Moth Sheet are not held back by it.
+	# Default: 12
+	# Range: 0 ~ 256
+	familyMaxNearPlayer = 12
+	#Most moths that settle on one lit Moth Sheet (0 = sheets attract none).
+	# Default: 10
+	# Range: 0 ~ 64
+	mothSheetMaxVisitors = 10
+	#Wild moths sometimes lay eggs where they rest; the caterpillars grow up, spin cocoons and emerge
+	#by themselves (see caterpillarsEatLeaves for their leaf nibbling). false = wild moths only ever appear as adults.
+	wildLifeCycle = true
+	#Moth Hood goggles (key G): with them pulled down, moths and caterpillars within the lens range are outlined
+	#through walls, players study them through leaves and walls, from farther and faster (the study numbers
+	#below), and hear a soft cue when an unstudied kind is near. false = the goggles still slide down, but
+	#outline nothing; studying works as without the hood.
+	mothVision = true
+	#Bats hunt (and sometimes eat) moths at night.
+	batsHuntMoths = true
+	#Small moths that gather in numbers (winter moth, ghost moth, burnets and others) arrive 2 to 4 at a time
+	#in the wild (as many as familyMaxNearPlayer leaves room for) and 4 to 8 at a lit Moth Sheet, and fly
+	#together. false = they come one by one like the rest.
+	swarms = true
+	#Wild caterpillars nibble a few leaves (at most 4 each) from trees their moth rests on; the leaves grow
+	#back after a while. Never touches leaves a player placed, and only while mobGriefing is on.
+	caterpillarsEatLeaves = true
+	#Chickens and frogs hunt and eat wild caterpillars. Caterpillars a player has fed or named are never hunted.
+	chickensAndFrogsEatCaterpillars = true
+
+#Study by looking: keep looking at a moth and the journal sketches it (a page that catching one
+#completes). The server checks every study against these numbers.
+[study]
+	#Without the hood: how near (blocks) the moth must be, in plain sight.
+	# Default: 8.0
+	# Range: 2.0 ~ 32.0
+	plainRange = 8.0
+	#Without the hood: seconds of looking to study one.
+	# Default: 4.0
+	# Range: 0.5 ~ 30.0
+	plainSeconds = 4.0
+	#With the Moth Hood's goggles down: how near (blocks), through leaves and walls; also how far the
+	#goggles outline moths.
+	# Default: 40.0
+	# Range: 4.0 ~ 64.0
+	lensRange = 40.0
+	#With the goggles down: seconds of looking to study one.
+	# Default: 2.0
+	# Range: 0.5 ~ 30.0
+	lensSeconds = 2.0
+	#How far off the crosshair (degrees) a moth may be and still be the one studied; the nearest to the
+	#crosshair wins.
+	# Default: 4.0
+	# Range: 1.0 ~ 15.0
+	coneDegrees = 4.0

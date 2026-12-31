@@ -264,7 +264,7 @@
 	"quest.14936B7357B4E217.title": "Toutes les dix nuits"
 	"quest.14936B7357B4E217.quest_subtitle": "Ce soir, ils attaquent ensemble"
 	"quest.14936B7357B4E217.quest_desc": [
-		"Tous les &6dix jours, une horde de zombies&r vient chercher chaque joueur, la nuit, par vagues. Impossible de dormir pendant ce temps."
+		"Tous les &6dix jours, une horde de monstres&r vient chercher chaque joueur, la nuit, par vagues. Impossible de dormir pour l'éviter."
 		"Restez chez vous, derrière des murs, avec de la lumière à l'extérieur et de quoi manger. Combattre aux côtés d'un ami aide beaucoup. Les jours sont comptés pour chaque joueur."
 	]
 	"task.17FBC4C4F8C90B1B.title": "Faites de beaux rêves"
@@ -10103,6 +10103,7 @@
 	"quest.1F75085474FC70D5.quest_desc": [
 		"Utilisez une &6Perle de portail&r au sol, dans un endroit dégagé et plat. Les monstres arrivent par vagues ; éliminez chaque vague avant la fin du temps imparti. Ne les laissez pas s'éloigner et ne vous éloignez pas : le portail s'effondre."
 		"Commencez par le Bosquet d'Émeraude : des fleurs autour d'un Œil d'Ender."
+		"Dix autres perles appellent des monstres de tout le pack, dont des gobelins, des loups, des samouraïs déchus, des pirates et les créatures qui vivent sous les abîmes. Cherchez la &6Perle de portail&r dans la liste des objets pour voir leurs recettes. Le campement gobelin et le nid d'araignées sont les plus faciles."
 	]
 	"task.39CF693591BEBC9B.title": "Quittez la Frontière"
 	"quest.3C178ACBEAA7E36F.title": "Portail de la première Frontière"
@@ -11003,9 +11004,9 @@
 	]
 	"task.1E39A556302D20CC.title": "J'ai survécu à une nuit d'invasion de hordes"
 	"quest.18529CCAA156106D.title": "La dixième nuit"
-	"quest.18529CCAA156106D.quest_subtitle": "Tous les dix jours, les morts viennent nous rendre visite."
+	"quest.18529CCAA156106D.quest_subtitle": "Tous les dix jours, quelqu'un vient vous rendre visite"
 	"quest.18529CCAA156106D.quest_desc": [
-		"Tous les &610 jours&r, à minuit, une horde marche droit sur les joueurs. La lune et le ciel deviennent rouges. Cela dure environ cinq minutes, avec une vague toutes les 30 secondes, et chaque événement est un peu plus gros que le précédent."
+		"Tous les &610 jours&r, à minuit, une horde marche droit sur les joueurs. La lune et le ciel deviennent rouges. Cela dure environ cinq minutes, avec une vague toutes les 30 secondes, et chaque horde est un peu plus grande que la précédente. On ne sait jamais qui vient : les morts, des squelettes, des gobelins, une meute de loups, des insectes, des pillards ou pire. Le message du début vous donne un indice. Les déserts, la neige et la mer ont leurs propres hordes."
 		"Soyez chez vous cette nuit-là, avec des murs, de la lumière et de la nourriture. Vous &6ne pouvez pas dormir&r pour y échapper."
 	]
 	"task.18A0EE4183235671.title": "Battez : Zombie x50"
@@ -12613,7 +12614,7 @@
 	"quest.39F83956F1040B2B.title": "La dixième nuit"
 	"quest.39F83956F1040B2B.quest_subtitle": "Une horde arrive tous les dix jours"
 	"quest.39F83956F1040B2B.quest_desc": [
-		"Vers minuit tous les &6dix jours&r, une horde de zombies traque chaque joueur. Elle apparaît hors d'une colonie, pas au milieu des maisons."
+		"Vers minuit, tous les &6dix jours&r, une horde de monstres traque chaque joueur. Elle apparaît en dehors des colonies, pas au milieu des maisons."
 		"Restez près de vos tours de garde cette nuit-là et dormez la nuit d'avant. Contre la horde, un mur et un emplacement en hauteur sont les meilleurs atouts."
 	]
 	"quest.36AD01DB0680FE63.title": "Le Planificateur de murs"

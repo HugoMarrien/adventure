@@ -1,0 +1,49 @@
+[counter]
+	#Commission sur les ventes en pièces, en % (arrondi inférieur ; pièces détruites). 0 = aucune. / Fee on coin sales, in %
+	# Default: 5
+	# Range: 0 ~ 50
+	feePercent = 5
+	#Offres actives au maximum par joueur / Max active offers per player
+	# Default: 10
+	# Range: 1 ~ 100
+	maxOffersPerPlayer = 10
+	#Durée d'une offre en jours réels ; ensuite les objets reviennent au vendeur (À récupérer) / Offer lifetime in real days
+	# Default: 7
+	# Range: 1 ~ 60
+	expiryDays = 7
+	#Stock maximal d'une offre, en stacks d'objets identiques / Max stock per offer, in stacks
+	# Default: 9
+	# Range: 1 ~ 54
+	maxStacksPerOffer = 9
+	#Prix maximal d'un lot en pièces / Max coin price of one lot
+	# Default: 100000
+	# Range: 1 ~ 1000000
+	maxCoinPrice = 100000
+	#Objet utilisé comme pièce (prix en ‡) / Item used as the coin
+	currency = "mctradepost:mctp_coin"
+	#Objets ou tags (#) refusés à la vente, en plus des objets contenant un inventaire plein / Items or #tags that cannot be sold
+	blacklist = ["mctradepost:mctp_coin", "mctradepost:mctp_coin_gold", "mctradepost:mctp_coin_diamond"]
+
+[spawn]
+	#Au premier démarrage d'un monde, construire le camp du comptoir au spawn et y poser le courtier (une seule fois) / Build the counter camp at spawn once
+	autoBuild = true
+	#Pack de plans Structurize du camp / Structurize pack of the camp
+	pack = "Steampunk"
+	#Plan du camp dans ce pack / Blueprint path in that pack
+	blueprint = "decorations/supplies/supplycamp.blueprint"
+	#Structure vanilla à poser au spawn (prioritaire sur le plan Structurize ; vide = plan Structurize).
+	#Par défaut la maison du comptoir fournie par le mod / Vanilla structure placed at spawn (empty = Structurize blueprint)
+	structure = "snsarsenal:spawn_house"
+	#Place du courtier dans la structure, « x,y,z » depuis son coin (défaut : dans la Witch House décorée, là où l'utilisateur l'a placé) / Broker spot inside the structure
+	structureCourtier = "14,1,13"
+	#Enfoncement de la structure dans le sol : 0 = sa couche du bas est posée juste au-dessus du sol (apothicaire),
+	#1 = sa couche du bas remplace le sol (plancher au ras du sol) / How many layers sink below ground level
+	# Default: 1
+	# Range: 0 ~ 16
+	structureSink = 1
+	#Spawn du monde après la pose (premier démarrage), « x,y,z » depuis le coin de la structure : devant la porte sud, hors du toit / World spawn after the build, from the structure corner
+	structureSpawn = "15,1,23"
+
+[test]
+	#TEST SEULEMENT : autoriser un joueur à acheter ses propres offres (pour tester sans 2e compte). Laisser à false en production / TEST ONLY: allow buying your own offers
+	allowSelfTrade = false

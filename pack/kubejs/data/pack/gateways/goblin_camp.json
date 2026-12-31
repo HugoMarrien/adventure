@@ -1,0 +1,228 @@
+{
+ "type": "gateways:normal",
+ "size": "small",
+ "color": "#6FA83A",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "fangs_n_claws:goblin",
+     "count": 5
+    }
+   ],
+   "modifiers": [],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "fangs_n_claws:goblin",
+     "rolls": 10
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 40,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1200,
+   "setup_time": 100
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "fangs_n_claws:goblin",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "fangs_n_claws:dart_goblin",
+     "count": 3
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.1
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "fangs_n_claws:goblin",
+     "rolls": 8
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "fangs_n_claws:dart_goblin",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 80,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 300
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "fangs_n_claws:goblin",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "twilightforest:redcap",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "twilightforest:kobold",
+     "count": 3
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.15
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_value",
+     "value": 1.5
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "fangs_n_claws:goblin",
+     "rolls": 12
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "twilightforest:redcap",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "twilightforest:kobold",
+     "rolls": 9
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 120,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 1600,
+   "setup_time": 300
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:troll",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "fangs_n_claws:goblin",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "fangs_n_claws:dart_goblin",
+     "count": 2
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.25
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.knockback_resistance",
+     "operation": "add_value",
+     "value": 0.3
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.armor",
+     "operation": "add_value",
+     "value": 3
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_value",
+     "value": 2
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "iceandfire:troll",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "fangs_n_claws:goblin",
+     "rolls": 12
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "fangs_n_claws:dart_goblin",
+     "rolls": 6
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 160,
+     "orb_size": 10
+    }
+   ],
+   "max_wave_time": 2000,
+   "setup_time": 300
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "minecraft:chests/simple_dungeon",
+   "rolls": 4,
+   "desc": "rewards.gateways.loot_table.simple_dungeon"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:slowness",
+   "duration": 400
+  }
+ ],
+ "rules": {
+  "allow_discarding": true
+ }
+}

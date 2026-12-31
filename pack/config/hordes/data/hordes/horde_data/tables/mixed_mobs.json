@@ -1,62 +1,184 @@
 [
-	"minecraft:zombie-20-0-20",
-	"minecraft:skeleton-10-20-30",
-	"minecraft:spider-15-20-30",
-	"minecraft:creeper-5-30-30",
-	"minecraft:husk-20-30-50",
-	"minecraft:stray-10-40-50",
-	"minecraft:bogged-5-40-50",
-	"minecraft:cave_spider-10-40-50",
-	"minecraft:witch-5-40-50",
-	"minecraft:pillager-10-40-50",
-	"minecraft:zombified_piglin-10-40-50",
-	{
-		"entity": "minecraft:zombie_horse",
-		"weight": 3,
-		"first_day": 40,
-		"last_day": 50,
-		"nbt": "{Passengers:[{id:creeper}]}"
-	},
-	"minecraft:wither_skeleton-10-50-0",
-	"minecraft:phantom-5-50-50",
-	"minecraft:vindicator-10-50-50",
-	"minecraft:zoglin-5-40-40",
-	"minecraft:ravager-5-50-50",
-	"minecraft:evoker-5-50-50",
-	"minecraft:piglin_brute-10-60-0",
-	{
-		"entity": "minecraft:skeleton_horse",
-		"weight": 10,
-		"first_day": 60,
-		"last_day": 0,
-		"nbt": "{Passengers:[{id:stray,HandItems:[{id:bow,Count:1b}]}]}"
-	},
-	{
-		"entity": "minecraft:cave_spider",
-		"weight": 10,
-		"first_day": 60,
-		"last_day": 0,
-		"nbt": "{Passengers:[{id:bogged,HandItems:[{id:bow,Count:1b}]}]}"
-	},
-	{
-		"entity": "minecraft:zombie_horse",
-		"weight": 5,
-		"first_day": 60,
-		"last_day": 0,
-		"nbt": "{Passengers:[{id:drowned,HandItems:[{id:trident,Count:1b}]}]}"
-	},
-	{
-		"entity": "minecraft:ravager",
-		"weight": 3,
-		"first_day": 60,
-		"last_day": 0,
-		"nbt": "{Passengers:[{id:evoker}]}"
-	},
-	{
-		"entity": "minecraft:phantom",
-		"weight": 3,
-		"first_day": 60,
-		"last_day": 0,
-		"nbt": "{Passengers:[{id:creeper,powered:1}]}"
-	}
+ {
+  "entity": "minecraft:zombie",
+  "weight": 12,
+  "first_day": 0,
+  "last_day": 20
+ },
+ {
+  "entity": "minecraft:skeleton",
+  "weight": 8,
+  "first_day": 0,
+  "last_day": 30
+ },
+ {
+  "entity": "minecraft:spider",
+  "weight": 8,
+  "first_day": 0,
+  "last_day": 30
+ },
+ {
+  "entity": "fangs_n_claws:goblin",
+  "weight": 6,
+  "first_day": 0,
+  "last_day": 40
+ },
+ {
+  "entity": "fangs_n_claws:wild_wolf",
+  "weight": 5,
+  "first_day": 0,
+  "last_day": 40
+ },
+ {
+  "entity": "born_in_chaos_v1:decaying_zombie",
+  "weight": 5,
+  "first_day": 0,
+  "last_day": 40
+ },
+ {
+  "entity": "asedojapan:zombie_samurai",
+  "weight": 5,
+  "first_day": 0,
+  "last_day": 50
+ },
+ {
+  "entity": "fangs_n_claws:scorpion",
+  "weight": 5,
+  "first_day": 10,
+  "last_day": 50
+ },
+ {
+  "entity": "minecraft:creeper",
+  "weight": 4,
+  "first_day": 30,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:husk",
+  "weight": 12,
+  "first_day": 30,
+  "last_day": 0
+ },
+ {
+  "entity": "asedojapan:skeleton_samurai",
+  "weight": 5,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "twilightforest:redcap",
+  "weight": 4,
+  "first_day": 20,
+  "last_day": 0
+ },
+ {
+  "entity": "cataclysm:draugr",
+  "weight": 4,
+  "first_day": 30,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:stray",
+  "weight": 6,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:bogged",
+  "weight": 4,
+  "first_day": 40,
+  "last_day": 50
+ },
+ {
+  "entity": "minecraft:cave_spider",
+  "weight": 6,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:witch",
+  "weight": 4,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:pillager",
+  "weight": 6,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "asedojapan:vindicator_samurai",
+  "weight": 3,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:zombified_piglin",
+  "weight": 6,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "fangs_n_claws:werewolf",
+  "weight": 4,
+  "first_day": 40,
+  "last_day": 0
+ },
+ {
+  "entity": "cataclysm:elite_draugr",
+  "weight": 3,
+  "first_day": 50,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:wither_skeleton",
+  "weight": 7,
+  "first_day": 50,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:vindicator",
+  "weight": 5,
+  "first_day": 50,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:ravager",
+  "weight": 2,
+  "first_day": 50,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:evoker",
+  "weight": 2,
+  "first_day": 50,
+  "last_day": 0
+ },
+ {
+  "entity": "twilightforest:minotaur",
+  "weight": 2,
+  "first_day": 50,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:piglin_brute",
+  "weight": 5,
+  "first_day": 60,
+  "last_day": 0
+ },
+ {
+  "entity": "minecraft:skeleton_horse",
+  "weight": 5,
+  "first_day": 60,
+  "last_day": 0,
+  "nbt": "{Passengers:[{id:stray,HandItems:[{id:bow,Count:1b}]}]}"
+ },
+ {
+  "entity": "minecraft:zombie_horse",
+  "weight": 3,
+  "first_day": 60,
+  "last_day": 0,
+  "nbt": "{Passengers:[{id:drowned,HandItems:[{id:trident,Count:1b}]}]}"
+ }
 ]

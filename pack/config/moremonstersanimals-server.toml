@@ -1,0 +1,4715 @@
+#============================================================
+#  GENERAL
+#============================================================
+#Rules shared by every creature.
+[general]
+	#Attacks hurt when the blow lands in the animation, not when it starts. false = instant hit.
+	hit_on_animation = true
+	#Small random animations while a creature stands idle (grazing, shaking, calling...).
+	life_animations = true
+	#Average seconds between two of these animations, for each creature.
+	# Default: 20.0
+	# Range: 4.0 ~ 600.0
+	life_interval = 20.0
+	#Natural spawning of every creature of the mod, in % of the weights below (0 = none, 200 = twice as many).
+	#Reopen the world (or restart the server) after a change.
+	# Default: 100
+	# Range: 0 ~ 1000
+	spawn_percent = 100
+
+#============================================================
+#  WEAPONS
+#============================================================
+#What the weapons made from the creatures' drops do to what they hit (players too).
+[weapons]
+
+	#--- Fang dagger ---
+	#Fast and light. Its cuts bleed; a skeleton has no blood.
+	[weapons.fang_dagger]
+
+		#--- Bleeding ---
+		[weapons.fang_dagger.bleeding]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 4.0
+			# Range: 0.0 ~ 600.0
+			duration = 4.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+	#--- Wither sting blade ---
+	#As strong as a diamond sword, and it withers.
+	[weapons.wither_blade]
+
+		#--- Wither ---
+		[weapons.wither_blade.wither]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 5.0
+			# Range: 0.0 ~ 600.0
+			duration = 5.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+#============================================================
+#  DEER
+#============================================================
+#Shy forest animal: stags, does and fawns. Never attacks.
+[deer]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 8
+	# Range: 0 ~ 1000
+	spawn_weight = 8
+	#Smallest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_min = 2
+	#Largest group.
+	# Default: 4
+	# Range: 1 ~ 32
+	group_max = 4
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 8
+	# Range: 1 ~ 500
+	max_nearby = 8
+
+	#--- Running away ---
+	#A deer that sees a player or a predator coming raises its head, stamps, then bounds away with its herd.
+	#Sneaking lets you come twice as close; food in the hand calms it. false = it only runs when hurt.
+	#The cooldown is the least time between two alerts.
+	[deer.wary]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 4.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 4.0
+		#Distance (blocks) it reaches.
+		# Default: 12.0
+		# Range: 0.5 ~ 32.0
+		range = 12.0
+
+	#--- Duel ---
+	#Two stags cross their antlers from time to time. Nobody is hurt.
+	[deer.duel]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 180.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 180.0
+
+	#--- Shedding antlers ---
+	#A stag drops its antlers from time to time, and they grow back later. false = it keeps them.
+	[deer.shed_antlers]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Average minutes a stag keeps its antlers before they fall (a game day is 20 minutes).
+		# Default: 60.0
+		# Range: 1.0 ~ 10000.0
+		shed_minutes = 60.0
+		#Minutes before they have grown back.
+		# Default: 20.0
+		# Range: 0.1 ~ 10000.0
+		regrow_minutes = 20.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[deer.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  HYENA
+#============================================================
+#Hostile. Hunts in packs, in the dark like other monsters. Normal hit: 4 (two hearts).
+[hyena]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 45
+	# Range: 0 ~ 1000
+	spawn_weight = 45
+	#Smallest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_min = 3
+	#Largest group.
+	# Default: 5
+	# Range: 1 ~ 32
+	group_max = 5
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 10
+	# Range: 1 ~ 500
+	max_nearby = 10
+
+	#--- Leg bite ---
+	#Leaps low at the legs of its target from 2 to 5 blocks away, and holds on for half a second.
+	[hyena.leg_bite]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a leg bite.
+		# Default: 40
+		# Range: 0 ~ 100
+		chance = 40
+		#Seconds before the same creature can use it again.
+		# Default: 8.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 8.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 100
+		# Range: 0 ~ 1000
+		damage = 100
+
+		#--- Slowness ---
+		[hyena.leg_bite.slowness]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 3.0
+			# Range: 0.0 ~ 600.0
+			duration = 3.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 1
+			# Range: 0 ~ 9
+			amplifier = 1
+
+	#--- Pack cackle ---
+	#A hunting hyena stops and cackles: the hyenas around get excited and are stronger for a short time.
+	[hyena.pack_cackle]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 25.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 25.0
+		#Distance (blocks) it reaches.
+		# Default: 16.0
+		# Range: 0.5 ~ 32.0
+		range = 16.0
+		#Speed bonus of the excited hyenas, in %.
+		# Default: 15
+		# Range: 0 ~ 1000
+		speed_bonus = 15
+		#Damage bonus of the excited hyenas, in %.
+		# Default: 25
+		# Range: 0 ~ 1000
+		damage_bonus = 25
+		#Seconds the bonus lasts.
+		# Default: 8.0
+		# Range: 0.0 ~ 120.0
+		bonus_seconds = 8.0
+
+	#--- Blood frenzy ---
+	#When its target is badly wounded, a hyena bristles, runs faster and bites more often.
+	[hyena.blood_frenzy]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#It starts when the target has less than this % of its health.
+		# Default: 50
+		# Range: 0 ~ 1000
+		health_threshold = 50
+		#Speed bonus, in %.
+		# Default: 20
+		# Range: 0 ~ 1000
+		speed_bonus = 20
+
+	#--- Pack hunting ---
+	#Only a few hyenas bite at the same time, the others circle around the prey. false = they all attack at once.
+	[hyena.pack_hunting]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#How many of them attack at the same time.
+		# Default: 2
+		# Range: 1 ~ 20
+		biters = 2
+
+	#--- Scavenging ---
+	#A calm hyena eats the meat it finds on the ground. Needs the mobGriefing game rule.
+	[hyena.scavenge]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 20.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 20.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[hyena.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  BOAR
+#============================================================
+#Neutral: only fights back when it is hurt. Normal hit: 4 (two hearts).
+[boar]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 8
+	# Range: 0 ~ 1000
+	spawn_weight = 8
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_max = 3
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 6
+	# Range: 1 ~ 500
+	max_nearby = 6
+
+	#--- Charge ---
+	#Scrapes the ground for a second, then runs straight ahead, head down. A step to the side avoids it.
+	[boar.charge]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a charge.
+		# Default: 70
+		# Range: 0 ~ 100
+		chance = 70
+		#Seconds before the same creature can use it again.
+		# Default: 7.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 7.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 150
+		# Range: 0 ~ 1000
+		damage = 150
+
+	#--- Digging for truffles ---
+	#Digs the ground of the forest from time to time, and sometimes finds a truffle. The ground is not damaged.
+	[boar.truffles]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 180.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 180.0
+		#Chance to find a truffle each time, in %.
+		# Default: 25
+		# Range: 0 ~ 1000
+		truffle_chance = 25
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[boar.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  SQUIRREL
+#============================================================
+#Shy animal of the trees. Never attacks.
+[squirrel]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 8
+	# Range: 0 ~ 1000
+	spawn_weight = 8
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_max = 3
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 6
+	# Range: 1 ~ 500
+	max_nearby = 6
+
+	#--- Running away ---
+	#Sits up when somebody comes close, then runs away. Sneaking lets you come twice as close; food in the hand calms it.
+	#false = it only runs when hurt.
+	[squirrel.wary]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 3.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 3.0
+		#Distance (blocks) it reaches.
+		# Default: 8.0
+		# Range: 0.5 ~ 32.0
+		range = 8.0
+
+	#--- Climbing ---
+	#Climbs the trunks, and takes refuge there when it runs away.
+	[squirrel.climb]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 45.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 45.0
+
+	#--- Buried seeds ---
+	#Buries a seed from time to time. Later a sapling grows there. Needs the mobGriefing game rule.
+	[squirrel.bury]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 400.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 400.0
+		#Average minutes before the sapling appears (a game day is 20 minutes).
+		# Default: 20.0
+		# Range: 0.05 ~ 10000.0
+		sprout_minutes = 20.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[squirrel.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  BISON
+#============================================================
+#Neutral, lives in herds. Normal hit: 6 (three hearts).
+[bison]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 6
+	# Range: 0 ~ 1000
+	spawn_weight = 6
+	#Smallest group.
+	# Default: 4
+	# Range: 1 ~ 32
+	group_min = 4
+	#Largest group.
+	# Default: 7
+	# Range: 1 ~ 32
+	group_max = 7
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 12
+	# Range: 1 ~ 500
+	max_nearby = 12
+
+	#--- Herd ---
+	#Hurt one of them and the whole herd attacks. false = only the one that was hurt.
+	[bison.herd]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Distance (blocks) it reaches.
+		# Default: 20.0
+		# Range: 0.5 ~ 32.0
+		range = 20.0
+
+	#--- Charge ---
+	#Scrapes the ground, then charges with its head down and throws its target in the air. A step to the side avoids it.
+	[bison.charge]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a charge.
+		# Default: 80
+		# Range: 0 ~ 100
+		chance = 80
+		#Seconds before the same creature can use it again.
+		# Default: 9.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 9.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 150
+		# Range: 0 ~ 1000
+		damage = 150
+
+	#--- Dust bath ---
+	#Rolls in the dust from time to time.
+	[bison.dust_roll]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 240.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 240.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[bison.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  MARMOT
+#============================================================
+#Sentinel of the meadows. Never attacks.
+[marmot]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 10
+	# Range: 0 ~ 1000
+	spawn_weight = 10
+	#Smallest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_min = 2
+	#Largest group.
+	# Default: 5
+	# Range: 1 ~ 32
+	group_max = 5
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 8
+	# Range: 1 ~ 500
+	max_nearby = 8
+
+	#--- Warning whistle ---
+	#Whistles when a monster or a predator comes: the animals around run away from it.
+	[marmot.whistle]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 12.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 12.0
+		#Distance (blocks) it reaches.
+		# Default: 14.0
+		# Range: 0.5 ~ 32.0
+		range = 14.0
+
+	#--- Burrow ---
+	#Digs in to hide from danger; nothing can hurt it there. It comes out when the danger is gone. The ground is not damaged.
+	[marmot.burrow]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 3.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 3.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[marmot.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  BUTTERFLY
+#============================================================
+#Flies from flower to flower. Never attacks.
+[butterfly]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 10
+	# Range: 0 ~ 1000
+	spawn_weight = 10
+	#Smallest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_min = 2
+	#Largest group.
+	# Default: 4
+	# Range: 1 ~ 32
+	group_max = 4
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 8
+	# Range: 1 ~ 500
+	max_nearby = 8
+
+	#--- New flowers ---
+	#Makes a flower grow on free grass from time to time. Needs the mobGriefing game rule.
+	[butterfly.flowers]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 300.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 300.0
+		#No new flower where this many already grow within 6 blocks.
+		# Default: 6
+		# Range: 1 ~ 169
+		most_flowers = 6
+
+	#--- Jar ---
+	#A player can catch it in a jar. The jars already full can always be opened.
+	[butterfly.jar]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[butterfly.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  OWL
+#============================================================
+#Sleeps by day, flies and hunts at night. Never attacks players.
+[owl]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 6
+	# Range: 0 ~ 1000
+	spawn_weight = 6
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 3
+	# Range: 1 ~ 500
+	max_nearby = 3
+
+	#--- Hunting ---
+	#Dives at night on silverfish, endermites, rabbits (entity type tag moremonstersanimals:owl_prey). Never on an animal with a name.
+	[owl.hunt]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 60.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 60.0
+		#Distance (blocks) it reaches.
+		# Default: 20.0
+		# Range: 0.5 ~ 32.0
+		range = 20.0
+
+	#--- Warning ---
+	#Spreads its wings and claps its beak at who comes too close, then flies away. false = it flies away at once.
+	[owl.defend]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 20.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 20.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[owl.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  GAZELLE
+#============================================================
+#Very fast, lives in herds. Never attacks.
+[gazelle]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 12
+	# Range: 0 ~ 1000
+	spawn_weight = 12
+	#Smallest group.
+	# Default: 4
+	# Range: 1 ~ 32
+	group_min = 4
+	#Largest group.
+	# Default: 7
+	# Range: 1 ~ 32
+	group_max = 7
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 12
+	# Range: 1 ~ 500
+	max_nearby = 12
+
+	#--- Running away ---
+	#A gazelle that sees a player or a predator gives the alarm, and the whole herd runs away.
+	#Sneaking lets you come twice as close; food in the hand calms it. false = it only runs when hurt.
+	[gazelle.wary]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 4.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 4.0
+		#Distance (blocks) it reaches.
+		# Default: 14.0
+		# Range: 0.5 ~ 32.0
+		range = 14.0
+
+	#--- Leaps on the spot ---
+	#Some gazelles leap on the spot before they run. false = they only raise their head.
+	[gazelle.pronk]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[gazelle.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  GIRAFFE
+#============================================================
+#Eats the leaves of the trees. Never attacks.
+[giraffe]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 5
+	# Range: 0 ~ 1000
+	spawn_weight = 5
+	#Smallest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_min = 2
+	#Largest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_max = 3
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 5
+	# Range: 1 ~ 500
+	max_nearby = 5
+
+	#--- Eating leaves ---
+	#Eats leaves 4 to 5 blocks above the ground. The block of leaves disappears, unless the mobGriefing game rule is off.
+	[giraffe.eat_leaves]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 90.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 90.0
+
+	#--- Drinking ---
+	#Walks to nearby water from time to time and drinks.
+	[giraffe.drink]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 180.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 180.0
+
+	#--- Lookout ---
+	#Sees predators from far away and runs; the gazelles and zebras around run too. false = it only runs when hurt.
+	[giraffe.lookout]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 6.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 6.0
+		#Distance (blocks) it reaches.
+		# Default: 20.0
+		# Range: 0.5 ~ 32.0
+		range = 20.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[giraffe.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  ZEBRA
+#============================================================
+#Ridden like a horse, but harder to tame. Never attacks.
+[zebra]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 8
+	# Range: 0 ~ 1000
+	spawn_weight = 8
+	#Smallest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_min = 3
+	#Largest group.
+	# Default: 6
+	# Range: 1 ~ 32
+	group_max = 6
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 10
+	# Range: 1 ~ 500
+	max_nearby = 10
+
+	#--- Alarm ---
+	#A wild zebra runs from predators and from players who sprint, with its whole herd. false = it only runs when hurt.
+	[zebra.wary]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 4.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 4.0
+		#Distance (blocks) it reaches.
+		# Default: 14.0
+		# Range: 0.5 ~ 32.0
+		range = 14.0
+
+	#--- Hard to tame ---
+	#About twice as many tries as a horse, and food helps half as much. false = as easy as a horse.
+	[zebra.hard_taming]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[zebra.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  ELEPHANT
+#============================================================
+#Neutral, lives in herds and protects its young. Normal hit: 8 (four hearts).
+[elephant]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 6
+	# Range: 0 ~ 1000
+	spawn_weight = 6
+	#Smallest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_min = 3
+	#Largest group.
+	# Default: 5
+	# Range: 1 ~ 32
+	group_max = 5
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 6
+	# Range: 1 ~ 500
+	max_nearby = 6
+
+	#--- Herd ---
+	#Hurt an elephant or a calf and all the adults attack. They also chase what hunts a calf. false = only the one that was hurt.
+	[elephant.herd]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Distance (blocks) it reaches.
+		# Default: 20.0
+		# Range: 0.5 ~ 32.0
+		range = 20.0
+
+	#--- Charge ---
+	#Spreads its ears, trumpets and stomps for a second, then charges. A step to the side avoids it.
+	[elephant.charge]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a charge.
+		# Default: 80
+		# Range: 0 ~ 100
+		chance = 80
+		#Seconds before the same creature can use it again.
+		# Default: 10.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 10.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 150
+		# Range: 0 ~ 1000
+		damage = 150
+
+	#--- Shower ---
+	#Showers itself near water. It puts out the fire of everybody close to it and washes the mud off.
+	[elephant.shower]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 180.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 180.0
+
+	#--- Taming ---
+	#Fed with melon slices, apples, sugar cane, bamboo or hay, it can be tamed; then it takes a saddle and up to two chests.
+	#false = it cannot be tamed (those already tamed stay so).
+	[elephant.taming]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance that one meal tames it, in %.
+		# Default: 12
+		# Range: 0 ~ 1000
+		taming_chance = 12
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[elephant.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  RHINOCEROS
+#============================================================
+#Neutral: fights back when it or its calf is hurt. Normal hit: 8 (four hearts).
+[rhinoceros]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 4
+	# Range: 0 ~ 1000
+	spawn_weight = 4
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 3
+	# Range: 1 ~ 500
+	max_nearby = 3
+
+	#--- Protecting its calf ---
+	#Hurt a calf and the adults around attack. false = only an adult that was hurt fights back.
+	[rhinoceros.protect_calf]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+
+	#--- Charge ---
+	#Scrapes the ground, then charges in a perfectly straight line: a step to the side avoids it.
+	[rhinoceros.charge]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a charge.
+		# Default: 90
+		# Range: 0 ~ 100
+		chance = 90
+		#Seconds before the same creature can use it again.
+		# Default: 7.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 7.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 175
+		# Range: 0 ~ 1000
+		damage = 175
+
+	#--- Stunned by a wall ---
+	#A charge that ends in a wall knocks it out. false = it just stops.
+	[rhinoceros.wall_stun]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds it stays stunned.
+		# Default: 4.0
+		# Range: 0.0 ~ 60.0
+		stun_seconds = 4.0
+
+	#--- Mud bath ---
+	#Rolls on the ground from time to time.
+	[rhinoceros.wallow]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 240.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 240.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[rhinoceros.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  LION
+#============================================================
+#Neutral, lives in prides: one male and several lionesses. Normal hit: 6 (three hearts).
+[lion]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 5
+	# Range: 0 ~ 1000
+	spawn_weight = 5
+	#Smallest group.
+	# Default: 4
+	# Range: 1 ~ 32
+	group_min = 4
+	#Largest group.
+	# Default: 6
+	# Range: 1 ~ 32
+	group_max = 6
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 7
+	# Range: 1 ~ 500
+	max_nearby = 7
+
+	#--- Pride ---
+	#Hurt one of them and the whole pride attacks. false = only the one that was hurt.
+	[lion.pride]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Distance (blocks) it reaches.
+		# Default: 20.0
+		# Range: 0.5 ~ 32.0
+		range = 20.0
+
+	#--- Hunting ---
+	#Lionesses creep up on gazelles (entity type tag moremonstersanimals:lion_prey), then run them down together.
+	#Never on an animal with a name. false = lions only fight back.
+	[lion.hunt]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 240.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 240.0
+		#Distance (blocks) it reaches.
+		# Default: 24.0
+		# Range: 0.5 ~ 32.0
+		range = 24.0
+
+	#--- Lioness pounce ---
+	#A lioness wiggles, then leaps on its target from 3 to 7 blocks away.
+	[lion.lioness_pounce]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a lioness pounce.
+		# Default: 50
+		# Range: 0 ~ 100
+		chance = 50
+		#Seconds before the same creature can use it again.
+		# Default: 7.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 7.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 150
+		# Range: 0 ~ 1000
+		damage = 150
+
+	#--- Roar ---
+	#The male roars: the enemies of its pride around are slowed. No damage.
+	[lion.male_roar]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 20.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 20.0
+		#Distance (blocks) it reaches.
+		# Default: 12.0
+		# Range: 0.5 ~ 32.0
+		range = 12.0
+
+		#--- Slowness ---
+		[lion.male_roar.slowness]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 4.0
+			# Range: 0.0 ~ 600.0
+			duration = 4.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[lion.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  TIGER
+#============================================================
+#Neutral, lives alone. White, and rare, in the snowy taiga. Normal hit: 7 (three and a half hearts).
+[tiger]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 5
+	# Range: 0 ~ 1000
+	spawn_weight = 5
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 2
+	# Range: 1 ~ 500
+	max_nearby = 2
+
+	#--- Hunting ---
+	#Hunts the animals around from time to time (entity type tag moremonstersanimals:tiger_prey). Never one with a name.
+	#false = it only fights back.
+	[tiger.hunt]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 300.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 300.0
+		#Distance (blocks) it reaches.
+		# Default: 20.0
+		# Range: 0.5 ~ 32.0
+		range = 20.0
+
+	#--- Ambush pounce ---
+	#Creeps close with its belly low, then leaps on its target from 3 to 7 blocks away. false = it runs straight at it.
+	[tiger.ambush_pounce]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a ambush pounce.
+		# Default: 60
+		# Range: 0 ~ 100
+		chance = 60
+		#Seconds before the same creature can use it again.
+		# Default: 7.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 7.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 150
+		# Range: 0 ~ 1000
+		damage = 150
+
+	#--- Warning roar ---
+	#Roars at a player who comes too close. Its enemies around are slowed by it. No damage.
+	[tiger.warning_roar]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 25.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 25.0
+		#Distance (blocks) it reaches.
+		# Default: 5.0
+		# Range: 0.5 ~ 32.0
+		range = 5.0
+
+		#--- Slowness ---
+		[tiger.warning_roar.slowness]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 3.0
+			# Range: 0.0 ~ 600.0
+			duration = 3.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[tiger.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  SABERTOOTH
+#============================================================
+#Hostile, lives alone. In the dark like other monsters. Normal hit: 7 (three and a half hearts).
+[sabertooth]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 25
+	# Range: 0 ~ 1000
+	spawn_weight = 25
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 2
+	# Range: 1 ~ 500
+	max_nearby = 2
+
+	#--- Saber bite ---
+	#Leaps on its target from up to 6 blocks away, holds it for less than a second and stabs with its long teeth.
+	[sabertooth.saber_bite]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a saber bite.
+		# Default: 60
+		# Range: 0 ~ 100
+		chance = 60
+		#Seconds before the same creature can use it again.
+		# Default: 10.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 10.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 130
+		# Range: 0 ~ 1000
+		damage = 130
+
+		#--- Bleeding ---
+		[sabertooth.saber_bite.bleeding]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 5.0
+			# Range: 0.0 ~ 600.0
+			duration = 5.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+	#--- Ambush ---
+	#Lies in wait from time to time, and creeps up to its target with its belly low until it is discovered.
+	#false = it runs straight at it.
+	[sabertooth.stalk]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 60.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 60.0
+
+	#--- Growl ---
+	#Growls with its mouth wide open when a player discovers it, before it attacks. No damage.
+	[sabertooth.growl]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 20.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 20.0
+
+	#--- Eating meat ---
+	#When calm, it eats the meat it finds on the ground. Needs the mobGriefing game rule.
+	[sabertooth.scavenge]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 20.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 20.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[sabertooth.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  WOLVERINE
+#============================================================
+#Hostile, small but fierce. In the dark like other monsters. Normal hit: 4 (two hearts).
+[wolverine]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 25
+	# Range: 0 ~ 1000
+	spawn_weight = 25
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 3
+	# Range: 1 ~ 500
+	max_nearby = 3
+
+	#--- Flurry of claws ---
+	#Four quick swipes, then a blow with both paws. The damage is for one swipe; the last blow does 2.5 times as much.
+	[wolverine.flurry]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a flurry of claws.
+		# Default: 25
+		# Range: 0 ~ 100
+		chance = 25
+		#Seconds before the same creature can use it again.
+		# Default: 8.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 8.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 40
+		# Range: 0 ~ 1000
+		damage = 40
+
+	#--- Latching bite ---
+	#Jumps on its target, holds on and bites up to four times. A hit of 3 damage or more shakes it off.
+	[wolverine.latch]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a latching bite.
+		# Default: 45
+		# Range: 0 ~ 100
+		chance = 45
+		#Seconds before the same creature can use it again.
+		# Default: 10.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 10.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 45
+		# Range: 0 ~ 1000
+		damage = 45
+
+		#--- Slowness ---
+		[wolverine.latch.slowness]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 1.5
+			# Range: 0.0 ~ 600.0
+			duration = 1.5
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 1
+			# Range: 0 ~ 9
+			amplifier = 1
+
+	#--- Growl ---
+	#Rises and growls before it attacks. No damage.
+	[wolverine.growl]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 25.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 25.0
+
+	#--- Looting chests ---
+	#Opens a chest it can reach, takes an item and runs away with it; it drops it when it dies. Needs the mobGriefing game rule.
+	#Chests of structures that nobody has opened yet and locked chests are left alone.
+	[wolverine.loot_chests]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 300.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 300.0
+		#The most items it takes at once, all of one kind.
+		# Default: 8
+		# Range: 1 ~ 64
+		most_items = 8
+
+	#--- Raiding crops ---
+	#Tears out a ripe crop and eats it. Needs the mobGriefing game rule.
+	[wolverine.raid_crops]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 60.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 60.0
+
+	#--- Eating meat ---
+	#When calm, it eats the meat it finds on the ground. Needs the mobGriefing game rule.
+	[wolverine.scavenge]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 20.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 20.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[wolverine.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  BUFFALO
+#============================================================
+#Hostile. In the dark like other monsters. Normal hit: 7 (three and a half hearts).
+[buffalo]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 30
+	# Range: 0 ~ 1000
+	spawn_weight = 30
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_max = 3
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 4
+	# Range: 1 ~ 500
+	max_nearby = 4
+
+	#--- Charge ---
+	#Charges as soon as it sees a player, in a perfectly straight line: a step to the side avoids it.
+	[buffalo.charge]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a charge.
+		# Default: 100
+		# Range: 0 ~ 100
+		chance = 100
+		#Seconds before the same creature can use it again.
+		# Default: 8.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 8.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 150
+		# Range: 0 ~ 1000
+		damage = 150
+
+	#--- Stunned by a wall ---
+	#A charge that ends in a wall knocks it out. false = it just stops.
+	[buffalo.wall_stun]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds it stays stunned.
+		# Default: 4.0
+		# Range: 0.0 ~ 60.0
+		stun_seconds = 4.0
+
+	#--- Mud bath ---
+	#Rolls on the ground from time to time.
+	[buffalo.wallow]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 240.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 240.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[buffalo.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  FENNEC
+#============================================================
+#Passive. Can be tamed; it then finds suspicious sand. Asleep by day.
+[fennec]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 7
+	# Range: 0 ~ 1000
+	spawn_weight = 7
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_max = 3
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 5
+	# Range: 1 ~ 500
+	max_nearby = 5
+
+	#--- Shy ---
+	#A wild fennec runs from predators and from players who come close, unless they sneak or hold its food.
+	#false = it only runs when hurt.
+	[fennec.wary]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 4.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 4.0
+		#Distance (blocks) it reaches.
+		# Default: 8.0
+		# Range: 0.5 ~ 32.0
+		range = 8.0
+
+	#--- Taming ---
+	#Tamed with raw rabbit, raw chicken, eggs or sweet berries. false = it cannot be tamed (those already tamed stay so).
+	[fennec.taming]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance that one meal tames it, in %.
+		# Default: 33
+		# Range: 0 ~ 1000
+		taming_chance = 33
+
+	#--- Finds buried things ---
+	#A tamed fennec hears suspicious sand and gravel (block tag moremonstersanimals:fennec_finds), walks there and
+	#scratches the ground to show the spot. The block itself is not touched.
+	[fennec.find_suspicious_sand]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 20.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 20.0
+		#Distance (blocks) it reaches.
+		# Default: 24.0
+		# Range: 0.5 ~ 32.0
+		range = 24.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[fennec.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  VULTURE
+#============================================================
+#Passive: it circles above weak players but never attacks.
+[vulture]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 4
+	# Range: 0 ~ 1000
+	spawn_weight = 4
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_max = 3
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 4
+	# Range: 1 ~ 500
+	max_nearby = 4
+
+	#--- Circles above the weak ---
+	#Flies in circles above a player who has little health left, under the open sky. No damage. It leaves once they are healed.
+	[vulture.circle_weak_players]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 30.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 30.0
+		#Distance (blocks) it reaches.
+		# Default: 32.0
+		# Range: 0.5 ~ 32.0
+		range = 32.0
+		#A player with this much health or less is weak (6 = three hearts).
+		# Default: 6
+		# Range: 0 ~ 1000
+		weak_health = 6
+
+	#--- Eats carcasses ---
+	#Lands where an animal has just died (entity type tag moremonstersanimals:vulture_carcasses) and eats.
+	#Also eats the meat it finds on the ground, which needs the mobGriefing game rule.
+	[vulture.eat_carcasses]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 45.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 45.0
+		#Distance (blocks) it reaches.
+		# Default: 32.0
+		# Range: 0.5 ~ 32.0
+		range = 32.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[vulture.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  SLOTH
+#============================================================
+#Passive. Can be tamed with leaves and carried on the shoulder.
+[sloth]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 16
+	# Range: 0 ~ 1000
+	spawn_weight = 16
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 4
+	# Range: 1 ~ 500
+	max_nearby = 4
+
+	#--- Hangs under branches ---
+	#Climbs a tree and hangs under its leaves for a few minutes. false = it stays on the ground.
+	[sloth.hang]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 60.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 60.0
+
+	#--- Taming ---
+	#Trusts a player who feeds it leaves. false = it cannot be tamed (those already tamed stay so).
+	[sloth.taming]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance that one meal tames it, in %.
+		# Default: 33
+		# Range: 0 ~ 1000
+		taming_chance = 33
+
+	#--- On the shoulder ---
+	#Its owner picks it up with an empty hand; sneaking, an empty hand on a block puts it down, or under a branch hangs it there.
+	#It lets go when its owner is hurt, swims, sleeps, flies or falls from high.
+	[sloth.shoulder]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+
+	#--- Carries its young ---
+	#The young climbs on an adult from time to time.
+	[sloth.carry_young]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 90.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 90.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[sloth.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  GORILLA
+#============================================================
+#Neutral, lives in families. Normal hit: 8 (four hearts).
+[gorilla]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 20
+	# Range: 0 ~ 1000
+	spawn_weight = 20
+	#Smallest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_min = 3
+	#Largest group.
+	# Default: 5
+	# Range: 1 ~ 32
+	group_max = 5
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 6
+	# Range: 1 ~ 500
+	max_nearby = 6
+
+	#--- Family ---
+	#Hurt one of them and the whole family attacks. false = only the one that was hurt.
+	[gorilla.family]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Distance (blocks) it reaches.
+		# Default: 16.0
+		# Range: 0.5 ~ 32.0
+		range = 16.0
+
+	#--- Chest beating ---
+	#Stands up, roars and beats its chest before it attacks. No damage.
+	[gorilla.chest_beat]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 30.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 30.0
+
+	#--- Keep your distance ---
+	#The silverback warns a player who comes too close, and attacks if they stay. Sneaking or holding its food is accepted.
+	#false = gorillas only fight back.
+	[gorilla.territory]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 30.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 30.0
+		#Distance (blocks) it reaches.
+		# Default: 4.5
+		# Range: 0.5 ~ 32.0
+		range = 4.5
+
+	#--- Ground slam ---
+	#Smashes both fists on the ground: hits everything in front of it and throws it back.
+	[gorilla.ground_slam]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a ground slam.
+		# Default: 30
+		# Range: 0 ~ 100
+		chance = 30
+		#Seconds before the same creature can use it again.
+		# Default: 8.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 8.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 125
+		# Range: 0 ~ 1000
+		damage = 125
+		#Radius (blocks) of the area it hits.
+		# Default: 2.2
+		# Range: 0.5 ~ 32.0
+		radius = 2.2
+		#Knockback strength (0 = none, 1 = strong).
+		# Default: 1.1
+		# Range: 0.0 ~ 5.0
+		knockback = 1.1
+
+	#--- Carries its young ---
+	#The young climbs on an adult from time to time.
+	[gorilla.carry_young]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 90.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 90.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[gorilla.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  KANGAROO
+#============================================================
+#Neutral: fights back when it is hurt. Normal hit: two punches of 2 (one heart each).
+[kangaroo]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 10
+	# Range: 0 ~ 1000
+	spawn_weight = 10
+	#Smallest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_min = 3
+	#Largest group.
+	# Default: 5
+	# Range: 1 ~ 32
+	group_max = 5
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 7
+	# Range: 1 ~ 500
+	max_nearby = 7
+
+	#--- Alarm ---
+	#Thumps its foot when a predator comes, then the group runs. When one is hurt, the others run and it fights back.
+	[kangaroo.wary]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 6.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 6.0
+		#Distance (blocks) it reaches.
+		# Default: 14.0
+		# Range: 0.5 ~ 32.0
+		range = 14.0
+
+	#--- Tail kick ---
+	#Leans on its tail and kicks with both feet: throws its target far back.
+	[kangaroo.tail_kick]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a tail kick.
+		# Default: 30
+		# Range: 0 ~ 100
+		chance = 30
+		#Seconds before the same creature can use it again.
+		# Default: 7.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 7.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 150
+		# Range: 0 ~ 1000
+		damage = 150
+		#Knockback strength (0 = none, 1 = strong).
+		# Default: 1.6
+		# Range: 0.0 ~ 5.0
+		knockback = 1.6
+
+	#--- Joey in the pouch ---
+	#The young climbs into its mother's pouch, and comes out later (or when she dies).
+	[kangaroo.pouch]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[kangaroo.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  HERON
+#============================================================
+#Passive. Fishes in shallow water.
+[heron]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 14
+	# Range: 0 ~ 1000
+	spawn_weight = 14
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 4
+	# Range: 1 ~ 500
+	max_nearby = 4
+
+	#--- Fishing ---
+	#Creeps through shallow water and strikes. No real fish is needed; a catch heals it.
+	[heron.fishing]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 35.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 35.0
+		#Chance that it catches a fish, in %.
+		# Default: 60
+		# Range: 0 ~ 1000
+		catch_chance = 60
+
+	#--- Flies away from players ---
+	#Flies off when a player runs near it. Walking up to it only alarms it.
+	[heron.flee_players]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 4.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 4.0
+		#Distance (blocks) it reaches.
+		# Default: 9.0
+		# Range: 0.5 ~ 32.0
+		range = 9.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[heron.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  FLAMINGO
+#============================================================
+#Passive, lives in flocks in shallow water.
+[flamingo]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 14
+	# Range: 0 ~ 1000
+	spawn_weight = 14
+	#Smallest group.
+	# Default: 4
+	# Range: 1 ~ 32
+	group_min = 4
+	#Largest group.
+	# Default: 7
+	# Range: 1 ~ 32
+	group_max = 7
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 8
+	# Range: 1 ~ 500
+	max_nearby = 8
+
+	#--- Filter feeding ---
+	#Its head upside down in shallow water, it filters its food.
+	[flamingo.filter_feeding]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 15.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 15.0
+
+	#--- Flock display ---
+	#The flock turns its heads, marches the same way, then opens its wings.
+	[flamingo.flock_display]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 240.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 240.0
+
+	#--- Flies away from players ---
+	#One of them honks when a player runs near, then the whole flock flies away.
+	[flamingo.flee_players]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 6.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 6.0
+		#Distance (blocks) it reaches.
+		# Default: 9.0
+		# Range: 0.5 ~ 32.0
+		range = 9.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[flamingo.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  CRAB
+#============================================================
+#Passive, walks sideways.
+[crab]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 12
+	# Range: 0 ~ 1000
+	spawn_weight = 12
+	#Smallest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_min = 2
+	#Largest group.
+	# Default: 4
+	# Range: 1 ~ 32
+	group_max = 4
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 6
+	# Range: 1 ~ 500
+	max_nearby = 6
+
+	#--- Steals items ---
+	#Takes an item lying on the ground and runs off with it. It drops it as soon as it is hurt, and when it dies.
+	#Needs the mobGriefing game rule.
+	[crab.steal_items]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 30.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 30.0
+		#Distance (blocks) it reaches.
+		# Default: 8.0
+		# Range: 0.5 ~ 32.0
+		range = 8.0
+
+	#--- Buries itself ---
+	#Digs itself into sand, gravel or mud (block tag moremonstersanimals:crab_buries) and waits there. The blocks do not change.
+	[crab.bury]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 90.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 90.0
+
+	#--- Threat ---
+	#Snaps its claws at a player who comes too close, then runs away. No damage.
+	[crab.threat]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 12.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 12.0
+		#Distance (blocks) it reaches.
+		# Default: 2.5
+		# Range: 0.5 ~ 32.0
+		range = 2.5
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[crab.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  SALAMANDER
+#============================================================
+#Passive, lives in the water and in the mud.
+[salamander]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 25
+	# Range: 0 ~ 1000
+	spawn_weight = 25
+	#Smallest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_min = 2
+	#Largest group.
+	# Default: 4
+	# Range: 1 ~ 32
+	group_max = 4
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 6
+	# Range: 1 ~ 500
+	max_nearby = 6
+
+	#--- Hides in the mud ---
+	#Digs itself into mud (block tag moremonstersanimals:salamander_mud) for a while. The blocks do not change.
+	[salamander.mud_hiding]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 90.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 90.0
+
+	#--- Warning ---
+	#Shows its colours to a player who comes too close, then leaves. No damage, no poison.
+	[salamander.warning]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 15.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 15.0
+		#Distance (blocks) it reaches.
+		# Default: 3.0
+		# Range: 0.5 ~ 32.0
+		range = 3.0
+
+	#--- Bucket ---
+	#A player can catch it in a water bucket. The buckets already full can always be emptied.
+	[salamander.bucket]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[salamander.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  CROCODILE
+#============================================================
+#Neutral, territorial. Normal hit: 8 (four hearts).
+[crocodile]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 14
+	# Range: 0 ~ 1000
+	spawn_weight = 14
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 3
+	# Range: 1 ~ 500
+	max_nearby = 3
+
+	#--- Territory ---
+	#Near water, it hisses at a player who comes too close and attacks if they stay. Sneaking is accepted.
+	#false = crocodiles only fight back.
+	[crocodile.territory]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 8.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 8.0
+		#Distance (blocks) it reaches.
+		# Default: 6.0
+		# Range: 0.5 ~ 32.0
+		range = 6.0
+
+	#--- Death roll ---
+	#In the water, it seizes its target and rolls: one hit per turn. Hit it back to break free.
+	#The target is always let go at the last turn, and at once when the crocodile dies or disappears.
+	[crocodile.death_roll]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a death roll.
+		# Default: 45
+		# Range: 0 ~ 100
+		chance = 45
+		#Seconds before the same creature can use it again.
+		# Default: 12.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 12.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 50
+		# Range: 0 ~ 1000
+		damage = 50
+		#Most turns of the roll.
+		# Default: 4.0
+		# Range: 1.0 ~ 20.0
+		turns = 4.0
+		#Hits it must receive before it lets go.
+		# Default: 3.0
+		# Range: 1.0 ~ 20.0
+		hits_to_escape = 3.0
+
+	#--- Tail lash ---
+	#On land, hits what stands beside or behind it with its tail and throws it back.
+	[crocodile.tail_lash]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a tail lash.
+		# Default: 60
+		# Range: 0 ~ 100
+		chance = 60
+		#Seconds before the same creature can use it again.
+		# Default: 6.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 6.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 75
+		# Range: 0 ~ 1000
+		damage = 75
+		#Knockback strength (0 = none, 1 = strong).
+		# Default: 1.4
+		# Range: 0.0 ~ 5.0
+		knockback = 1.4
+
+	#--- Basks in the sun ---
+	#By day and in fine weather, it comes out of the water and lies in the sun, its mouth open.
+	[crocodile.bask]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 60.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 60.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[crocodile.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  EMPEROR PENGUIN
+#============================================================
+#Passive, lives in groups on the ice.
+[emperor_penguin]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 10
+	# Range: 0 ~ 1000
+	spawn_weight = 10
+	#Smallest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_min = 3
+	#Largest group.
+	# Default: 6
+	# Range: 1 ~ 32
+	group_max = 6
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 8
+	# Range: 1 ~ 500
+	max_nearby = 8
+
+	#--- Belly slide ---
+	#Throws itself on its belly and slides over snow and ice (block tag moremonstersanimals:emperor_penguin_slides).
+	[emperor_penguin.belly_slide]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 25.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 25.0
+
+	#--- Huddle ---
+	#At night and in bad weather, the group stands close together.
+	[emperor_penguin.huddle]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 30.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 30.0
+
+	#--- Chick on its feet ---
+	#The young climbs on the feet of an adult, which then stands still.
+	[emperor_penguin.carry_young]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 60.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 60.0
+
+	#--- Trips ---
+	#Walking, it sometimes falls flat on its belly, and gets up again. No damage.
+	[emperor_penguin.trip]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 90.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 90.0
+
+#============================================================
+#  WHALE
+#============================================================
+#Passive, in the open sea. A second one of a group is a calf.
+[whale]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 1
+	# Range: 0 ~ 1000
+	spawn_weight = 1
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 3
+	# Range: 1 ~ 500
+	max_nearby = 3
+
+	#--- Breach ---
+	#At the surface, it sometimes leaps out of the water, never with a boat within 10 blocks.
+	[whale.breach]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 90.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 90.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[whale.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  SHARK
+#============================================================
+#Hostile to who swims. Normal hit: 6 (three hearts).
+[shark]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 3
+	# Range: 0 ~ 1000
+	spawn_weight = 3
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 1
+	# Range: 1 ~ 500
+	max_nearby = 1
+
+	#--- Circles ---
+	#Circles around its target for 4 to 8 seconds before each attack. Off: it rushes at once.
+	[shark.circle]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+
+	#--- Strike from below ---
+	#In deep water, it dives under its target, shoots up and throws it out of the water. Swimming on dodges it.
+	[shark.rise]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a strike from below.
+		# Default: 50
+		# Range: 0 ~ 100
+		chance = 50
+		#Seconds before the same creature can use it again.
+		# Default: 12.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 12.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 170
+		# Range: 0 ~ 1000
+		damage = 170
+		#Upward throw of the target (0 = none).
+		# Default: 0.7
+		# Range: 0.0 ~ 3.0
+		throw_up = 0.7
+
+#============================================================
+#  PIRANHA
+#============================================================
+#Hostile school. Normal hit: 1.5.
+[piranha]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 6
+	# Range: 0 ~ 1000
+	spawn_weight = 6
+	#Smallest group.
+	# Default: 4
+	# Range: 1 ~ 32
+	group_min = 4
+	#Largest group.
+	# Default: 7
+	# Range: 1 ~ 32
+	group_max = 7
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 8
+	# Range: 1 ~ 500
+	max_nearby = 8
+
+	#--- Clacks its teeth ---
+	#Seeing a target, it stops and clacks its teeth before it comes.
+	[piranha.warning]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 20.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 20.0
+
+	#--- Bite in turn ---
+	#Only a few bite at a time, the others swim around. Off: all of them at once.
+	[piranha.school]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#How many bite at a time.
+		# Default: 2
+		# Range: 1 ~ 32
+		biters = 2
+
+	#--- Tearing bite ---
+	#Hangs on to its target and tears five times. The damage is that of each time. Hit it to shake it off.
+	[piranha.tear]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a tearing bite.
+		# Default: 20
+		# Range: 0 ~ 100
+		chance = 20
+		#Seconds before the same creature can use it again.
+		# Default: 10.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 10.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 40
+		# Range: 0 ~ 1000
+		damage = 40
+
+	#--- Blood frenzy ---
+	#When a target in the water has lost much health, the whole school goes mad: faster, and all bite at once.
+	[piranha.frenzy]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Health of the target (%) under which the frenzy starts.
+		# Default: 50
+		# Range: 0 ~ 1000
+		frenzy_health = 50
+		#Extra speed (%) in frenzy.
+		# Default: 25
+		# Range: 0 ~ 1000
+		frenzy_speed = 25
+		#Seconds the frenzy goes on after the last blood.
+		# Default: 6.0
+		# Range: 0.5 ~ 120.0
+		frenzy_seconds = 6.0
+
+#============================================================
+#  LEECH
+#============================================================
+#Hostile in the water only. Normal hit: 1.
+[leech]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 20
+	# Range: 0 ~ 1000
+	spawn_weight = 20
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_max = 3
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 5
+	# Range: 1 ~ 500
+	max_nearby = 5
+
+	#--- Bloodsucking ---
+	#Sticks to its target and drinks, one hit a second, which heals it. Hit it or leave the water to get rid of it.
+	[leech.latch]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a bloodsucking.
+		# Default: 80
+		# Range: 0 ~ 100
+		chance = 80
+		#Seconds before the same creature can use it again.
+		# Default: 8.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 8.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 100
+		# Range: 0 ~ 1000
+		damage = 100
+		#Hits before it is full and lets go.
+		# Default: 5
+		# Range: 1 ~ 100
+		gulps = 5
+		#Most leeches on the same target.
+		# Default: 2
+		# Range: 1 ~ 20
+		at_once = 2
+		#Seconds it leaves everybody in peace once full.
+		# Default: 60.0
+		# Range: 1.0 ~ 3600.0
+		full_seconds = 60.0
+
+#============================================================
+#  ABYSSAL SQUID
+#============================================================
+#Hostile, in the dark of the deep oceans. Normal hit: 6 (three hearts).
+[abyssal_squid]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 10
+	# Range: 0 ~ 1000
+	spawn_weight = 10
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 2
+	# Range: 1 ~ 500
+	max_nearby = 2
+
+	#--- Lies in wait ---
+	#Waits in the dark with its lights out, and lights up when somebody comes.
+	[abyssal_squid.lurk]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+
+	#--- Drags to the bottom ---
+	#Seizes its target and dives with it. Hit it to break free.
+	[abyssal_squid.drag_down]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a drags to the bottom.
+		# Default: 40
+		# Range: 0 ~ 100
+		chance = 40
+		#Seconds before the same creature can use it again.
+		# Default: 14.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 14.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 50
+		# Range: 0 ~ 1000
+		damage = 50
+		#Seconds it dives with its target.
+		# Default: 3.6
+		# Range: 1.0 ~ 20.0
+		hold_seconds = 3.6
+		#Hits it must receive before it lets go.
+		# Default: 3.0
+		# Range: 1.0 ~ 20.0
+		hits_to_escape = 3.0
+
+	#--- Ink cloud ---
+	#Blinds who is near with a cloud of ink, and backs away behind it.
+	[abyssal_squid.ink]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a ink cloud.
+		# Default: 60
+		# Range: 0 ~ 100
+		chance = 60
+		#Seconds before the same creature can use it again.
+		# Default: 12.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 12.0
+
+		#--- Blindness ---
+		[abyssal_squid.ink.blindness]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 4.0
+			# Range: 0.0 ~ 600.0
+			duration = 4.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+#============================================================
+#  SCORPION
+#============================================================
+#Hostile, in the deserts and the badlands. Normal hit: 4 (two hearts).
+[scorpion]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 60
+	# Range: 0 ~ 1000
+	spawn_weight = 60
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 4
+	# Range: 1 ~ 500
+	max_nearby = 4
+
+	#--- Ambush ---
+	#Buries itself in the sand and stings who comes too near. Off: it never hides.
+	[scorpion.ambush]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 20.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 20.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 150
+		# Range: 0 ~ 1000
+		damage = 150
+		#Distance (blocks) it reaches.
+		# Default: 1.6
+		# Range: 0.5 ~ 32.0
+		range = 1.6
+
+		#--- Poison ---
+		[scorpion.ambush.poison]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 5.0
+			# Range: 0.0 ~ 600.0
+			duration = 5.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+	#--- Sting ---
+	#A sting of its tail, which poisons.
+	[scorpion.sting]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a sting.
+		# Default: 45
+		# Range: 0 ~ 100
+		chance = 45
+		#Seconds before the same creature can use it again.
+		# Default: 5.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 5.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 100
+		# Range: 0 ~ 1000
+		damage = 100
+
+		#--- Poison ---
+		[scorpion.sting.poison]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 5.0
+			# Range: 0.0 ~ 600.0
+			duration = 5.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+#============================================================
+#  SNAKE
+#============================================================
+#Hostile, in the jungles, the deserts and the swamps. Normal hit: 3.
+[snake]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 45
+	# Range: 0 ~ 1000
+	spawn_weight = 45
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 3
+	# Range: 1 ~ 500
+	max_nearby = 3
+
+	#--- Warning ---
+	#Hisses at a player who comes near, and only bites if they stay, come closer or hit it. Off: it bites at once.
+	#The cooldown is the time during which it does not warn again.
+	[snake.warning]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 20.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 20.0
+		#Distance (blocks) it reaches.
+		# Default: 5.0
+		# Range: 0.5 ~ 32.0
+		range = 5.0
+
+	#--- Venom ---
+	#Its bites poison.
+	[snake.venom]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+
+		#--- Poison ---
+		[snake.venom.poison]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 5.0
+			# Range: 0.0 ~ 600.0
+			duration = 5.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+	#--- Lunge ---
+	#Throws itself at a target a few blocks away.
+	[snake.lunge]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a lunge.
+		# Default: 50
+		# Range: 0 ~ 100
+		chance = 50
+		#Seconds before the same creature can use it again.
+		# Default: 5.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 5.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 130
+		# Range: 0 ~ 1000
+		damage = 130
+
+	#--- Venom spit ---
+	#Cobra only: spits its venom twice at a distance.
+	[snake.spit]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a venom spit.
+		# Default: 60
+		# Range: 0 ~ 100
+		chance = 60
+		#Seconds before the same creature can use it again.
+		# Default: 7.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 7.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 50
+		# Range: 0 ~ 1000
+		damage = 50
+		#Distance (blocks) it reaches.
+		# Default: 8.0
+		# Range: 0.5 ~ 32.0
+		range = 8.0
+
+		#--- Poison ---
+		[snake.spit.poison]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 3.0
+			# Range: 0.0 ~ 600.0
+			duration = 3.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+	#--- Hunts ---
+	#Hunts a small animal from time to time and swallows it.
+	[snake.hunt]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 300.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 300.0
+
+	#--- Coils up ---
+	#In the day, coils up in the sun for a while.
+	[snake.bask]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 60.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 60.0
+
+#============================================================
+#  SAND SPIDER
+#============================================================
+#Hostile, in the deserts, the badlands and on the beaches. Normal hit: 4 (two hearts).
+[sand_spider]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 50
+	# Range: 0 ~ 1000
+	spawn_weight = 50
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 4
+	# Range: 1 ~ 500
+	max_nearby = 4
+
+	#--- Burst ---
+	#Buries itself in the sand and bursts out under who walks over it. Off: it never hides.
+	[sand_spider.burst]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 20.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 20.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 150
+		# Range: 0 ~ 1000
+		damage = 150
+		#Distance (blocks) it reaches.
+		# Default: 1.1
+		# Range: 0.5 ~ 32.0
+		range = 1.1
+		#Upward throw of the target (0 = none).
+		# Default: 0.55
+		# Range: 0.0 ~ 3.0
+		throw_up = 0.55
+
+	#--- Jet of sand ---
+	#Kicks sand in front of it, which blinds.
+	[sand_spider.sand]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a jet of sand.
+		# Default: 50
+		# Range: 0 ~ 100
+		chance = 50
+		#Seconds before the same creature can use it again.
+		# Default: 8.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 8.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 20
+		# Range: 0 ~ 1000
+		damage = 20
+		#Distance (blocks) it reaches.
+		# Default: 4.0
+		# Range: 0.5 ~ 32.0
+		range = 4.0
+
+		#--- Blindness ---
+		[sand_spider.sand.blindness]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 3.0
+			# Range: 0.0 ~ 600.0
+			duration = 3.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+#============================================================
+#  BOG LURKER
+#============================================================
+#Hostile, in the swamps. Normal hit: 5.
+[bog_lurker]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 40
+	# Range: 0 ~ 1000
+	spawn_weight = 40
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 3
+	# Range: 1 ~ 500
+	max_nearby = 3
+
+	#--- Ambush ---
+	#Hides under the mud or the water, only its eyes show, and bursts out on who comes near. Off: it never hides.
+	[bog_lurker.ambush]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 20.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 20.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 130
+		# Range: 0 ~ 1000
+		damage = 130
+		#Distance (blocks) it reaches.
+		# Default: 2.1
+		# Range: 0.5 ~ 32.0
+		range = 2.1
+
+	#--- Drags under water ---
+	#In deep enough water, seizes its target and holds it under. Hit it to break free.
+	[bog_lurker.drag]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a drags under water.
+		# Default: 35
+		# Range: 0 ~ 100
+		chance = 35
+		#Seconds before the same creature can use it again.
+		# Default: 12.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 12.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 40
+		# Range: 0 ~ 1000
+		damage = 40
+		#Seconds it holds its target.
+		# Default: 3.6
+		# Range: 1.0 ~ 20.0
+		hold_seconds = 3.6
+		#Hits it must receive before it lets go.
+		# Default: 3.0
+		# Range: 1.0 ~ 20.0
+		hits_to_escape = 3.0
+
+#============================================================
+#  SOLFATINE
+#============================================================
+#Passive, in the dripstone caves.
+[solfatine]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 20
+	# Range: 0 ~ 1000
+	spawn_weight = 20
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_max = 3
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 6
+	# Range: 1 ~ 500
+	max_nearby = 6
+
+	#--- Puff of steam ---
+	#Lets a puff of steam out of its back. No effect.
+	[solfatine.puff]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 30.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 30.0
+
+#============================================================
+#  CURSED HOURGLASS
+#============================================================
+#Hostile, in the deserts and the badlands, at night. Normal hit: 5.
+[hourglass]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 12
+	# Range: 0 ~ 1000
+	spawn_weight = 12
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 1
+	# Range: 1 ~ 500
+	max_nearby = 1
+
+	#--- Slow sand ---
+	#A circle of sand on the ground, where everything is slower, arrows too.
+	[hourglass.slow_sand]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a slow sand.
+		# Default: 45
+		# Range: 0 ~ 100
+		chance = 45
+		#Seconds before the same creature can use it again.
+		# Default: 14.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 14.0
+		#Radius (blocks) of the area it hits.
+		# Default: 4.0
+		# Range: 0.5 ~ 32.0
+		radius = 4.0
+		#Seconds the circle stays on the ground.
+		# Default: 7.0
+		# Range: 1.0 ~ 60.0
+		zone_seconds = 7.0
+
+		#--- Slowness ---
+		[hourglass.slow_sand.slowness]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 1.0
+			# Range: 0.0 ~ 600.0
+			duration = 1.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 2
+			# Range: 0 ~ 9
+			amplifier = 2
+
+	#--- Rewind ---
+	#Once, when its sand has run out, it goes back to the place and the health it had a few seconds before.
+	#A heavy blow cracks its glass and prevents it.
+	[hourglass.rewind]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#How many seconds back in time.
+		# Default: 4.0
+		# Range: 1.0 ~ 10.0
+		rewind_seconds = 4.0
+		#Seconds of fight before its sand has run out: only then can it go back.
+		# Default: 6.0
+		# Range: 0.0 ~ 120.0
+		sand_seconds = 6.0
+		#Damage received in one blow that cracks its glass (2 = one heart).
+		# Default: 8.0
+		# Range: 1.0 ~ 100.0
+		glass_damage = 8.0
+		#The player it fights goes back too, to where they were. Never into a wall, a fall or another dimension. Their health does not change.
+		takes_target = true
+
+	#--- Pocket hourglass ---
+	#The item made from its sand: brings the player back to where they were. Off: it does nothing.
+	[hourglass.pocket]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 10.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 10.0
+		#How many seconds back in time.
+		# Default: 8.0
+		# Range: 1.0 ~ 10.0
+		rewind_seconds = 8.0
+
+#============================================================
+#  WANDERING TOTEM
+#============================================================
+#Hostile, in the jungles, at night; keeps a small territory. Normal hit: 6.
+[wandering_totem]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 10
+	# Range: 0 ~ 1000
+	spawn_weight = 10
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 1
+	# Range: 1 ~ 500
+	max_nearby = 1
+
+	#--- Splits ---
+	#At two thirds, then one third of its health, a head falls and fights alone. Left alive, the heads pile up again.
+	[wandering_totem.split]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Health of a head that fights alone (2 = one heart).
+		# Default: 10.0
+		# Range: 1.0 ~ 200.0
+		head_health = 10.0
+		#Seconds before a fallen head goes back to its place.
+		# Default: 14.0
+		# Range: 2.0 ~ 600.0
+		merge_seconds = 14.0
+
+	#--- Three voices ---
+	#The special attack of each head; the one that lights up is the one that attacks. Off: it only jumps on who is close.
+	[wandering_totem.three_voices]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a three voices.
+		# Default: 60
+		# Range: 0 ~ 100
+		chance = 60
+		#Seconds before the same creature can use it again.
+		# Default: 6.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 6.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 125
+		# Range: 0 ~ 1000
+		damage = 125
+		#Radius (blocks) of the area it hits.
+		# Default: 3.0
+		# Range: 0.5 ~ 32.0
+		radius = 3.0
+		#Knockback strength (0 = none, 1 = strong).
+		# Default: 0.8
+		# Range: 0.0 ~ 5.0
+		knockback = 0.8
+		#Damage of the dart of the middle head, in % of a normal hit.
+		# Default: 75
+		# Range: 0 ~ 1000
+		dart_damage = 75
+		#Distance (blocks) the song of the top head reaches.
+		# Default: 8.0
+		# Range: 1.0 ~ 32.0
+		lullaby_radius = 8.0
+
+		#--- Slowness ---
+		[wandering_totem.three_voices.slowness]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 5.0
+			# Range: 0.0 ~ 600.0
+			duration = 5.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 3
+			# Range: 0 ~ 9
+			amplifier = 3
+
+		#--- Blindness ---
+		[wandering_totem.three_voices.blindness]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 2.5
+			# Range: 0.0 ~ 600.0
+			duration = 2.5
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+#============================================================
+#  WRECKCLAW
+#============================================================
+#Hostile, on the beaches and on the sea floor. Normal hit: 7.
+[wreckclaw]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 12
+	# Range: 0 ~ 1000
+	spawn_weight = 12
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 1
+	# Range: 1 ~ 500
+	max_nearby = 1
+
+	#--- Hides in its hull ---
+	#Goes into its wreck, where arrows bounce off: strike it through the breach at the back left. Left in peace, it waits there like a shipwreck.
+	[wreckclaw.hull_hide]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a hides in its hull.
+		# Default: 35
+		# Range: 0 ~ 100
+		chance = 35
+		#Seconds before the same creature can use it again.
+		# Default: 18.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 18.0
+		#Seconds it stays in its hull during a fight.
+		# Default: 5.0
+		# Range: 1.0 ~ 60.0
+		hide_seconds = 5.0
+		#What is left of a blow on the hull, in %. The breach lets everything through.
+		# Default: 15
+		# Range: 0 ~ 1000
+		hull_damage = 15
+
+	#--- Anchor ---
+	#Throws an anchor on a chain and pulls its target to it. A shield stops it.
+	[wreckclaw.anchor_throw]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a anchor.
+		# Default: 45
+		# Range: 0 ~ 100
+		chance = 45
+		#Seconds before the same creature can use it again.
+		# Default: 9.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 9.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 75
+		# Range: 0 ~ 1000
+		damage = 75
+		#Distance (blocks) it reaches.
+		# Default: 12.0
+		# Range: 0.5 ~ 32.0
+		range = 12.0
+
+#============================================================
+#  FUNGAL DEER
+#============================================================
+#Shy animal of the crimson and warped forests. Never attacks.
+[fungal_deer]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 40
+	# Range: 0 ~ 1000
+	spawn_weight = 40
+	#Smallest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_min = 2
+	#Largest group.
+	# Default: 4
+	# Range: 1 ~ 32
+	group_max = 4
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 6
+	# Range: 1 ~ 500
+	max_nearby = 6
+
+	#--- Running away ---
+	#Raises its head when a player comes, then bounds away with its herd.
+	[fungal_deer.wary]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 4.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 4.0
+		#Distance (blocks) it reaches.
+		# Default: 11.0
+		# Range: 0.5 ~ 32.0
+		range = 11.0
+
+	#--- Spore cloud ---
+	#Its mushrooms burst into a cloud of spores when it runs away. Harmless.
+	[fungal_deer.spores]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[fungal_deer.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  SOUL MOLE
+#============================================================
+#Digs in the soul sand. Never attacks.
+[soul_mole]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 40
+	# Range: 0 ~ 1000
+	spawn_weight = 40
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 3
+	# Range: 1 ~ 32
+	group_max = 3
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 6
+	# Range: 1 ~ 500
+	max_nearby = 6
+
+	#--- Burrow ---
+	#Digs into soul sand, travels underground and pops its head out now and then. Nothing can hurt it there. The ground is not damaged.
+	[soul_mole.burrow]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 25.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 25.0
+		#Digs in when a player comes this close. Sneaking players may come nearer.
+		# Default: 5.0
+		# Range: 0.5 ~ 32.0
+		range = 5.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[soul_mole.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  PHOENIX
+#============================================================
+#Rare and neutral, in the basalt deltas. Normal hit: 6.
+[phoenix]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 10
+	# Range: 0 ~ 1000
+	spawn_weight = 10
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 2
+	# Range: 1 ~ 500
+	max_nearby = 2
+
+	#--- Dive ---
+	#Flies up, then falls on its target, claws first, in a ring of fire.
+	[phoenix.dive]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 9.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 9.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 150
+		# Range: 0 ~ 1000
+		damage = 150
+		#Radius (blocks) of the area it hits.
+		# Default: 1.8
+		# Range: 0.5 ~ 32.0
+		radius = 1.8
+		#Seconds the targets hit are set on fire (0 = no fire).
+		# Default: 3.0
+		# Range: 0.0 ~ 60.0
+		fire_seconds = 3.0
+
+	#--- Burning feathers ---
+	#Five burning feathers in a fan. The damage is for each feather.
+	[phoenix.feather_fan]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a burning feathers.
+		# Default: 40
+		# Range: 0 ~ 100
+		chance = 40
+		#Seconds before the same creature can use it again.
+		# Default: 8.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 8.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 50
+		# Range: 0 ~ 1000
+		damage = 50
+		#Seconds the targets hit are set on fire (0 = no fire).
+		# Default: 3.0
+		# Range: 0.0 ~ 60.0
+		fire_seconds = 3.0
+
+	#--- Rebirth ---
+	#The first time it is killed it falls to ashes, then comes back in an explosion of fire. Blocks are not damaged.
+	[phoenix.rebirth]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 200
+		# Range: 0 ~ 1000
+		damage = 200
+		#Radius (blocks) of the area it hits.
+		# Default: 4.0
+		# Range: 0.5 ~ 32.0
+		radius = 4.0
+		#Seconds the targets hit are set on fire (0 = no fire).
+		# Default: 5.0
+		# Range: 0.0 ~ 60.0
+		fire_seconds = 5.0
+		#Health it comes back with, in %.
+		# Default: 60
+		# Range: 0 ~ 1000
+		rebirth_health = 60
+
+	#--- Defends its nest ---
+	#Warns whoever comes near its nest, then attacks if they stay. Taking an egg makes it furious.
+	[phoenix.defend_nest]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 8.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 8.0
+		#Distance (blocks) it reaches.
+		# Default: 6.0
+		# Range: 0.5 ~ 32.0
+		range = 6.0
+
+	#--- Nest and eggs ---
+	#Builds a nest (needs mobGriefing), lays eggs and broods. An egg taken and placed by a player gives a tame phoenix. Off: no new nest, and the eggs do not hatch.
+	[phoenix.nest]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 90.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 90.0
+		#Average minutes between two eggs of the same creature.
+		# Default: 20.0
+		# Range: 0.1 ~ 10000.0
+		lay_minutes = 20.0
+		#Minutes before an egg hatches.
+		# Default: 15.0
+		# Range: 0.1 ~ 10000.0
+		hatch_minutes = 15.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[phoenix.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+	#--- Riding ---
+	#A tame adult can wear a saddle: its owner rides it and flies with it.
+	#Its beak and its burning feathers, used by its rider, grow with its size. Off: no saddle, and it cannot be ridden.
+	[phoenix.riding]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Its size with a saddle on (1 = the size it has without).
+		# Default: 1.6
+		# Range: 1.0 ~ 4.0
+		mount_size = 1.6
+		#Seconds of level flight with a full stamina bar. Sprinting and climbing cost more, going down costs nothing. Empty, it glides.
+		# Default: 60.0
+		# Range: 1.0 ~ 100000.0
+		fly_seconds = 60.0
+		#Seconds on the ground to fill an empty stamina bar.
+		# Default: 15.0
+		# Range: 0.1 ~ 10000.0
+		rest_seconds = 15.0
+		#Flying speed with a rider, in %.
+		# Default: 100.0
+		# Range: 20.0 ~ 300.0
+		fly_speed = 100.0
+
+	#--- Shield of fire ---
+	#Fire and lava do not hurt its rider, and for 5 seconds after they get off.
+	[phoenix.fire_shield]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+
+	#--- Phoenix horn ---
+	#The horn calls the phoenix its owner rode last, however far it is. Off: the horn does nothing.
+	[phoenix.horn]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 10.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 10.0
+		#true = it also comes from another dimension.
+		other_dimensions = true
+
+#============================================================
+#  MAGMA SPITTER
+#============================================================
+#Hostile, in the lava lakes of the Nether wastes and the basalt deltas. Normal hit: 4.
+[magma_spitter]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 15
+	# Range: 0 ~ 1000
+	spawn_weight = 15
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 4
+	# Range: 1 ~ 500
+	max_nearby = 4
+
+	#--- Magma ball ---
+	#Spits a ball of magma in a curve. Blocks do not catch fire.
+	[magma_spitter.spit]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 2.5
+		# Range: 0.0 ~ 600.0
+		cooldown = 2.5
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 125
+		# Range: 0 ~ 1000
+		damage = 125
+		#Distance (blocks) it reaches.
+		# Default: 15.0
+		# Range: 0.5 ~ 32.0
+		range = 15.0
+		#Seconds the targets hit are set on fire (0 = no fire).
+		# Default: 3.0
+		# Range: 0.0 ~ 60.0
+		fire_seconds = 3.0
+
+	#--- Salvo ---
+	#Three balls of magma one after the other. The damage is for each ball.
+	[magma_spitter.salvo]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a salvo.
+		# Default: 35
+		# Range: 0 ~ 100
+		chance = 35
+		#Seconds before the same creature can use it again.
+		# Default: 8.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 8.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 100
+		# Range: 0 ~ 1000
+		damage = 100
+		#Seconds the targets hit are set on fire (0 = no fire).
+		# Default: 3.0
+		# Range: 0.0 ~ 60.0
+		fire_seconds = 3.0
+
+	#--- Ambush in the lava ---
+	#Hides in the lava with only its eyes out, and leaps on the shore at who comes too close. Off: it stays in sight.
+	[magma_spitter.lava_ambush]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 12.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 12.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 100
+		# Range: 0 ~ 1000
+		damage = 100
+
+#============================================================
+#  WITHER SCORPION
+#============================================================
+#Hostile, in the soul sand valley and the Nether fortresses. Normal hit: 5.
+[wither_scorpion]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 8
+	# Range: 0 ~ 1000
+	spawn_weight = 8
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 4
+	# Range: 1 ~ 500
+	max_nearby = 4
+	#How often it spawns in or near its structure, against the other monsters there (the vanilla ones stay). 0 = never.
+	# Default: 3
+	# Range: 0 ~ 1000
+	structure_weight = 3
+
+	#--- Skull sting ---
+	#A sting of its tail, which gives Wither.
+	[wither_scorpion.sting]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a skull sting.
+		# Default: 30
+		# Range: 0 ~ 100
+		chance = 30
+		#Seconds before the same creature can use it again.
+		# Default: 5.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 5.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 120
+		# Range: 0 ~ 1000
+		damage = 120
+
+		#--- Wither ---
+		[wither_scorpion.sting.wither]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 5.0
+			# Range: 0.0 ~ 600.0
+			duration = 5.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+	#--- Pinch and sting ---
+	#Holds its target in a claw, then stings it. The damage is for each blow. Out of reach of the claw, the sting misses.
+	[wither_scorpion.combo]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a pinch and sting.
+		# Default: 25
+		# Range: 0 ~ 100
+		chance = 25
+		#Seconds before the same creature can use it again.
+		# Default: 9.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 9.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 80
+		# Range: 0 ~ 1000
+		damage = 80
+
+		#--- Wither ---
+		[wither_scorpion.combo.wither]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 5.0
+			# Range: 0.0 ~ 600.0
+			duration = 5.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+	#--- Pile of bones ---
+	#Falls into a pile of bones and waits. It puts itself together when somebody comes near, and cannot strike before that. Off: it never hides.
+	[wither_scorpion.play_dead]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 40.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 40.0
+
+#============================================================
+#  GOLD EATER
+#============================================================
+#Hostile, in the Nether wastes, the crimson forest and near the bastions. Normal hit: 2.
+[gold_eater]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 6
+	# Range: 0 ~ 1000
+	spawn_weight = 6
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 4
+	# Range: 1 ~ 500
+	max_nearby = 4
+	#How often it spawns in or near its structure, against the other monsters there (the vanilla ones stay). 0 = never.
+	# Default: 12
+	# Range: 0 ~ 1000
+	structure_weight = 12
+
+	#--- Clings to golden armor ---
+	#Leaps on who wears golden armor and gnaws at it. Only golden pieces are damaged. A hit makes it let go. Off: it only bites.
+	[gold_eater.latch]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 8.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 8.0
+		#Durability a golden piece loses at each of these bites.
+		# Default: 2
+		# Range: 0 ~ 1000
+		armor_damage = 2
+		#It lets go after that many seconds.
+		# Default: 8.0
+		# Range: 1.0 ~ 60.0
+		hold_seconds = 8.0
+
+	#--- Rips a piece off ---
+	#While it clings, it tears hard at the gold from time to time. Off: it only gnaws.
+	[gold_eater.rip]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 3.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 3.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 50
+		# Range: 0 ~ 1000
+		damage = 50
+		#Durability a golden piece loses at each of these bites.
+		# Default: 15
+		# Range: 0 ~ 1000
+		armor_damage = 15
+
+	#--- Eats gold ---
+	#Eats a gold ingot lying on the ground, if mobs may change the world. It then drops more nuggets.
+	[gold_eater.eat]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 60.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 60.0
+
+#============================================================
+#  ASH STALKER
+#============================================================
+#Hostile, in the basalt deltas. Normal hit: 6.
+[ash_stalker]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 25
+	# Range: 0 ~ 1000
+	spawn_weight = 25
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 3
+	# Range: 1 ~ 500
+	max_nearby = 3
+
+	#--- Cloud of ash ---
+	#In the basalt deltas it fades into the ash: only its two eyes can be seen. A hit brings it back. Off: it always stays in sight.
+	[ash_stalker.dissolve]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 10.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 10.0
+
+	#--- Leap out of the ash ---
+	#Hidden, it hisses, takes shape again and leaps on its target. Off: it takes shape first and then attacks.
+	[ash_stalker.ambush]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 4.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 4.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 150
+		# Range: 0 ~ 1000
+		damage = 150
+
+	#--- Pounce ---
+	#Leaps on its target from a few blocks away.
+	[ash_stalker.pounce]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a pounce.
+		# Default: 40
+		# Range: 0 ~ 100
+		chance = 40
+		#Seconds before the same creature can use it again.
+		# Default: 8.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 8.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 125
+		# Range: 0 ~ 1000
+		damage = 125
+
+#============================================================
+#  GARGOYLE
+#============================================================
+#Hostile, only in the Nether fortresses: spawn_weight counts there, against the monsters of the fortress. Normal hit: 6.
+[gargoyle]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 4
+	# Range: 0 ~ 1000
+	spawn_weight = 4
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 3
+	# Range: 1 ~ 500
+	max_nearby = 3
+
+	#--- Statue ---
+	#Perched, it is made of stone and nothing can hurt it. It wakes up when a player comes near without sneaking, and goes back to its perch afterwards. Off: it never turns to stone.
+	#The cooldown is the time without a target before it goes back.
+	[gargoyle.statue]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 10.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 10.0
+		#Distance (blocks) it reaches.
+		# Default: 6.0
+		# Range: 0.5 ~ 32.0
+		range = 6.0
+
+	#--- Dive ---
+	#Flies up and falls on its target; hurts everybody around the point where it lands. Off: it only fights on the ground.
+	[gargoyle.dive]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 7.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 7.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 150
+		# Range: 0 ~ 1000
+		damage = 150
+		#Radius (blocks) of the area it hits.
+		# Default: 1.8
+		# Range: 0.5 ~ 32.0
+		radius = 1.8
+
+#============================================================
+#  VAULT LURKER
+#============================================================
+#Hostile, on the ceilings of the Nether wastes and the crimson forest. Normal hit: 5.
+[vault_lurker]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 12
+	# Range: 0 ~ 1000
+	spawn_weight = 12
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 3
+	# Range: 1 ~ 500
+	max_nearby = 3
+
+	#--- Tongue ---
+	#From the ceiling, it catches who is under it with its tongue, lifts them and bites. Hitting it makes it let go. Off: it only fights on the ground.
+	[vault_lurker.tongue]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 6.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 6.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 80
+		# Range: 0 ~ 1000
+		damage = 80
+		#Distance (blocks) it reaches.
+		# Default: 8.0
+		# Range: 0.5 ~ 32.0
+		range = 8.0
+		#It lets go after that many seconds.
+		# Default: 5.0
+		# Range: 1.0 ~ 60.0
+		hold_seconds = 5.0
+
+	#--- Loses its grip ---
+	#Wounded hard on the ceiling, it falls to the ground. Off: it only falls when its block is broken.
+	#The cooldown is the least time it then stays on the ground.
+	[vault_lurker.fall]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 5.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 5.0
+
+	#--- Hides ---
+	#Presses itself against the ceiling and looks like a lump of rock until somebody passes under it. Off: it stays in sight.
+	[vault_lurker.lurk]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 15.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 15.0
+
+#============================================================
+#  MOON RABBIT
+#============================================================
+#Passive, in the End highlands.
+[moon_rabbit]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 40
+	# Range: 0 ~ 1000
+	spawn_weight = 40
+	#Smallest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_min = 2
+	#Largest group.
+	# Default: 4
+	# Range: 1 ~ 32
+	group_max = 4
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 8
+	# Range: 1 ~ 500
+	max_nearby = 8
+
+	#--- High leaps ---
+	#Leaps high and comes down slowly, as if it weighed nothing. It never falls into the void. Off: it stays on the ground.
+	[moon_rabbit.high_leap]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 12.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 12.0
+		#Height of the leap, in blocks.
+		# Default: 6.0
+		# Range: 1.0 ~ 16.0
+		leap_height = 6.0
+
+	#--- Eats chorus fruit ---
+	#Nibbles at chorus plants, which are not damaged, and eats the fruit lying on the ground if mobs may change the world.
+	[moon_rabbit.eat_chorus]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 40.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 40.0
+
+	#--- Shy ---
+	#Thumps the ground, then runs away from players who come close without sneaking and without its food.
+	[moon_rabbit.wary]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 6.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 6.0
+		#Distance (blocks) it reaches.
+		# Default: 6.0
+		# Range: 0.5 ~ 32.0
+		range = 6.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[moon_rabbit.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  VOID CAT
+#============================================================
+#Passive, in the End highlands. Can be tamed.
+[void_cat]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 12
+	# Range: 0 ~ 1000
+	spawn_weight = 12
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 3
+	# Range: 1 ~ 500
+	max_nearby = 3
+
+	#--- Taming ---
+	#Raw cod or salmon tames it. Tamed, it wears a collar that can be dyed. Off: it cannot be tamed.
+	[void_cat.taming]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance that one meal tames it, in %.
+		# Default: 33
+		# Range: 0 ~ 1000
+		taming_chance = 33
+
+	#--- Teleports to its owner ---
+	#Tamed and not sitting, it vanishes and appears next to its owner as soon as they are farther than this. Off: it follows like any other pet.
+	[void_cat.teleport_to_owner]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 2.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 2.0
+		#Distance (blocks) it reaches.
+		# Default: 8.0
+		# Range: 0.5 ~ 32.0
+		range = 8.0
+
+	#--- Scares endermen ---
+	#Endermen keep away from it and forget their target. It hisses at those who come near.
+	#The cooldown is the time between two hisses.
+	[void_cat.scares_endermen]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 10.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 10.0
+		#Distance (blocks) it reaches.
+		# Default: 10.0
+		# Range: 0.5 ~ 32.0
+		range = 10.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[void_cat.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+#============================================================
+#  VOID WHALE
+#============================================================
+#Passive and gigantic. Floats between the islands of the End.
+[void_whale]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 5
+	# Range: 0 ~ 1000
+	spawn_weight = 5
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 3
+	# Range: 1 ~ 500
+	max_nearby = 3
+
+	#--- Song ---
+	#Sings from time to time; it can be heard from far away. Off: it stays silent.
+	[void_whale.song]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 60.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 60.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[void_whale.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+	#--- Void heart ---
+	#Its rare drop: in the inventory, it brings its owner back to the last safe ground when they fall into the void. Off: the heart does nothing.
+	[void_whale.heart]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 300.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 300.0
+
+#============================================================
+#  DRAGONLING
+#============================================================
+#Neutral, in the End highlands. Normal hit: 4.
+[dragonling]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 10
+	# Range: 0 ~ 1000
+	spawn_weight = 10
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 3
+	# Range: 1 ~ 500
+	max_nearby = 3
+
+	#--- Violet breath ---
+	#Two puffs of violet breath, close in front of it, on the ground or in the air. The damage is for each puff. Off: it only bites.
+	[dragonling.breath]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Chance (%) that an attack is a violet breath.
+		# Default: 40
+		# Range: 0 ~ 100
+		chance = 40
+		#Seconds before the same creature can use it again.
+		# Default: 6.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 6.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 60
+		# Range: 0 ~ 1000
+		damage = 60
+		#Distance (blocks) it reaches.
+		# Default: 2.5
+		# Range: 0.5 ~ 32.0
+		range = 2.5
+
+	#--- Defends its nest ---
+	#Growls at whoever comes near its nest. Taking an egg makes it attack. Tamed ones do not.
+	[dragonling.defend_nest]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 8.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 8.0
+		#Distance (blocks) it reaches.
+		# Default: 5.0
+		# Range: 0.5 ~ 32.0
+		range = 5.0
+
+	#--- Nest and eggs ---
+	#Builds a nest (needs mobGriefing), lays eggs and broods. An egg taken and placed by a player gives a tame dragonling. Off: no new nest, and the eggs do not hatch.
+	[dragonling.nest]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 60.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 60.0
+		#Average minutes between two eggs of the same creature.
+		# Default: 20.0
+		# Range: 0.1 ~ 10000.0
+		lay_minutes = 20.0
+		#Minutes before an egg hatches.
+		# Default: 15.0
+		# Range: 0.1 ~ 10000.0
+		hatch_minutes = 15.0
+
+	#--- Sleep ---
+	#Left in peace, it lies down and sleeps for half a minute from time to time.
+	#The cooldown is the least time between two naps.
+	[dragonling.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 120.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 120.0
+
+	#--- Riding ---
+	#A tame adult can wear a saddle: its owner rides it and flies with it.
+	#Its bite and its breath, used by its rider, grow with its size. Off: no saddle, and it cannot be ridden.
+	[dragonling.riding]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Its size with a saddle on (1 = the size it has without).
+		# Default: 1.7
+		# Range: 1.0 ~ 4.0
+		mount_size = 1.7
+		#Seconds of level flight with a full stamina bar. Sprinting and climbing cost more, going down costs nothing. Empty, it glides.
+		# Default: 45.0
+		# Range: 1.0 ~ 100000.0
+		fly_seconds = 45.0
+		#Seconds on the ground to fill an empty stamina bar.
+		# Default: 15.0
+		# Range: 0.1 ~ 10000.0
+		rest_seconds = 15.0
+		#Flying speed with a rider, in %.
+		# Default: 100.0
+		# Range: 20.0 ~ 300.0
+		fly_speed = 100.0
+
+	#--- Dragon horn ---
+	#The horn calls the dragonling its owner rode last, however far it is. Off: the horn does nothing.
+	[dragonling.horn]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 10.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 10.0
+		#true = it also comes from another dimension.
+		other_dimensions = true
+
+#============================================================
+#  ABYSS LURKER
+#============================================================
+#Hostile, hangs under the edges of the islands of the End (highlands, small islands). Normal hit: 6.
+[abyss_lurker]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 6
+	# Range: 0 ~ 1000
+	spawn_weight = 6
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 2
+	# Range: 1 ~ 500
+	max_nearby = 2
+
+	#--- Grab into the void ---
+	#Hidden under the edge of an island, it catches who walks above it, swings them over the void and throws them down. It does no damage.
+	#Hitting it makes it let go: it then drops its prey back on the island. Off: it only claws.
+	[abyss_lurker.void_grab]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 10.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 10.0
+		#It holds its prey over the void for that many seconds before it throws them: the time to hit it.
+		# Default: 2.5
+		# Range: 1.5 ~ 60.0
+		hold_seconds = 2.5
+
+	#--- Loses its grip ---
+	#Its block broken, or wounded hard with ground below, it falls and fights there, then leaps back up. Off: it never lets go of the island.
+	#The cooldown is the least time it then stays on the ground.
+	[abyss_lurker.fall_when_cut]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 5.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 5.0
+
+#============================================================
+#  ECHO SIREN
+#============================================================
+#Hostile, flies in the Deep Dark and its ancient cities. One comes about every minute near a player who is there (weight 10; 5 = every two minutes), if there is none already. Blind, it hears vibrations as the Warden does. Normal hit: 3 (only when its scream is off).
+[echo_siren]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 10
+	# Range: 0 ~ 1000
+	spawn_weight = 10
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 1
+	# Range: 1 ~ 500
+	max_nearby = 1
+	#It hears vibrations within this many blocks. Sneaking makes no noise, wool muffles it.
+	# Default: 16.0
+	# Range: 1.0 ~ 32.0
+	hearing_range = 16.0
+	#Seconds without hearing its prey before it gives up.
+	# Default: 20.0
+	# Range: 1.0 ~ 600.0
+	forget_seconds = 20.0
+
+	#--- Ultrasonic scream ---
+	#Stays close to who it heard and screams. Each scream counts as a sculk shrieker: the fourth warning brings the Warden. If a Warden is already near, it tells it where its prey is. No damage.
+	#A hit during the first second cuts the scream. Off: it only bites. The game counts one warning every 10 seconds at most.
+	[echo_siren.scream]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 12.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 12.0
+		#Anger given to a Warden already near, at each scream (a noise: 35, it attacks at 80).
+		# Default: 60.0
+		# Range: 0.0 ~ 150.0
+		warden_anger = 60.0
+
+#============================================================
+#  CITY SENTINEL
+#============================================================
+#Hostile, flies around the End cities: spawn_weight counts there, against the endermen. Normal hit: 5.
+[city_sentinel]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 3
+	# Range: 0 ~ 1000
+	spawn_weight = 3
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 2
+	# Range: 1 ~ 500
+	max_nearby = 2
+
+	#--- Beam ---
+	#It charges for a second and a half, then fires a straight beam. It stops aiming just before it fires: step aside. Off: it only fights up close.
+	[city_sentinel.beam]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 6.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 6.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 160
+		# Range: 0 ~ 1000
+		damage = 160
+		#Distance (blocks) it reaches.
+		# Default: 20.0
+		# Range: 0.5 ~ 32.0
+		range = 20.0
+
+	#--- Repelling wave ---
+	#Pushes away everybody around it when they come too close. Off: it never does.
+	[city_sentinel.pulse]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 8.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 8.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 40
+		# Range: 0 ~ 1000
+		damage = 40
+		#Radius (blocks) of the area it hits.
+		# Default: 2.5
+		# Range: 0.5 ~ 32.0
+		radius = 2.5
+		#Knockback strength (0 = none, 1 = strong).
+		# Default: 1.3
+		# Range: 0.0 ~ 5.0
+		knockback = 1.3
+
+#============================================================
+#  ELYTRA THIEF
+#============================================================
+#Hostile, in the End highlands, on the small islands and around the End cities. Normal hit: 3.
+[elytra_thief]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 5
+	# Range: 0 ~ 1000
+	spawn_weight = 5
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 2
+	# Range: 1 ~ 32
+	group_max = 2
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 2
+	# Range: 1 ~ 500
+	max_nearby = 2
+	#How often it spawns in or near its structure, against the other monsters there (the vanilla ones stay). 0 = never.
+	# Default: 2
+	# Range: 0 ~ 1000
+	structure_weight = 2
+
+	#--- Clings to gliders ---
+	#It chases who glides, clings to their back and closes the elytra. Any blow shakes it off. Off: it only pecks.
+	[elytra_thief.latch]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 10.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 10.0
+		#It lets go after that many seconds.
+		# Default: 8.0
+		# Range: 1.0 ~ 60.0
+		hold_seconds = 8.0
+
+		#--- Slow falling ---
+		[elytra_thief.latch.slow_falling]
+			#false = the attack does not give this effect.
+			enabled = true
+			#Duration in seconds.
+			# Default: 3.0
+			# Range: 0.0 ~ 600.0
+			duration = 3.0
+			#Amplifier: 0 = level I, 1 = level II...
+			# Default: 0
+			# Range: 0 ~ 9
+			amplifier = 0
+
+	#--- Pecks on the back ---
+	#Hung on a back, it pecks from time to time. Off: it only prevents gliding.
+	[elytra_thief.latch_damage]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 2.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 2.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 70
+		# Range: 0 ~ 1000
+		damage = 70
+
+#============================================================
+#  GATEWAY WARDEN
+#============================================================
+#Hostile, one before each end gateway: spawn_weight counts there, against the endermen. It never goes away. Normal hit: 10.
+[gateway_warden]
+	#false = it no longer spawns naturally, and those already in the world never use the attacks and actions below.
+	enabled = true
+	#How often it spawns against the other mobs of its biomes (vanilla sheep 12, zombie 95). 0 = never.
+	#Reopen the world after a change of these numbers.
+	# Default: 8
+	# Range: 0 ~ 1000
+	spawn_weight = 8
+	#Smallest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_min = 1
+	#Largest group.
+	# Default: 1
+	# Range: 1 ~ 32
+	group_max = 1
+	#No natural spawning where this many of them already live within 64 blocks.
+	# Default: 1
+	# Range: 1 ~ 500
+	max_nearby = 1
+
+	#--- Swaps places ---
+	#Raises its palm, then swaps places with its target. Only when both places are safe: never in a block, never over the void. No damage. Off: it walks to its target.
+	[gateway_warden.swap]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 12.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 12.0
+		#Distance (blocks) it reaches.
+		# Default: 14.0
+		# Range: 0.5 ~ 32.0
+		range = 14.0
+
+	#--- Teleport wave ---
+	#A low ring runs over the ground around it and teleports who it touches a few blocks away, always to a safe place. Jump over it. Off: it never does.
+	[gateway_warden.wave]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 9.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 9.0
+		#Damage, in % of the creature's normal hit (150 = +50 %).
+		# Default: 40
+		# Range: 0 ~ 1000
+		damage = 40
+
+	#--- Sleeps before its gateway ---
+	#With nobody around, it sleeps standing before its gateway. Who comes near without sneaking wakes it. Off: it always keeps watch.
+	#The cooldown is the time without a target before it sleeps again.
+	[gateway_warden.sleep]
+		#false = never used: the attack and its animation never happen.
+		enabled = true
+		#Seconds before the same creature can use it again.
+		# Default: 12.0
+		# Range: 0.0 ~ 600.0
+		cooldown = 12.0
+		#Distance (blocks) it reaches.
+		# Default: 8.0
+		# Range: 0.5 ~ 32.0
+		range = 8.0

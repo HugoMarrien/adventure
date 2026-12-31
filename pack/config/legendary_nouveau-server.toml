@@ -1,0 +1,423 @@
+[mana]
+	# Default: 40
+	# Range: 0 ~ 100000
+	cloud = 40
+	# Default: 50
+	# Range: 0 ~ 100000
+	electric_wave = 50
+	# Default: 25
+	# Range: 0 ~ 100000
+	ice_spike = 25
+	# Default: 80
+	# Range: 0 ~ 100000
+	tornado = 80
+	# Default: 40
+	# Range: 0 ~ 100000
+	ground_lightning = 40
+	# Default: 120
+	# Range: 0 ~ 100000
+	energy_beam = 120
+	# Default: 35
+	# Range: 0 ~ 100000
+	fire_column = 35
+	# Default: 60
+	# Range: 0 ~ 100000
+	fire_breath = 60
+	# Default: 25
+	# Range: 0 ~ 100000
+	poison_wave = 25
+	# Default: 55
+	# Range: 0 ~ 100000
+	poison_field = 55
+	# Default: 40
+	# Range: 0 ~ 100000
+	shulker_bullet = 40
+	# Default: 50
+	# Range: 0 ~ 100000
+	gravity_bullet = 50
+	# Default: 30
+	# Range: 0 ~ 100000
+	bone_wave = 30
+	# Default: 40
+	# Range: 0 ~ 100000
+	wither_wave = 40
+	# Default: 60
+	# Range: 0 ~ 100000
+	soul_blade = 60
+	# Default: 60
+	# Range: 0 ~ 100000
+	falling_soul_blade = 60
+	# Default: 50
+	# Range: 0 ~ 100000
+	soul_pillar = 50
+	# Default: 65
+	# Range: 0 ~ 100000
+	phantom_dagger = 65
+	# Default: 180
+	# Range: 0 ~ 100000
+	soul_trident = 180
+	# Default: 80
+	# Range: 0 ~ 100000
+	soul_shield = 80
+	# Default: 65
+	# Range: 0 ~ 100000
+	soul_strike = 65
+	# Default: 180
+	# Range: 0 ~ 100000
+	annihilation_bomb = 180
+	# Default: 180
+	# Range: 0 ~ 100000
+	annihilation_beam = 180
+	# Default: 140
+	# Range: 0 ~ 100000
+	annihilation_portal = 140
+	# Default: 60
+	# Range: 0 ~ 100000
+	plasma_orb = 60
+	# Default: 65
+	# Range: 0 ~ 100000
+	annihilation_geyser = 65
+	# Default: 35
+	# Range: 0 ~ 100000
+	annihilation_flame_strike = 35
+	# Default: 45
+	# Range: 0 ~ 100000
+	annihilation_ground_blast = 45
+	# Default: 80
+	# Range: 0 ~ 100000
+	soul_javelin = 80
+	# Default: 110
+	# Range: 0 ~ 100000
+	chorus_bomb = 110
+	# Default: 10
+	# Range: 0 ~ 100000
+	per_amplify = 10
+
+[native_payloads]
+	#Controlled Boss cloud base, with native distance falloff; independent of caster class.
+	# Default: 8
+	# Range: 0 ~ 100000
+	cloud_damage = 8
+	#Initial cloud speed; native gravity remains active.
+	# Default: 1.2
+	# Range: 0.01 ~ 10.0
+	cloud_speed = 1.2
+	#Native Cloud Golem electric wave base damage.
+	# Default: 7.0
+	# Range: 0.0 ~ 100000.0
+	wave_damage = 7.0
+	#Native electric wave lifetime before duration augments.
+	# Default: 45
+	# Range: 2 ~ 1200
+	wave_lifetime_ticks = 45
+	#Frostbitten Golem ice-spike base, used for every caster identity.
+	# Default: 5.0
+	# Range: 0.0 ~ 100000.0
+	ice_damage = 5.0
+	# Default: 10
+	# Range: 0 ~ 1200
+	ice_warmup_ticks = 10
+	# Default: 7.0
+	# Range: 0.0 ~ 100000.0
+	tornado_damage = 7.0
+	# Default: 120
+	# Range: 10 ~ 1200
+	tornado_lifetime_ticks = 120
+	# Default: 7.0
+	# Range: 0.0 ~ 100000.0
+	ground_lightning_damage = 7.0
+	# Default: 5.0
+	# Range: 0.0 ~ 100000.0
+	energy_beam_damage = 5.0
+	#Boss base for all caster identities.
+	# Default: 10.0
+	# Range: 0.0 ~ 100000.0
+	fire_column_damage = 10.0
+	# Default: 60
+	# Range: 2 ~ 1200
+	fire_column_lifetime_ticks = 60
+	# Default: 11.0
+	# Range: 0.0 ~ 100000.0
+	fire_breath_damage = 11.0
+	# Default: 50
+	# Range: 2 ~ 1200
+	fire_breath_lifetime_ticks = 50
+	# Default: 7.0
+	# Range: 0.0 ~ 100000.0
+	poison_wave_damage = 7.0
+	# Default: 6
+	# Range: 2 ~ 1200
+	poison_wave_lifetime_ticks = 6
+	# Default: 4.0
+	# Range: 0.0 ~ 100000.0
+	poison_field_damage = 4.0
+	# Default: 60
+	# Range: 2 ~ 1200
+	poison_field_lifetime_ticks = 60
+	#Native size-1.5 ordinary Shulker Mimic shot, before Ars augments.
+	# Default: 7.5
+	# Range: 0.0 ~ 100000.0
+	shulker_bullet_damage = 7.5
+	#Native size-0.75 gravity shot, before Ars augments.
+	# Default: 5.25
+	# Range: 0.0 ~ 100000.0
+	gravity_bullet_damage = 5.25
+	#Skeletosaurus / Withered Abomination ground payload base.
+	# Default: 17.0
+	# Range: 0.0 ~ 100000.0
+	bone_wave_damage = 17.0
+	#Withering glyph adds the Boss attack's Wither II. Does not modify native monster waves.
+	# Default: 40
+	# Range: 1 ~ 1200
+	wither_wave_effect_ticks = 40
+	#Paladin blade base; native 3% maximum-health damage and five-point healing are retained.
+	# Default: 12.0
+	# Range: 0.0 ~ 100000.0
+	soul_blade_damage = 12.0
+	#Paladin pillar flat damage; retains native lift, Soul Fracture and four-point healing.
+	# Default: 8.0
+	# Range: 0.0 ~ 100000.0
+	soul_pillar_damage = 8.0
+	#Paladin dagger base before its native 1% maximum-health component. Same for players and mobs.
+	# Default: 6.0
+	# Range: 0.0 ~ 100000.0
+	phantom_dagger_damage = 6.0
+	#Ordinary dagger ticks before returning to its logical caster. Ars-driven forms retain their own movement.
+	# Default: 20
+	# Range: 1 ~ 1200
+	phantom_dagger_return_ticks = 20
+	#Native Paladin trident direct base, before its capped 3% health component.
+	# Default: 8.0
+	# Range: 0.0 ~ 100000.0
+	soul_trident_damage = 8.0
+	#Native spiral pillar child damage. Children share the paid cast and original context.
+	# Default: 8.0
+	# Range: 0.0 ~ 100000.0
+	soul_trident_pillar_damage = 8.0
+	#Native offensive soul shield base, before its capped 3% component.
+	# Default: 10.0
+	# Range: 0.0 ~ 100000.0
+	soul_shield_damage = 10.0
+	#Native Paladin travelling soul strike base, before its capped 3% component.
+	# Default: 12.0
+	# Range: 0.0 ~ 100000.0
+	soul_strike_damage = 12.0
+	# Default: 20
+	# Range: 2 ~ 1200
+	soul_strike_lifetime_ticks = 20
+	#Resurrected Knight javelin base; retains capped 3% health damage, eight-point healing and Soul Fracture.
+	# Default: 8.0
+	# Range: 0.0 ~ 100000.0
+	soul_javelin_damage = 8.0
+	#Chorus Cannon direct hit base. The native explosion runs first and normal invulnerability frames remain.
+	# Default: 8.0
+	# Range: 0.0 ~ 100000.0
+	chorus_bomb_direct_damage = 8.0
+	#Native player-cannon explosion power for all managed caster identities. Does not destroy blocks. Damage retains native distance/exposure falloff.
+	# Default: 3.0
+	# Range: 0.1 ~ 16.0
+	chorus_bomb_explosion_power = 3.0
+	#Includes the native 20-tick windup.
+	# Default: 75
+	# Range: 21 ~ 1200
+	energy_beam_lifetime_ticks = 75
+
+[sustain]
+	#Mana for each further started second. The initial trigger pays for the first second.
+	# Default: 30
+	# Range: 0 ~ 100000
+	fire_breath_mana_per_second = 30
+	#Additional Mana per second, starting at the end of windup.
+	# Default: 40
+	# Range: 0 ~ 100000
+	energy_beam_mana_per_second = 40
+
+[cooldowns]
+	enabled = true
+	creative_cooldown = false
+
+	[cooldowns.ticks]
+		# Default: 0
+		# Range: 0 ~ 72000
+		cloud = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		electric_wave = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		ice_spike = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		tornado = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		ground_lightning = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		energy_beam = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		fire_column = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		fire_breath = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		poison_wave = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		poison_field = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		shulker_bullet = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		gravity_bullet = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		bone_wave = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		wither_wave = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		soul_blade = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		falling_soul_blade = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		soul_pillar = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		phantom_dagger = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		soul_trident = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		soul_shield = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		soul_strike = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		annihilation_bomb = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		annihilation_beam = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		annihilation_portal = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		plasma_orb = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		annihilation_geyser = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		annihilation_flame_strike = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		annihilation_ground_blast = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		soul_javelin = 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		chorus_bomb = 0
+
+[damage]
+	#Cap maximum-health damage for managed glyph payloads, including soul blades, phantom daggers and energy beams. Applied before augments and Ars scaling. False restores their uncapped native health component; original mod entities are unchanged.
+	cap_health_damage = true
+	#Maximum health-damage component as a multiple of the same hit's fixed base. 1 = at most the fixed base; 0 removes the health component. Ignored when cap_health_damage is false.
+	# Default: 1.0
+	# Range: 0.0 ~ 1000000.0
+	health_damage_cap_multiplier = 1.0
+
+[annihilation]
+	#Boss bomb direct base; native health component is 3%.
+	# Default: 10.0
+	# Range: 0.0 ~ 100000.0
+	bomb_damage = 10.0
+	#Boss bomb child base before 3% health damage. Twenty-four native child bombs per mother impact.
+	# Default: 8.0
+	# Range: 0.0 ~ 100000.0
+	small_bomb_damage = 8.0
+	# Default: 0.7
+	# Range: 0.01 ~ 10.0
+	bomb_speed = 0.7
+	#Obliterator ordinary single-beam base, independent of player/item multipliers.
+	# Default: 8.5
+	# Range: 0.0 ~ 100000.0
+	beam_damage = 8.5
+	# Default: 5.0
+	# Range: 0.0 ~ 1000.0
+	beam_health_percent = 5.0
+	#Native single shot lasts ten ticks. Duration augments apply; includes the one-tick native delay.
+	# Default: 10
+	# Range: 2 ~ 1200
+	beam_lifetime_ticks = 10
+	#Additional Mana for each started second after the first; initial trigger includes the first second and native ground children.
+	# Default: 60
+	# Range: 0 ~ 100000
+	beam_mana_per_second = 60
+	# Default: 8.0
+	# Range: 0.0 ~ 100000.0
+	beam_ground_explosion_damage = 8.0
+	# Default: 6.0
+	# Range: 0.0 ~ 100000.0
+	beam_ground_small_bomb_damage = 6.0
+	#Boss central large portal base.
+	# Default: 20.0
+	# Range: 0.0 ~ 100000.0
+	portal_damage = 20.0
+	# Default: 5.0
+	# Range: 0.0 ~ 1000.0
+	portal_health_percent = 5.0
+	#Active life after the native twelve-tick warmup and sixteen-tick activation delay.
+	# Default: 50
+	# Range: 2 ~ 1200
+	portal_lifetime_ticks = 50
+	#6 = Boss central large portal. 4 also runs its native radial ground strikes; other values use native shape rules.
+	# Default: 6.0
+	# Range: 0.5 ~ 8.0
+	portal_scale = 6.0
+	#Health percentage for native ground-strike children, when generated by the selected portal variant.
+	# Default: 3.0
+	# Range: 0.0 ~ 1000.0
+	portal_ground_health_percent = 3.0
+	#Actual Boss construction hardcodes six; the helper damage argument is unused.
+	# Default: 6.0
+	# Range: 0.0 ~ 100000.0
+	plasma_orb_damage = 6.0
+	# Default: 20
+	# Range: 2 ~ 1200
+	plasma_orb_lifetime_ticks = 20
+	#Positive bends left, negative right; ordinary native horizontal flight only.
+	# Default: 4.5
+	# Range: -45.0 ~ 45.0
+	plasma_orb_turn_degrees = 4.5
+	#Native geyser is an unused Boss-helper payload. Seven matches the existing ground-strike baseline.
+	# Default: 7.0
+	# Range: 0.0 ~ 100000.0
+	geyser_damage = 7.0
+	# Default: 20
+	# Range: 2 ~ 1200
+	geyser_lifetime_ticks = 20
+	# Default: 4.5
+	# Range: -45.0 ~ 45.0
+	geyser_turn_degrees = 4.5
+	#Boss ordinary stomp base5 enters its real flame-strike constructor as 5+2.
+	# Default: 7.0
+	# Range: 0.0 ~ 100000.0
+	flame_strike_damage = 7.0
+	#Same native ground strike used by the portal's radial wave.
+	# Default: 7.0
+	# Range: 0.0 ~ 100000.0
+	ground_blast_damage = 7.0
+	#Warmup before the original short damage window; duration augments only change debuff duration.
+	# Default: 2
+	# Range: 0 ~ 1200
+	ground_attack_warmup_ticks = 2

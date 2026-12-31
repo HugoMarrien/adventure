@@ -1,0 +1,24 @@
+#Protection of beaten colonies (Colonies at War / Colonist Thieves)
+[war_protection]
+	#A vassal colony, or one that lost a war (overrun, or paid tribute for peace), cannot be
+	#attacked or robbed by any player colony, and cannot attack or rob one itself, while protected.
+	#Covers war declarations, marches (even already under way), sieges, thieves and convoys.
+	enabled = true
+	#Minecraft days a colony stays protected after losing a war (overrun or tribute peace).
+	#A vassal is protected for its whole vassalage (vassalDays in colonies_at_war-server.toml).
+	# Default: 7
+	# Range: 0 ~ 60
+	defeatDays = 7
+	#A peace bought with gold (tribute/pay terms) only protects the payer if it is at least
+	#this many gold ingots AND the payer lost a battle to the payee within lostBattleDays.
+	# Default: 16
+	# Range: 0 ~ 4096
+	minTributeGold = 16
+	#How long (Minecraft days) a lost battle counts towards a protected tribute peace.
+	# Default: 14
+	# Range: 1 ~ 60
+	lostBattleDays = 14
+	#A colony with none of its members online cannot be marched on (Colonies at War) or robbed
+	#(Colonist Thieves, convoys included). A warband that set out while a member was online still arrives.
+	#War can still be declared.
+	offlineProtection = true

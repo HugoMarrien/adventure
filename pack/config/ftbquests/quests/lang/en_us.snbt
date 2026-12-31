@@ -264,7 +264,7 @@
 	"quest.14936B7357B4E217.title": "Every tenth night"
 	"quest.14936B7357B4E217.quest_subtitle": "Tonight, they are coming together"
 	"quest.14936B7357B4E217.quest_desc": [
-		"Every &6ten days a horde of zombies&r comes looking for each player, at night, in waves. You cannot sleep through it."
+		"Every &6ten days a horde of monsters&r comes looking for each player, at night, in waves. You cannot sleep through it."
 		"Be at home, behind walls, with lights outside and food in your pockets. Fighting next to a friend helps a lot. The days are counted for each player."
 	]
 	"task.17FBC4C4F8C90B1B.title": "Sweet Dreams"
@@ -10103,6 +10103,7 @@
 	"quest.1F75085474FC70D5.quest_desc": [
 		"Use a &6Gate Pearl&r on the ground in an open, flat place. Monsters come in waves; kill each wave before the timer ends. Do not let them run far away, and do not leave: the gate collapses."
 		"Start with the Emerald Grove: flowers around an Eye of Ender."
+		"Ten more pearls call monsters from all over the pack, among them goblins, wolves, fallen samurai, pirates and the things below the Deep Dark. Look up the &6Gate Pearl&r in the item list to see their recipes. The Goblin Camp and the Spider Nest are the easiest."
 	]
 	"task.39CF693591BEBC9B.title": "Leave the Frontier"
 	"quest.3C178ACBEAA7E36F.title": "Gateway of the First Frontier"
@@ -11003,9 +11004,9 @@
 	]
 	"task.1E39A556302D20CC.title": "I survived a horde night"
 	"quest.18529CCAA156106D.title": "The Tenth Night"
-	"quest.18529CCAA156106D.quest_subtitle": "Every ten days the dead come to visit"
+	"quest.18529CCAA156106D.quest_subtitle": "Every ten days somebody comes to visit"
 	"quest.18529CCAA156106D.quest_desc": [
-		"Every &610 days&r, at midnight, a horde walks straight towards the players. The moon and the sky turn red. It lasts about five minutes, with a wave every 30 seconds, and each event is a little bigger than the last one."
+		"Every &610 days&r, at midnight, a horde walks straight towards the players. The moon and the sky turn red. It lasts about five minutes, with a wave every 30 seconds, and each event is a little bigger than the last one. You never know who comes: the dead, skeletons, goblins, a wolf pack, insects, raiders or worse. The message at the start gives you a hint. Deserts, snow and the sea have hordes of their own."
 		"Be at home that night, with walls, light and food. You &6cannot sleep&r through it."
 	]
 	"task.18A0EE4183235671.title": "Defeat: Zombie x50"
@@ -12613,7 +12614,7 @@
 	"quest.39F83956F1040B2B.title": "The Tenth Night"
 	"quest.39F83956F1040B2B.quest_subtitle": "A horde comes every ten days"
 	"quest.39F83956F1040B2B.quest_desc": [
-		"Around midnight of every &6tenth day&r a horde of zombies hunts each player. It appears outside of a colony, not in the middle of the houses."
+		"Around midnight of every &6tenth day&r a horde of monsters hunts each player. It appears outside of a colony, not in the middle of the houses."
 		"Stay near your guard towers that night and sleep the night before. For the horde itself, a wall and a high place help most."
 	]
 	"quest.36AD01DB0680FE63.title": "The Wall Planner"

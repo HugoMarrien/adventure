@@ -1,0 +1,1 @@
+{ "values": ["sophisticatedstorage:controller", "sophisticatedstorage:storage_io", "sophisticatedstorage:storage_input", "sophisticatedstorage:storage_output", { "id": "ars_nouveau:repository_controller", "required": false }] }

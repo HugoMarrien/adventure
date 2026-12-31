@@ -1,0 +1,24 @@
+{
+ "type": "gateways:gate_recipe",
+ "group": "gateways",
+ "pattern": [
+  "SKS",
+  "KEK",
+  "SKS"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:prismarine_shard"
+  },
+  "K": {
+   "item": "minecraft:kelp"
+  },
+  "E": {
+   "item": "minecraft:ender_eye"
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "pack:black_fleet"
+}
