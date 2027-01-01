@@ -5237,11 +5237,11 @@ hash = "98857c7fbd1fedfd85a0f3d04e6f6b706d55c8b0c1f51ed085de0a7fae066016"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "03a1169e4fa1804dc5a82d473a9fdb669bda7b4c64adffc1f47e0f599c1f0549"
+hash = "de2d5b895ee496e3f6271f4797359e8658aab0fe19abafdf58826c396dc59863"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "22c9e9c4133899e05f7c93cbfeead0763f2666a0d559707e48a2599efd590c25"
+hash = "ff81f62e73c99d6dcca4b031bcff13f84c0241e51771af9b1d17e582135721cd"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/choice_compost.snbt"
@@ -6966,6 +6966,66 @@ hash = "4ed8b71e569d3ff0e84ade087b4e68b5294b7505ee778fa9e6e0442255d21304"
 [[files]]
 file = "kubejs/data/ancientstructures/tags/worldgen/biome/precolumbian.json"
 hash = "dbe84fb6e1b76011918dba34397956c920dea5a5fc60f90dcb0b837b3cbaf87a"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/ascent/armor.json"
+hash = "d0a632b46ad745876c8380ee4bb871f9f66f789935dd207760159e14197f6c16"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/ascent/armor_pierce.json"
+hash = "2139474d3101d8590cd214c87a37911d66aee4d5ac10a1cfa697d88191cc5254"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/frontier/armor.json"
+hash = "42a2a354c56dc1f2485961b9592eebea38a769ea610d82daf8a508f369591684"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/pinnacle/armor.json"
+hash = "a6ab7b4dd5f6bc080fbbae535cc0e0901b33d97957bf7a12d10a2c17bf356e66"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/pinnacle/armor_pierce.json"
+hash = "bdebe3e4bc5d6aa8e4acf2d27a869ed6af80dbaea7c294782683fddd7246ebdd"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/pinnacle/armor_toughness.json"
+hash = "dde141ac2b37af7103e7ec4203dd42e1f86ba3fb19cd2f2b3c04ba05181dafec"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/pinnacle/magic_reduction.json"
+hash = "b2a75dad26cd135585ca6b169493af5a2ab3f412f125d6eb7948954ebc720c56"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/pinnacle/physical_reduction.json"
+hash = "fdbf3e1c8219836217ea4f747b14f27ebf40b022e675fcd8ff7278b4f0a1827a"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/pinnacle/prot_pierce.json"
+hash = "4a9a84b43e7d5ec7c9b116fb2329dbdf2054edd755515039633770f0b792bb02"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/summit/armor.json"
+hash = "d0edaaa9e45969eb9ed3d07cdd1b8f44fd12225719cc05d59291783a6cb4be3d"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/summit/armor_pierce.json"
+hash = "74977e454aaf70666901ea482b443355c58eade7dfec92024e0d902725367031"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/summit/armor_toughness.json"
+hash = "b421329078d57066c328431dfb233cd2574a952e7b7fdd762c1f55b789719322"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/summit/magic_reduction.json"
+hash = "c9a9e167f5397d63b99a0ca81a7edce5179fc4a964e2b9237afb64bfce3c3c99"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/summit/physical_reduction.json"
+hash = "a12fc04df8d69d23244010fce083edcc4db9c1d90c391ce89cbd36a09776da4f"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/summit/prot_pierce.json"
+hash = "42021083781cbf82549433d0bd57ae8948ebd678aa12a12687ebaf7e01ed8a9b"
 
 [[files]]
 file = "kubejs/data/apotheosis/worldgen/structure/tower_main.json"
@@ -8880,6 +8940,14 @@ file = "kubejs/data/pack/tags/worldgen/biome/quiet.json"
 hash = "dcce3901ef7fbae8862cad0ecf4e80fddf6abc5dc352d1108f2620222ccacb3b"
 
 [[files]]
+file = "kubejs/data/pack_archwood/neoforge/biome_modifier/scattered_archwoods.json"
+hash = "fdbcf25e1c1944e8bd09e9930602e90ea1a8fcd53b88b02925db8d616cb8a120"
+
+[[files]]
+file = "kubejs/data/pack_archwood/worldgen/placed_feature/scattered_archwoods.json"
+hash = "c9307a2159f51f1a84901a720c8588bf1d330846c49396506b75c29b7be10297"
+
+[[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/aether_cold.json"
 hash = "54b0fb3a4b401ac427713463c3577cf86c813c8a8a635111a39721340f98ff65"
 
@@ -9178,6 +9246,10 @@ hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 [[files]]
 file = "kubejs/server_scripts/pack_choices.js"
 hash = "9eea4c69e3758e8d3f15e280ba9c269d89fd50370da9b662f2fec95cb38c4c75"
+
+[[files]]
+file = "kubejs/server_scripts/press_sheets.js"
+hash = "32675b7597054db2e038f31cd948c982273afed2df84d108ff92d7ad91992bc2"
 
 [[files]]
 file = "kubejs/server_scripts/starting_items.js"
@@ -11759,11 +11831,11 @@ hash = "181ff359dd36d6c36f784cc49430d73bbef9accc7d4e6d574ea491d574d13c23"
 
 [[files]]
 file = "mods/pack_epicfight-1.0.0.jar"
-hash = "e229900dd4ff135969588a54e4508f9dae2639cc505e5af22b81e7068ff63fef"
+hash = "b6e08f83d88ebeea0d0467a66465766e09a69328f011844733432d21bcc5a652"
 
 [[files]]
 file = "mods/pack_french-1.0.0.jar"
-hash = "f1ef5e4239ecc6ec908059b23ab0503d32e175b6ade1b60f6bbc5853f3625024"
+hash = "814695ddf97b5fa79ed26ab454b8abcd1d87e177d49bf6e567bad7f684099a30"
 
 [[files]]
 file = "mods/pack_pets-1.0.0.jar"

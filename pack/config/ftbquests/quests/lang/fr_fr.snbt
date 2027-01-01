@@ -1105,6 +1105,7 @@
 	"quest.3B24A058F420F241.quest_subtitle": "Sur la roue des touches, &6V&r"
 	"quest.3B24A058F420F241.quest_desc": [
 		"Ouvrez la roue des touches avec &6V&r et choisissez &6Compétences&r sur sa page Personnage. C'est là que vous débloquez de nouvelles compétences de combat. Vous transformez votre expérience en &6points de capacité&r et les dépensez pour une compétence. Les points suivants coûtent plus d'expérience que les premiers."
+		"Chaque page est un tableau. Une colonne est une famille de compétences, une ligne est un &6rang&r, et toutes les compétences d'un rang ont le même prix : 1, 2, 3, 5 ou 8 points. Le rang IV s'ouvre après un passage dans le Nether, le rang V après l'End."
 		"Déverrouiller ne suffit pas : cliquez ensuite sur &6Équiper&r, sinon la compétence ne fera rien."
 		"Vos compétences vous accompagnent même après votre mort."
 	]
@@ -1115,11 +1116,11 @@
 		"Les monstres hostiles en laissent parfois tomber lorsqu'on les tue. On en trouve également fréquemment dans les coffres des temples de la jungle, les bibliothèques des forteresses et les trésors enfouis."
 	]
 	"task.3BF7D81637786741.title": "J'ai déverrouillé et équipé Garde"
-	"quest.33E6D8D458B6033B.title": "Battleborn : Garde"
+	"quest.33E6D8D458B6033B.title": "Votre première garde"
 	"quest.33E6D8D458B6033B.quest_subtitle": "Un point bien dépensé"
 	"quest.33E6D8D458B6033B.quest_desc": [
-		"Dans l'arbre de compétences &6Battleborn&r, débloquez &6Garde&r pour un point et équipez-la. Maintenez ensuite le bouton droit de la souris enfoncé, épée en main, pour bloquer sans bouclier."
-		"Maître d'armes (attaques plus rapides à l'épée), Berserker (plus fort lorsqu'il est blessé) et Démon de l'adrénaline ne coûtent également qu'un seul point."
+		"Sur la page &6Garde et contre&r, débloquez &6Garde&r pour un point et équipez-la. Maintenez ensuite le clic droit avec une épée en main pour bloquer sans bouclier."
+		"Maître des épées (attaques plus rapides) et Berserker (plus fort quand vous êtes blessé) sur la page Puissance, ainsi que Pilleur d'endurance sur la page Survie et énergie, ne coûtent aussi qu'un point."
 	]
 	"task.13461DE2682B8C88.title": "J'ai ouvert l'éditeur de compétences"
 	"quest.1485BC077C8D07EB.title": "L'éditeur de compétences"
@@ -1139,7 +1140,7 @@
 	"quest.18BF0BD0B016A992.title": "La parade parfaite"
 	"quest.18BF0BD0B016A992.quest_subtitle": "Bloquer au dernier moment"
 	"quest.18BF0BD0B016A992.quest_desc": [
-		"&6Parade&r remplace Garde. Elle coûte 3 points et nécessite d'abord Garde et Maître d'armes."
+		"&6Parer&r remplace Garde. Cette compétence coûte 2 points et demande d'abord Garde."
 		"Mettez-vous en garde juste avant que le coup ne touche. Un coup paré ne coûte pas d'endurance et repousse l'attaquant ; même les flèches peuvent être parées. Trop tôt, c'est un blocage normal."
 		"Entraînez-vous sur un squelette avec un mur derrière vous."
 	]
@@ -1147,7 +1148,7 @@
 	"quest.17CA62CD66C33845.title": "Trois compétences passives"
 	"quest.17CA62CD66C33845.quest_subtitle": "Elles agissent en permanence"
 	"quest.17CA62CD66C33845.quest_desc": [
-		"Vous pouvez porter trois passifs. Bons choix pour les débutants : &6Technicien&r rend de l'endurance lorsque vous esquivez à temps, &6Accro à l'adrénaline&r la rend après une élimination, &6Endurance&r empêche les coups d'interrompre votre attaque."
+		"Vous pouvez porter trois passifs. De bons choix pour débuter : &6Technicien&r rend de l'endurance quand vous esquivez au bon moment, &6Pilleur d'endurance&r en rend après chaque ennemi tué, &6Endurance&r empêche les coups d'interrompre votre attaque."
 		"Prenez &6Berserker&r pour les combats risqués et rapides et &6Évasion d'urgence&r pour esquiver même lorsque vous n'avez plus d'endurance."
 		"Lisez chaque infobulle et choisissez ce qui convient à votre arme."
 	]
@@ -1155,36 +1156,36 @@
 	"quest.185D645E128981EF.title": "Sauter sur rien"
 	"quest.185D645E128981EF.quest_subtitle": "Sautez sur du vide"
 	"quest.185D645E128981EF.quest_desc": [
-		"&6Phantom Ascent&r coûte 5 points. C'est une compétence de déplacement : appuyez à nouveau sur &6Espace&r en l'air pour un autre saut."
+		"&6Ascension fantôme&r coûte 2 points. C'est une compétence de mouvement : appuyez de nouveau sur &6Espace&r en l'air pour sauter une seconde fois."
 		"Elle vous sauve des trous, permet d'atteindre des rebords et prépare des attaques aériennes."
 	]
 	"task.136F2262A9F4A22D.title": "J'ai déverrouillé Révélation"
 	"quest.37B1C5EF5050619C.title": "Lire dans leurs pensées"
-	"quest.37B1C5EF5050619C.quest_subtitle": "Le sommet de l'arbre Battleborn"
+	"quest.37B1C5EF5050619C.quest_subtitle": "Vaut le voyage dans le Nether"
 	"quest.37B1C5EF5050619C.quest_desc": [
-		"&6Révélation&r coûte 6 points et nécessite les compétences Technicien et Parade. Les blocages, parades et esquives s'accumulent, et lorsque vous en avez suffisamment, vous pouvez riposter par une attaque qui étourdit la cible."
-		"&6Meteor Slam&r, un plongeon écrasant depuis une grande hauteur, ne se débloque qu'après la défaite du dragon de l'Ender."
+		"&6Révélation&r est une compétence de rang IV : 5 points, au bout de la colonne Riposte de la page Garde et contre. Les blocages, parades et esquives s'additionnent, et quand vous en avez assez, vous pouvez répondre par une attaque qui étourdit la cible."
+		"&6Frappe météore&r, un plongeon dévastateur depuis une grande hauteur, est aussi une compétence de rang IV. Elle se trouve sous Bond démolisseur, sur la page Esquive et mobilité."
 	]
 	"task.37CA1CC2C72F4333.title": "Entrez dans : Le Néant"
-	"quest.3A7013B5EA462AF7.title": "Puissance infernale"
-	"quest.3A7013B5EA462AF7.quest_subtitle": "Un arbre enfermé derrière un portail"
+	"quest.3A7013B5EA462AF7.title": "Rang quatre"
+	"quest.3A7013B5EA462AF7.quest_subtitle": "Des compétences derrière un portail"
 	"quest.3A7013B5EA462AF7.quest_desc": [
-		"Entrez une fois dans le Nether et un deuxième arbre s'ouvre. &6Pillage d'endurance&r coûte 1 point, &6Moisson mortelle&r et &6Force interdite&r 2, &6Peau adaptative&r 3."
-		"Pillage d'endurance vous redonne de l'endurance à chaque ennemi tué. Moisson mortelle recharge votre attaque spéciale lorsque celle-ci tue un ennemi. Peau adaptative vous rend plus résistant au type de dégâts que vous venez de subir."
+		"Entrez une fois dans le Nether et le &6rang IV&r s'ouvre sur toutes les pages. Ses compétences coûtent 5 points chacune et se trouvent au bout d'une colonne : il faut donc d'abord celles du dessus. Le &6rang V&r, à 8 points, s'ouvre de la même façon après un passage dans l'End."
+		"Économisez pour celle qui convient à votre façon de combattre : &6Parade vengeresse&r pour ceux qui parent, &6Pas de l'ombre&r pour ceux qui s'écartent, &6Volonté inflexible&r pour ceux qui veulent rester debout."
 	]
-	"task.3225DAC84384A64E.title": "J'ai examiné l'arbre de récompenses Esquive/Parade."
+	"task.3225DAC84384A64E.title": "J'ai regardé la page Esquive et parade parfaites"
 	"quest.35C5B78CF150FC91.title": "Récompenses pour un bon timing"
 	"quest.35C5B78CF150FC91.quest_subtitle": "Un cadeau à chaque esquive parfaite"
 	"quest.35C5B78CF150FC91.quest_desc": [
-		"Dans l'écran de l'arbre de compétences, il y a un arbre nommé &6Récompense d'esquive/parade&r. Ses compétences vous donnent quelque chose après une esquive ou une parade parfaite : santé, protection, force, vitesse ou endurance."
-		"Les premiers niveaux coûtent 1 point, les meilleurs 4. Commencez par l'endurance ou la guérison : chaque roulade bien placée est alors rentable."
+		"L'écran des compétences a une page nommée &6Esquive et parade parfaites&r. Ses compétences vous donnent quelque chose après une esquive ou une parade parfaite : de la vie, de la protection, de la force, de la vitesse ou de l'endurance."
+		"Le premier niveau coûte 2 points, le second 3. Commencez par l'endurance ou le soin : chaque roulade faite au bon moment est alors rentable."
 	]
-	"task.3DD624880CA52E88.title": "J'ai regardé l'arbre de l'Éveil"
-	"quest.1E571DC9D1D12D13.title": "Compétences éveillées"
-	"quest.1E571DC9D1D12D13.quest_subtitle": "Plus fortes et plus chères"
+	"task.3DD624880CA52E88.title": "J'ai regardé les pages des armes"
+	"quest.1E571DC9D1D12D13.title": "Des compétences pour votre arme"
+	"quest.1E571DC9D1D12D13.quest_subtitle": "Chaque arme en a deux"
 	"quest.1E571DC9D1D12D13.quest_desc": [
-		"L'arbre &6Éveil&r propose de puissants passifs pour 3 à 5 points. &6Revitalisation&r et &6Endurance rythmique&r vous aident à tenir plus longtemps, &6Frappe concentrée&r et &6Frappe vulnérable&r infligent plus de dégâts, &6Volonté inébranlable&r vous permet de rester debout."
-		"Gardez vos points pour ces compétences une fois que vous aurez acquis Garde, Parade et trois passifs."
+		"Cinq pages sont consacrées aux armes : &6Épées, katanas et dagues&r, &6Espadons, haches et marteaux&r, &6Lances et cavalerie&r, &6Poings et outils&r et &6Arcs, armes à feu et magie&r. Chaque type d'arme a un passif à 2 points et un second à 3."
+		"Les styles de combat s'y trouvent aussi, à côté des armes auxquelles ils servent. Choisissez l'arme que vous préférez et apprenez d'abord ses deux passifs."
 	]
 	"task.34220BD6D0F91ED0.title": "J'ai essayé deux types d'armes différents."
 	"quest.177001C766CD545E.title": "Chaque arme est un style"
@@ -1278,7 +1279,7 @@
 	"quest.1A4C4D1C0FE3CB73.quest_subtitle": "Cinq leçons"
 	"quest.1A4C4D1C0FE3CB73.quest_desc": [
 		"40 points de vie et une allonge supérieure à la vôtre. Attendez son attaque, esquivez-la en roulant, ripostez par deux coups et reculez."
-		"Vingt d'entre eux vous enseignent une compétence de l'arbre &6Prodige&r. Consultez la quête relative aux exploits."
+		"En affronter vingt est un bon entraînement avant de rencontrer pire."
 	]
 	"task.1BD890C378459FC0.title": "Battez : Lycanth"
 	"quest.31A098A3A6AAA985.title": "Griffes dans le noir"
@@ -1295,12 +1296,12 @@
 		""
 		"[\"\", {\"text\": \"> Voir la recette : Gantelet griffu\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:wom:jabberwocky\"}}]"
 	]
-	"task.1DA1F9C8788B8D5E.title": "J'ai lu les arbres Prodige et Acrobate"
-	"quest.3CCFCE403C4073CF.title": "Les exploits d'un prodige"
-	"quest.3CCFCE403C4073CF.quest_subtitle": "Les compétences que vous acquérez en faisant"
+	"task.1DA1F9C8788B8D5E.title": "J'ai lu la page Esquive et mobilité"
+	"quest.3CCFCE403C4073CF.title": "Des esquives pour tous les goûts"
+	"quest.3CCFCE403C4073CF.quest_subtitle": "Rouler, faire un pas ou disparaître"
 	"quest.3CCFCE403C4073CF.quest_desc": [
-		"Les arbres de compétences &6Prodige&r et &6Acrobate&r ne se contentent pas d'accumuler des points. Chaque compétence requiert un exploit, comme 100 squelettes pour Maître de l'esquive, 100 endermen pour Pas de l'Ender ou 100 araignées pour courir sur les murs."
-		"Ouvrez l'arbre de temps en temps : vous en avez peut-être terminé un sans vous en rendre compte."
+		"La page &6Esquive et mobilité&r les présente toutes côte à côte. Vous ne pouvez équiper qu'une esquive à la fois, suivez donc une seule colonne : la &6Roulade&r va le plus loin, le &6Pas&r est le plus rapide, et les esquives de l'&6Ender&r vous font disparaître un instant."
+		"Les compétences de mouvement, comme le second saut ou la course sur les murs, ont leur propre emplacement. Elles vont avec toutes les esquives."
 	]
 	"quest.321AF3E79EF79756.title": "Sceau du démon"
 	"quest.321AF3E79EF79756.quest_subtitle": "Quelque chose brûle dans les bastions"
@@ -9440,7 +9441,7 @@
 	"quest.19149FABC4E13541.title": "Archwood"
 	"quest.19149FABC4E13541.quest_subtitle": "Des arbres bleus, rouges, verts et violets"
 	"quest.19149FABC4E13541.quest_desc": [
-		"Les arbres d'Archwood poussent isolément dans tous les biomes de la Surface, et tous ensemble dans la rare &6Forêt d'Archwood&r. Ramassez des jeunes pousses : vous aurez besoin de toutes les couleurs."
+		"Les arbres d'Archwood sont rares. Ils poussent isolément sur les terrains herbeux, dans tous les biomes de la Surface : si vous n'en trouvez pas, explorez des terres que personne n'a encore visitées. Rapportez une jeune pousse chez vous : l'objet &6Essence de manipulation&r change sa couleur."
 		"Découpez les bûches en planches. Presque toutes les machines de ce mod sont fabriquées avec ce bois et un peu d'or."
 	]
 	"quest.16FC7A59DE0BEF5E.title": "Chambre d'imprégnation"
@@ -9516,7 +9517,7 @@
 	"quest.15D8EC7EA152E428.title": "Baies sources"
 	"quest.15D8EC7EA152E428.quest_subtitle": "Des en-cas contenant du mana"
 	"quest.15D8EC7EA152E428.quest_desc": [
-		"Les buissons poussent dans les &6taïgas&r et les forêts d'Archwood. Mangez leurs baies, préparez-en des potions de Régénération de mana, ou plantez-les près d'un Lien de source agronomique."
+		"Les buissons poussent dans les &6taïgas&r. Mangez leurs baies, préparez-en des potions de Régénération de mana, ou plantez-les près d'un Lien de source agronomique."
 	]
 	"quest.39BD6380579C3276.title": "Magefleur"
 	"quest.39BD6380579C3276.quest_subtitle": "Tissu qui pousse sur un champ"

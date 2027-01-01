@@ -1105,6 +1105,7 @@
 	"quest.3B24A058F420F241.quest_subtitle": "On the key wheel, &6V&r"
 	"quest.3B24A058F420F241.quest_desc": [
 		"Open the key wheel with &6V&r and choose &6Compétences&r on its Personnage page. Here you unlock new fighting skills. You turn your experience into &6ability points&r and spend them on a skill. Later points cost more experience than the first ones."
+		"Each page is a table. A column is a family of skills, a row is a &6rank&r, and every skill of a rank has the same price: 1, 2, 3, 5 or 8 points. Rank IV opens after you have been in the Nether, rank V after the End."
 		"Unlocking is not enough: click &6Equip&r afterwards, or the skill does nothing."
 		"Your skills stay with you when you die."
 	]
@@ -1115,11 +1116,11 @@
 		"Hostile monsters drop them now and then when you kill them yourself. They are also common in the chests of jungle temples, stronghold libraries and buried treasure."
 	]
 	"task.3BF7D81637786741.title": "I unlocked and equipped Guard"
-	"quest.33E6D8D458B6033B.title": "Battleborn: Guard"
+	"quest.33E6D8D458B6033B.title": "Your First Guard"
 	"quest.33E6D8D458B6033B.quest_subtitle": "One point well spent"
 	"quest.33E6D8D458B6033B.quest_desc": [
-		"In the &6Battleborn&r tree, unlock &6Guard&r for one point and equip it. Now hold the right mouse button with a sword in hand to block without a shield."
-		"Swordmaster (faster attacks with swords), Berserker (stronger when hurt) and Adrenaline Fiend also cost only one point."
+		"On the page &6Guard and Counter&r, unlock &6Guard&r for one point and equip it. Now hold the right mouse button with a sword in hand to block without a shield."
+		"Swordmaster (faster attacks) and Berserker (stronger when hurt) on the page Power, and Stamina Pillager on the page Survival and Energy, also cost only one point."
 	]
 	"task.13461DE2682B8C88.title": "I opened the skill editor"
 	"quest.1485BC077C8D07EB.title": "The Skill Editor"
@@ -1139,7 +1140,7 @@
 	"quest.18BF0BD0B016A992.title": "The Perfect Parry"
 	"quest.18BF0BD0B016A992.quest_subtitle": "Block at the last moment"
 	"quest.18BF0BD0B016A992.quest_desc": [
-		"&6Parrying&r replaces Guard. It costs 3 points and first needs Guard and Swordmaster."
+		"&6Parrying&r replaces Guard. It costs 2 points and first needs Guard."
 		"Press guard just before the blow lands. A parried blow costs no stamina and pushes the attacker back, and even arrows can be parried. Press too early and it is a normal block."
 		"Practise on one skeleton with a wall behind you."
 	]
@@ -1147,7 +1148,7 @@
 	"quest.17CA62CD66C33845.title": "Three Passive Skills"
 	"quest.17CA62CD66C33845.quest_subtitle": "They work all the time"
 	"quest.17CA62CD66C33845.quest_desc": [
-		"You may wear three passives. Good pairs for beginners: &6Technician&r gives stamina back when you dodge in time, &6Adrenaline Fiend&r brings it back after a kill, &6Endurance&r stops blows from interrupting your attack."
+		"You may wear three passives. Good pairs for beginners: &6Technician&r gives stamina back when you dodge in time, &6Stamina Pillager&r brings it back after a kill, &6Endurance&r stops blows from interrupting your attack."
 		"Take &6Berserker&r for risky, fast fights and &6Emergency Escape&r to dodge even when you are out of stamina."
 		"Read each tooltip and choose what fits your weapon."
 	]
@@ -1155,36 +1156,36 @@
 	"quest.185D645E128981EF.title": "Jump on Nothing"
 	"quest.185D645E128981EF.quest_subtitle": "A second jump"
 	"quest.185D645E128981EF.quest_desc": [
-		"&6Phantom Ascent&r costs 5 points. It is a mover skill: press &6Space&r again in the air for another jump."
+		"&6Phantom Ascent&r costs 2 points. It is a mover skill: press &6Space&r again in the air for another jump."
 		"It saves you from holes, reaches ledges and sets up air attacks."
 	]
 	"task.136F2262A9F4A22D.title": "I unlocked Revelation"
 	"quest.37B1C5EF5050619C.title": "Read Their Mind"
-	"quest.37B1C5EF5050619C.quest_subtitle": "The top of the Battleborn tree"
+	"quest.37B1C5EF5050619C.quest_subtitle": "Worth a trip to the Nether"
 	"quest.37B1C5EF5050619C.quest_desc": [
-		"&6Revelation&r costs 6 points and needs Technician and Parrying. Blocks, parries and dodges add up, and when you have enough of them you can answer with an attack that stuns the target."
-		"&6Meteor Slam&r, a crushing dive from great height, opens only after the Ender Dragon is defeated."
+		"&6Revelation&r is a rank IV skill: 5 points, at the end of the column Answer on the page Guard and Counter. Blocks, parries and dodges add up, and when you have enough of them you can answer with an attack that stuns the target."
+		"&6Meteor Slam&r, a crushing dive from great height, is a rank IV skill too. It waits below Demolition Leap on the page Dodges and Movement."
 	]
 	"task.37CA1CC2C72F4333.title": "Enter: The Nether"
-	"quest.3A7013B5EA462AF7.title": "Infernal Might"
-	"quest.3A7013B5EA462AF7.quest_subtitle": "A tree locked behind a portal"
+	"quest.3A7013B5EA462AF7.title": "Rank Four"
+	"quest.3A7013B5EA462AF7.quest_subtitle": "Skills locked behind a portal"
 	"quest.3A7013B5EA462AF7.quest_desc": [
-		"Step into the Nether once and a second tree opens. &6Stamina Pillager&r costs 1 point, &6Death Harvest&r and &6Forbidden Strength&r 2, &6Adaptive Skin&r 3."
-		"Stamina Pillager gives back stamina for every kill. Death Harvest refills your special attack when the special attack kills. Adaptive Skin makes you tougher against the kind of damage you just took."
+		"Step into the Nether once and &6rank IV&r opens on every page. Its skills cost 5 points each and stand at the end of a column, so you need the ones above them first. &6Rank V&r, for 8 points, opens the same way once you have been in the End."
+		"Save for the one that fits how you fight: &6Vengeful Parry&r for those who parry, &6Shadow Step&r for those who step aside, &6Unyielding Will&r for those who want to stay on their feet."
 	]
-	"task.3225DAC84384A64E.title": "I looked at the Dodge/Parry Reward tree"
+	"task.3225DAC84384A64E.title": "I looked at the page Perfect Dodge and Parry"
 	"quest.35C5B78CF150FC91.title": "Rewards for Good Timing"
 	"quest.35C5B78CF150FC91.quest_subtitle": "A gift for each perfect dodge"
 	"quest.35C5B78CF150FC91.quest_desc": [
-		"In the skill tree screen there is a tree named &6Dodge/Parry Reward&r. Its skills give you something after a perfect dodge or parry: health, protection, strength, speed or stamina."
-		"The first levels cost 1 point, the best 4. Start with stamina or healing: every well timed roll then pays for itself."
+		"In the skill tree screen there is a page named &6Perfect Dodge and Parry&r. Its skills give you something after a perfect dodge or parry: health, protection, strength, speed or stamina."
+		"The first level costs 2 points, the second 3. Start with stamina or healing: every well timed roll then pays for itself."
 	]
-	"task.3DD624880CA52E88.title": "I looked at the Awaken tree"
-	"quest.1E571DC9D1D12D13.title": "Awakened Skills"
-	"quest.1E571DC9D1D12D13.quest_subtitle": "Stronger, and more expensive"
+	"task.3DD624880CA52E88.title": "I looked at the pages for weapons"
+	"quest.1E571DC9D1D12D13.title": "Skills for Your Weapon"
+	"quest.1E571DC9D1D12D13.quest_subtitle": "Every weapon has two"
 	"quest.1E571DC9D1D12D13.quest_desc": [
-		"The &6Awaken&r tree holds strong passives for 3 to 5 points. &6Revitalize&r and &6Rhythmic Endurance&r help you last longer, &6Focused Strike&r and &6Vulnerability Strike&r hit harder, &6Unyielding Will&r keeps you standing."
-		"Save your points for them once Guard, Parrying and three passives are in place."
+		"Five pages belong to weapons: &6Swords, Katanas and Daggers&r, &6Greatswords, Axes and Hammers&r, &6Spears and Riding&r, &6Fists and Tools&r and &6Bows, Guns and Magic&r. Each kind of weapon has a passive for 2 points and a second one for 3."
+		"The fighting styles are there too, next to the weapons they are for. Choose the weapon you like best and learn both of its passives first."
 	]
 	"task.34220BD6D0F91ED0.title": "I tried two different weapon types"
 	"quest.177001C766CD545E.title": "Every Weapon is a Style"
@@ -1278,7 +1279,7 @@
 	"quest.1A4C4D1C0FE3CB73.quest_subtitle": "Five lessons"
 	"quest.1A4C4D1C0FE3CB73.quest_desc": [
 		"40 health and a reach longer than yours. Wait for the swing, roll past it, answer with two hits and step back."
-		"Twenty of them teach you a skill in the &6Prodigy&r tree. See the quest on feats."
+		"Twenty of them are good practice before you meet something worse."
 	]
 	"task.1BD890C378459FC0.title": "Defeat: Lycanth"
 	"quest.31A098A3A6AAA985.title": "Claws in the Dark"
@@ -1295,12 +1296,12 @@
 		""
 		"[\"\", {\"text\": \"> Show the recipe: Clawed Gauntle\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:wom:jabberwocky\"}}]"
 	]
-	"task.1DA1F9C8788B8D5E.title": "I read the Prodigy and Acrobat trees"
-	"quest.3CCFCE403C4073CF.title": "Feats of a Prodigy"
-	"quest.3CCFCE403C4073CF.quest_subtitle": "Skills you earn by doing"
+	"task.1DA1F9C8788B8D5E.title": "I read the page Dodges and Movement"
+	"quest.3CCFCE403C4073CF.title": "Dodges for Every Taste"
+	"quest.3CCFCE403C4073CF.quest_subtitle": "Roll, step or vanish"
 	"quest.3CCFCE403C4073CF.quest_desc": [
-		"The &6Prodigy&r and &6Acrobat&r trees do not only want points. Each skill asks for a feat, such as 100 skeletons for Dodge Master, 100 endermen for Ender Step or 100 spiders for running up walls."
-		"Open the tree now and then: you may have finished one without noticing."
+		"The page &6Dodges and Movement&r puts all of them side by side. You can equip only one dodge at a time, so follow one column: the &6Roll&r goes furthest, the &6Step&r is quickest, and the &6Ender&r dodges make you vanish for a moment."
+		"Movement skills such as a second jump or running up walls have their own slot. They go with any dodge."
 	]
 	"quest.321AF3E79EF79756.title": "Demon Seal"
 	"quest.321AF3E79EF79756.quest_subtitle": "Something burns in the bastions"
@@ -9440,7 +9441,7 @@
 	"quest.19149FABC4E13541.title": "Archwood"
 	"quest.19149FABC4E13541.quest_subtitle": "Trees in blue, red, green and purple"
 	"quest.19149FABC4E13541.quest_desc": [
-		"Archwood trees grow alone here and there in any overworld biome, and all together in the rare &6Archwood Forest&r. Take saplings home: you will need all colours."
+		"Archwood trees are rare. They grow alone here and there on grassy land, in any overworld biome: if you find none, explore land nobody has visited yet. Take a sapling home: a &6Manipulation Essence&r changes its colour."
 		"Cut the logs into planks. Nearly all machines of this mod are made of this wood and a bit of gold."
 	]
 	"quest.16FC7A59DE0BEF5E.title": "Imbuement Chamber"
@@ -9516,7 +9517,7 @@
 	"quest.15D8EC7EA152E428.title": "Sourceberries"
 	"quest.15D8EC7EA152E428.quest_subtitle": "Snacks with mana in them"
 	"quest.15D8EC7EA152E428.quest_desc": [
-		"The bushes grow in &6taigas&r and Archwood Forests. Eat them, brew them into Mana Regeneration potions, or plant them near an Agronomic Sourcelink."
+		"The bushes grow in &6taigas&r. Eat them, brew them into Mana Regeneration potions, or plant them near an Agronomic Sourcelink."
 	]
 	"quest.39BD6380579C3276.title": "Magebloom"
 	"quest.39BD6380579C3276.quest_subtitle": "Cloth that grows on a field"
