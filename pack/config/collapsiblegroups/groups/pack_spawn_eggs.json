@@ -31,6 +31,20 @@
                                                    "item_path_ends_with":  "_se"
                                                }
                                            ]
+                               },
+                               {
+                                   "all":  [
+                                               {
+                                                   "type":  "item",
+                                                   "namespace":  "cnb"
+                                               },
+                                               {
+                                                   "item_path_starts_with":  "sporeling_"
+                                               },
+                                               {
+                                                   "item_path_ends_with":  "_egg"
+                                               }
+                                           ]
                                }
                            ]
                }

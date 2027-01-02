@@ -437,6 +437,30 @@
    "required": false
   },
   {
+   "id": "dungeons_arise:bathhouse",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:ceryneian_hind",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:giant_mushroom",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:lighthouse",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:typhon",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:wishing_well",
+   "required": false
+  },
+  {
    "id": "ec_ad:amber_fossil",
    "required": false
   },

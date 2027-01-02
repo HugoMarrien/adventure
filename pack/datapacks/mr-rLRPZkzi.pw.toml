@@ -1,0 +1,8 @@
+name = "CataclysmCompat1.0.zip"
+filename = "CataclysmCompat1.0.zip"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7d369d1414c5dcbd6301bc69bf27039162b2b999acd9cd5bbb2a0c1dd0d49a01"
+url = "https://cdn.modrinth.com/data/rLRPZkzi/versions/jarSafV7/CataclysmCompat1.0.zip"

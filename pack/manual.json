@@ -28,6 +28,13 @@
         "page":  "https://www.curseforge.com/minecraft/mc-mods/awakened-mobs/download/9641208"
     },
     {
+        "name":  "Box of Structures: Legendary Monsters",
+        "file":  "boslm-1.21.1-1.1.1.jar",
+        "size":  1724559,
+        "sha256":  "9d75e3c4a00b7eb930a45e035e52dbed413bbf6a6338842f45a7eac3ec601d84",
+        "page":  "https://www.curseforge.com/minecraft/mc-mods/box-of-structures-legendary-monsters/download/8960344"
+    },
+    {
         "name":  "MineColonies: Fantasy Races \u0026 Raids",
         "file":  "colonyraces-1.2.1.jar",
         "size":  1388808,

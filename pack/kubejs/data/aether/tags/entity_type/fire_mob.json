@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cataclysm:ignis",
+      "required": false
+    },
+    {
+      "id": "quark:foxhound",
+      "required": false
+    }
+  ]
+}

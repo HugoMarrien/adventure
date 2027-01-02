@@ -4525,7 +4525,7 @@ hash = "53ef544e9e529eb38bff935e20a8017dfe2cb2989f4ec833f3b225e52bb188d5"
 
 [[files]]
 file = "config/collapsiblegroups/groups/pack_spawn_eggs.json"
-hash = "3e5c726e5e0f2d3df65135fb37310759efa809810c4d2f891fcd4aa8c5787423"
+hash = "51a2856da1588401a96202eac699b24334405292225120e318e9e2aa1747b0d2"
 
 [[files]]
 file = "config/collapsiblegroups/groups/pack_stairs.json"
@@ -4553,7 +4553,7 @@ hash = "1a71b2dfb54bafc6eb3e7a22d3861c519f7ccf1afdbc4db38252002ae9055b17"
 
 [[files]]
 file = "config/collapsiblegroups/groups/pack_swords.json"
-hash = "2b126b19973852ea93357117723b852fbdc47cadb5f6102a1e8cd94cb28b9b27"
+hash = "fa620ed0909d43cd622453059f1bd187eba600243240df824184376c033a1142"
 
 [[files]]
 file = "config/collapsiblegroups/groups/pack_tipped_spikes.json"
@@ -5149,7 +5149,7 @@ hash = "7557ddb387373e91ce454dda40b074a33c3609006541f3d57fd66b5782ae93a8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bosses.snbt"
-hash = "3eceeaa7cab2e416e9789ed74a78b7ba576512ad6d4ae87ec06fb82fb9ffe59b"
+hash = "1f47730f92bc2c4c2a1e5a1f0c45461885ea6c1cdc8b0862db39c4dc25d89a5e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/collectibles.snbt"
@@ -5181,11 +5181,11 @@ hash = "a21bc59c52b95c49368b039e71d3dafaf1b429a56cb2b24092a749e47bcff5e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epicfight.snbt"
-hash = "2b9a6ed58ba0aa7bc07be338583addf0135c2eecdaee5642076bec69f080172d"
+hash = "a29c10cb76500497936318f490cc43bdb5ec60cc096bf21a1d68868d401a6f1c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/exploration.snbt"
-hash = "7ef1ca7ef106692015ee278d1522a24e5a78ff4964e111d5ec79641de26e39e2"
+hash = "4c047f8e6167298f70d85b8243de3f65ae6f74515d583cb3c280023ec3e80b96"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/faerithia.snbt"
@@ -5205,7 +5205,7 @@ hash = "931db2814f01cb024d5b62ca3800ce38062d8b6b93a071597a09d220d85a2a45"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/start.snbt"
-hash = "394c91517e8244eb333029cb276b9771ced66106909156cb2a7e3614ac65f61b"
+hash = "535504d2b5e522aaead4e46aacb111cba65a07edcbef0432f10be159c617f339"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
@@ -5213,7 +5213,7 @@ hash = "12a5d20ec10c8b70c51c68f47e6409e32bd43c90bc00c51bd07e20aeece42e7e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tameables.snbt"
-hash = "3b61f6de6b1862b86dd355a07c32e642bf389c077277081da74df768da4a09a6"
+hash = "01c462a2cc8b06e1e4c895f97c0c67bed7e39e252dd070a8eaa1d82b7d4a2c95"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
@@ -5237,11 +5237,11 @@ hash = "98857c7fbd1fedfd85a0f3d04e6f6b706d55c8b0c1f51ed085de0a7fae066016"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "de2d5b895ee496e3f6271f4797359e8658aab0fe19abafdf58826c396dc59863"
+hash = "f029cce440028f2f4315acdb9462f07ae9fa4ef8a24fc00c06aac9d75136f7c2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "ff81f62e73c99d6dcca4b031bcff13f84c0241e51771af9b1d17e582135721cd"
+hash = "125beef904bcd33c17d3913923f4fa84f07966d9e94a00468a19f1bba4549af0"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/choice_compost.snbt"
@@ -6228,7 +6228,7 @@ hash = "5bf753cc9e08e83a4f78a2ec21637d8e2f5b85ed9a64d682cf92cc9d6073e393"
 
 [[files]]
 file = "config/pack_pets-common.toml"
-hash = "e6bad926a5597933f680b01afd906f7bb3bd95a782f2be088b09c48ee24e636b"
+hash = "abb2d04963537367f7de3fca3f32038ff155ba3041747e29657e3d1ab4c3c35d"
 
 [[files]]
 file = "config/packetfixer.properties"
@@ -6240,7 +6240,7 @@ hash = "638e9cbe1d6fe063159c608c69445f8e866497c6e4371dd83f1ee8758598956f"
 
 [[files]]
 file = "config/packreset.properties"
-hash = "dfd1c0944fdf68e9dd77de54d46036a6d323ea4d0a59b3543b776fc69d68cbc2"
+hash = "dc8b7510fd007058d34c295c08a0b0c9b6f8016cb44ff83ebefe06d1ddb839b0"
 
 [[files]]
 file = "config/packspawns-common.toml"
@@ -6696,7 +6696,7 @@ hash = "c487d2a35189af70efb48d1ebac177c18cfa60d74cafa1af1d058801be74d69f"
 
 [[files]]
 file = "config/structurify.json"
-hash = "773f3a333534026923651e1112874f2b7088b80c9ffd7ff4ef9fbed515571120"
+hash = "ec31726e92d7ed7593b36a9f8c231f7cbabf1d91065e63e218e18f976e976f60"
 
 [[files]]
 file = "config/structurize-client.toml"
@@ -6907,12 +6907,27 @@ file = "config/zeta-common.toml"
 hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
 
 [[files]]
+file = "datapacks/mr-lH3s27Fn.pw.toml"
+hash = "4e3f1a2d5cc1253733c7b9866005a028d0c35f8771a41e8f3903c11b0da986c2"
+metafile = true
+
+[[files]]
+file = "datapacks/mr-rLRPZkzi.pw.toml"
+hash = "7d3f8ea372acb8561aa3fa786b28d39f0701b793abab329432e485297fe54891"
+metafile = true
+
+[[files]]
+file = "datapacks/mr-yx1xISnW.pw.toml"
+hash = "2f6e2b7f1472aba50ff7a27f0eecc57d301fadd9ba931054450b079bf433e383"
+metafile = true
+
+[[files]]
 file = "defaultconfigs/biolith/general.json"
 hash = "7f1e58be2cf7db18181869804bb09823ee93a4ea863d560036e8a05954bcf806"
 
 [[files]]
 file = "keybinds/keybinds.txt"
-hash = "c3f61bf83bc107c0717dbff4c3124cdb333e93062c73ec73ec50765fc51c617c"
+hash = "0ff09d363b00f9a9e52d458e3bfdf1d045a1f80af426fe8ed52c1c6ad4136028"
 
 [[files]]
 file = "keybinds/keywheel.json"
@@ -6954,6 +6969,26 @@ preserve = true
 [[files]]
 file = "kubejs/config/common.json"
 hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
+
+[[files]]
+file = "kubejs/data/aeronautics_utility_objects/recipe/brass_universal_joint.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/aether/tags/entity_type/deflectable_projectiles.json"
+hash = "2b0b86e5144a0ce1f782fd7255fbbc0f3bbd12892114adc37d0685860c6af9c7"
+
+[[files]]
+file = "kubejs/data/aether/tags/entity_type/fire_mob.json"
+hash = "4a23cedd7e5cd7e2d796a44f243a8c072afb7f101dc5be0d388b4bfecebfff94"
+
+[[files]]
+file = "kubejs/data/aether/tags/item/accepted_music_discs.json"
+hash = "5f425fa7bcef1455b3d1c706a88312629b48ba34e7c3c07945f83ac5cb0492c2"
+
+[[files]]
+file = "kubejs/data/aether/tags/item/candy_cane_repairing.json"
+hash = "0c7cc90863d156c455a7668e6ef5589cee7b8894a10f7c3d353dd865e56ba926"
 
 [[files]]
 file = "kubejs/data/ancientstructures/tags/worldgen/biome/german.json"
@@ -7050,6 +7085,14 @@ hash = "e6c8bd742af1e9f618e3d09ff7de843677f25db43a22d495bb759636ed34dd5e"
 [[files]]
 file = "kubejs/data/apotheosis_create/recipe/uncommon_to_rare_material_sequenced.json"
 hash = "fc6413fc3ff0609cec1193bb3da868ae6e127677526bd06080b583e2344c9a62"
+
+[[files]]
+file = "kubejs/data/aquamirae/recipe/cutting/elodea.json"
+hash = "074e06c9dd1016184921d7e66cd11bc8f9fee1145a2f4ddf1fd490bd048ab4f7"
+
+[[files]]
+file = "kubejs/data/aquamirae/recipe/cutting/wisteria_niveis.json"
+hash = "98362a2570cdabd0b31f9e668e6d0517c2141395fbe2bbd6ab85ec75772cf686"
 
 [[files]]
 file = "kubejs/data/ars_elemental/tags/worldgen/biome/has_structure/starbuncle_shrine.json"
@@ -7388,6 +7431,50 @@ file = "kubejs/data/betternether/tags/worldgen/biome/has_structure/nether_city.j
 hash = "d91cdf50d6e5eed50bcff9cbcbd57ab2699e706f6204e4c1a174a5cbe5c7bddd"
 
 [[files]]
+file = "kubejs/data/biomeswevegone/recipe/cutting/biomes_weve_gone_blue.json"
+hash = "fa3396695c253b505cad4ce9fd8a03149c1b4e79b6d7b159008670dcc454a340"
+
+[[files]]
+file = "kubejs/data/biomeswevegone/recipe/cutting/biomes_weve_gone_cyan.json"
+hash = "a58e813019ee710819a36b9f7578ed8d46a5e671f5a486fd32ee80134418bb12"
+
+[[files]]
+file = "kubejs/data/biomeswevegone/recipe/cutting/biomes_weve_gone_green.json"
+hash = "1933c6adfb1b54369ed1afc36f107ea794a6b8a43151fee55c042e33e854dcf1"
+
+[[files]]
+file = "kubejs/data/biomeswevegone/recipe/cutting/biomes_weve_gone_orange.json"
+hash = "4265f875768eee1e9df671d7e059f0c4a194a17d8bc88e1bc0de6bf22097424c"
+
+[[files]]
+file = "kubejs/data/biomeswevegone/recipe/cutting/biomes_weve_gone_pink.json"
+hash = "7faa6544700b5e1e2cd7139120537532aaac0e37f458cece3d332b428785fa69"
+
+[[files]]
+file = "kubejs/data/biomeswevegone/recipe/cutting/biomes_weve_gone_purple.json"
+hash = "5a107e55d206172a70f062f48295ede5b902dd497338e9da499416a0954d8aaf"
+
+[[files]]
+file = "kubejs/data/biomeswevegone/recipe/cutting/biomes_weve_gone_red.json"
+hash = "fbdf179b21f3f6f6f8d6842e82b6327e6c2680a52b0af7547f2e285d420a3851"
+
+[[files]]
+file = "kubejs/data/biomeswevegone/recipe/cutting/biomes_weve_gone_white.json"
+hash = "8411b91fa091a7ad35a1b276756cac6e3b13136574dca76f8a190a16d5b426c4"
+
+[[files]]
+file = "kubejs/data/biomeswevegone/recipe/cutting/biomes_weve_gone_yellow.json"
+hash = "cd94200c9871eaeb95ed3547236df72444c62ebfb7280229f9ee5345ec5412cd"
+
+[[files]]
+file = "kubejs/data/biomeswevegone/recipe/cutting/black_rose.json"
+hash = "357117fab370c61380b36858fb43b94242d7d8c4d8c8bd9751db41d8e68fa595"
+
+[[files]]
+file = "kubejs/data/biomeswevegone/recipe/cutting/winter_scilla.json"
+hash = "397007e2154e5eb81d574739047ca6f95b0ca9a2a23a7829be0cce061df2006b"
+
+[[files]]
 file = "kubejs/data/block_factorys_bosses/tags/worldgen/biome/dragon_tower.json"
 hash = "758bc54d0822bdae67da1ff459e2df09dd01496b1471e1b9987ea99dd0a0a3ea"
 
@@ -7536,6 +7623,10 @@ file = "kubejs/data/c/tags/worldgen/biome/is_underground.json"
 hash = "ebbb9c97cb7beb4a3da42acc3f0d8f2a9ca819fc7a5f1dea044fe944b2ab62cc"
 
 [[files]]
+file = "kubejs/data/cataclysm/tags/item/sticky_item.json"
+hash = "1ad023077f4571f79300c8af4e685ce852dc2550c364f482ad4bc2c771f9bb62"
+
+[[files]]
 file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/burning_arena_biomes.json"
 hash = "a4a13538e327e9551fc01865e98a185e845357964314c1cf8990bec7d3618cd8"
 
@@ -7562,6 +7653,14 @@ hash = "ef0d336aa9c38b1464aadbccc0db0a05ca4e600fca8152e424a1400a7598c933"
 [[files]]
 file = "kubejs/data/chinese/tags/worldgen/biome/desert_biomes.json"
 hash = "83e9c3b90c504af37ee2baed9173ce94f1fdc5e4193ef4dfd1731f9ea29d364d"
+
+[[files]]
+file = "kubejs/data/create_fantasizing/recipe/refined_radiance_tunnel.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/create_fantasizing/recipe/shadow_steel_tunnel.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
 file = "kubejs/data/create_new_age/recipe/mechanical_crafting/reinforced_motor.json"
@@ -7622,6 +7721,38 @@ hash = "49aa965eddedd17a8a6d50bbe422c04e4a36d442ff0dde711e4feb2ba8119daf"
 [[files]]
 file = "kubejs/data/create_thaumaturgy/tags/worldgen/biome/has_structure/silent_engine.json"
 hash = "770af19b31e5f6706bd257708a098f89405e3bc74289a5d15c20f654bc808f9b"
+
+[[files]]
+file = "kubejs/data/createcasing/recipe/crafting/hose_pulley/andesite.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/createcasing/recipe/crafting/hose_pulley/brass.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/createcasing/recipe/crafting/hose_pulley/zinc.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/createcasing/recipe/crafting/spout/andesite.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/createcasing/recipe/crafting/spout/brass.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/createcasing/recipe/crafting/spout/zinc.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/createdieselgenerators/recipe/crafting/pumpjack_head.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/createdieselgenerators/recipe/mechanical_crafting/chemcial_sprayer.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
 file = "kubejs/data/createendergateway/tags/worldgen/biome/has_abandoned_stations_end.json"
@@ -7780,12 +7911,48 @@ file = "kubejs/data/croptopiadelight/recipe/c_in_fd_tomato_seeds.json"
 hash = "249d6740ffa4dafdb39a038eddda2a56a8156dbdb02684563ee5d9acde6a65f7"
 
 [[files]]
+file = "kubejs/data/deep_aether/recipe/cutting/aerlavender.json"
+hash = "731f08315bbf46a535a6cf60f5270e7c60f810ef7a892d067a6153f7627141bb"
+
+[[files]]
+file = "kubejs/data/deep_aether/recipe/cutting/echaisy.json"
+hash = "48db35d673bb06be18100e2af869b71b52c63e99b298b88de260dd763348f1c4"
+
+[[files]]
+file = "kubejs/data/deep_aether/recipe/cutting/enchanted_blossom.json"
+hash = "c9c05d49fcd2938a8aa1d367e122e1148bfdd7e6f7c2b6f1ca37eccaac54296e"
+
+[[files]]
+file = "kubejs/data/deep_aether/recipe/cutting/golden_aspees.json"
+hash = "42d807b77d2171ad4ba3b367b72d85e0e3ac4953efa48fa065f6e7f24448c2d8"
+
+[[files]]
+file = "kubejs/data/deep_aether/recipe/cutting/isapove.json"
+hash = "656cf3b400d8f7a4ca690aef916b4c765491381f35edb04563fc46a07115960f"
+
+[[files]]
+file = "kubejs/data/deep_aether/recipe/cutting/radiant_orchard.json"
+hash = "af134285f3876da919df6de0091e9eca017415f5cadec215b333f9cd643639fc"
+
+[[files]]
+file = "kubejs/data/deep_aether/recipe/cutting/sky_tulips.json"
+hash = "7db48256ace44ef2d6ffcecbe98a0f48672faa880c4e8093d271b3cadb19fb70"
+
+[[files]]
+file = "kubejs/data/deeperdarker/recipe/cutting/sculk_grime_bricks.json"
+hash = "c7478a3d30c6c23a5792b6e5466fdac2b75d820102ed35c6190f26de855bd296"
+
+[[files]]
+file = "kubejs/data/drivebywire/recipe/wire.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
 file = "kubejs/data/dungeon_difficulty/tags/entity_type/half_scaling.json"
-hash = "db040b6e02f4bc8bd1630de8e2cc6111334b60ef4234619e1c6d5b40fdaf5522"
+hash = "d6e769e03e3e7b8a6a517f650c12905ef2d4a8bd92d17602496753c4403c732c"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/entity_type/no_scaling.json"
-hash = "c72b529e1d6bfa2940f75635d6860b0c5bf8e90f20fffe9470b48d1d49112147"
+hash = "afa70cc02edeac6cb94052ab3d6f81c6bc00b569f11fb65ab3382e7820c3c0da"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/entity_type/special_scaling.json"
@@ -7817,27 +7984,27 @@ hash = "f0863dbede2a0bbd6eed0a167c380576b2caf10464c75f717b54ca6653f96196"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/bosses.json"
-hash = "0252cdd4a20ac0ccaec305d3bc3d104158834cd2eb45b0b841df596cff345ba0"
+hash = "70436f3d5f9a9e9e2116a6ecdc6f84e5be1cf9e60dedd96654cee2a4f29e7f3a"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_1.json"
-hash = "7809cb4f5c47856df8da6d15237045fbf6c80ea2b873f9b9bc7da67a66feffc4"
+hash = "47389657371cd15ed6a9fd2512f8224a3fd93db40a0261c6e4b19be02a5a71b5"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_2.json"
-hash = "648cd65d6d2f06a95caa5a620390d79c0d2f510c8217c0f950b655dcef9583a3"
+hash = "c5d965fd2d56829d9ed07217b15276d63c985d16c4bd6a8ec3222c8becae349c"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_3.json"
-hash = "317d85b4d70a06f2991c7bcb733fc92c9e6336fca17e34b2a99dcbf1cd888d6e"
+hash = "61594eef59c440cbb60ded3b949db0cbe73435041fef8d99674652b50808e846"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_4.json"
-hash = "f445b9cb23f3f6654f93bc8f14ac4cd3072a896ab4fc40a28e7de6341e3a59ba"
+hash = "a856684d74ddc2d2b4106eeef4f5abd5484605aa4060a43198521b8613f1833e"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_5.json"
-hash = "f1ece6ee090f5ec4741cd0cdac08f7b447eec4ac16c615ace17a0d7e789ce01d"
+hash = "8ba5f2329b48a3ba8f9d0dce88fd6f1491fab60cbe87b643a0da6051c7072305"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_6.json"
@@ -7845,11 +8012,115 @@ hash = "a78fa9e61e71239849e26fc3bab27779519da5c5e0b4f0005ed77a43f427cc01"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/scenery.json"
-hash = "ea4d40719fd443cb7184110bb389960b24b8d3d0cd5e0f836a60ce538fbaf78f"
+hash = "6d06964c5b3cb917a529b63b9f18a3f36f040ad490d87563b8fe9b3e805ed75d"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/settlement.json"
-hash = "f8764936727d728bcb6d304809af0358f190c04356b7183c555477d3bf4cee1e"
+hash = "f10d8b8f12866c7088331452cc0fbff682b4ecf0d266b7dbac04aaa1d7eba836"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/abandoned_temple_biomes.json"
+hash = "e8d7c0ec5f771146ddf32f9598bb81fb9784dd83a22b268f86d32aec9b1883c4"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/aviary_biomes.json"
+hash = "c0dd943ebce526d7fc90f7ef5ab2a7bbf2bc38307f2ee573d959120e891fe701"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/bathhouse_biomes.json"
+hash = "c3f12e69c5417ff6d4b50350edec2188f956125b761772890c32db01c817f0c8"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/coliseum_biomes.json"
+hash = "f2787cc524e07b5d1bf0e9aa551ac2132b507cb3c311fbf0228cad2e282f85e8"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/foundry_biomes.json"
+hash = "3672d52a7ea558e5f8e6be12dab2dbf7eaa80764789ff4af230927fc729939a0"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/giant_mushroom_biomes.json"
+hash = "4f99e7bbb273761b7d92dd0cde8e8a6773c80f685d041be6050fb01ad253a9fb"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/greenwood_pub_biomes.json"
+hash = "fdcbafa6e434a01f3763ad182c882c2a93524ec270ccb3c1766b7698bc7b9df7"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/heavenly_challenger_biomes.json"
+hash = "737b7c5a0cc85204e15a82298e19e43f8612adde3f7a7d0239522294606677be"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/heavenly_conqueror_biomes.json"
+hash = "737b7c5a0cc85204e15a82298e19e43f8612adde3f7a7d0239522294606677be"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/heavenly_rider_biomes.json"
+hash = "737b7c5a0cc85204e15a82298e19e43f8612adde3f7a7d0239522294606677be"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/illager_campsite_biomes.json"
+hash = "c2fa3fb7b59de44140ca7fbe2fd242c3d55896a65b5a8e30171a49345a5367ef"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/illager_windmill_biomes.json"
+hash = "f2787cc524e07b5d1bf0e9aa551ac2132b507cb3c311fbf0228cad2e282f85e8"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/infested_temple_biomes.json"
+hash = "eada789e66a45847106bd0cc8dc81525ba47ae0d2658bf0a4802d151bd7bf38e"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/kisegi_sanctuary_biomes.json"
+hash = "37c2d5318d1e14c5e1b550b78798717812bf5fd3aad18ee59f98d70de322d344"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/lighthouse_biomes.json"
+hash = "37c2d5318d1e14c5e1b550b78798717812bf5fd3aad18ee59f98d70de322d344"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/mechanical_nest_biomes.json"
+hash = "0a4d82776374e59fc8ec9eb36f167d483d361967e48824b5294e39495f0d6cf1"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/merchant_campsite_biomes.json"
+hash = "f2787cc524e07b5d1bf0e9aa551ac2132b507cb3c311fbf0228cad2e282f85e8"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/mining_complex_biomes.json"
+hash = "6a537da9e0eaf17185d4f1199d019306d360537abd47d3802c54806317b40fa3"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/monastery_biomes.json"
+hash = "1b1d4b4822b309e2a9bb9a65d5ddb454b30655f6c9259fb1514769375fbe82ce"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/mushroom_house_biomes.json"
+hash = "93910ae4534af65c82fb6b9372a2775bb78ebd46a68ce00a35947e51391bb925"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/mushroom_mines_biomes.json"
+hash = "93910ae4534af65c82fb6b9372a2775bb78ebd46a68ce00a35947e51391bb925"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/mushroom_village_biomes.json"
+hash = "93910ae4534af65c82fb6b9372a2775bb78ebd46a68ce00a35947e51391bb925"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/plague_asylum_biomes.json"
+hash = "bc40902e23d561714aaea231b443fb164f4ed84349fc25f5a52bc6fb914b9956"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/small_blimp_biomes.json"
+hash = "b53b77c6154961b35cacd174ff8b2153b7b65036e0afee8b5dbd529fb213618c"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/thornborn_towers_biomes.json"
+hash = "93910ae4534af65c82fb6b9372a2775bb78ebd46a68ce00a35947e51391bb925"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/wishing_well_biomes.json"
+hash = "f2787cc524e07b5d1bf0e9aa551ac2132b507cb3c311fbf0228cad2e282f85e8"
 
 [[files]]
 file = "kubejs/data/ec_ad/tags/worldgen/biome/amber_fossil_valid.json"
@@ -7878,6 +8149,30 @@ hash = "12fe4de64dffe44db1d3bf1ce49c0f58fd1bbd3b9d3926595b88ef363562433e"
 [[files]]
 file = "kubejs/data/edo_japan/tags/worldgen/biome/edo_statue.json"
 hash = "12fe4de64dffe44db1d3bf1ce49c0f58fd1bbd3b9d3926595b88ef363562433e"
+
+[[files]]
+file = "kubejs/data/electroenergetics/recipe/crafting/cut_off_switch.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/electroenergetics/recipe/crafting/heavily_insulated_wire.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/electroenergetics/recipe/crafting/insulated_wire.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/electroenergetics/recipe/crafting/momentary_switch.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/electroenergetics/recipe/crafting/pantograph.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/electroenergetics/recipe/crafting/rail_contact_shoe.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
 file = "kubejs/data/endersdelight/worldgen/structure/end_house.json"
@@ -8106,6 +8401,14 @@ hash = "f00f6096038a15615f3cf014b8b1c079af2f5dad9161f4444f829aa1fc38ba2b"
 [[files]]
 file = "kubejs/data/legendary_monsters/worldgen/structure/warped_fungussus_nest.json"
 hash = "9cbc859f7e002643608104b375fc1acd7329a1cd69cb2493beadb22916c6ea6c"
+
+[[files]]
+file = "kubejs/data/loconautics/recipe/hose.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/loconautics/recipe/hose_winch.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
 file = "kubejs/data/minecolonies/tags/worldgen/biome/has_structure/asian_colony.json"
@@ -8932,6 +9235,10 @@ file = "kubejs/data/pack/tags/worldgen/biome/has_structure/notenoughtrials/trial
 hash = "6b855c54e659167f6a9564bd0f45ea78779c5d33ae6bc51a1141f2c4c34daef5"
 
 [[files]]
+file = "kubejs/data/pack/tags/worldgen/biome/has_structure/rpgstructures/mage_guild.json"
+hash = "7b861004fde2be454b7e3f5e3e49c758e8fca2964531c2a57f8e32198e64fb11"
+
+[[files]]
 file = "kubejs/data/pack/tags/worldgen/biome/overworld_or_nether.json"
 hash = "8349d3ab3efc15c510fbb31dd0268990a0a7655d107e1655e66951208ad54d6f"
 
@@ -8961,7 +9268,7 @@ hash = "8ea53e2723775a417f3416303d664a819ca2399f58cd0530ae8b4a65c341ae7d"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/badlands.json"
-hash = "32617889dedfcc6e076d10dda251a9edba41a650ff3e1ebcf392c4078441c971"
+hash = "254af70733d9c6beae00a5106ddf4b850a59ed1be806dd78f0fe2a8586028370"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/blossom_grove.json"
@@ -8969,7 +9276,7 @@ hash = "93748aea8f1b00ba81c74e5ead3e3d8f4448a7057fde44d706b4544b994c3f93"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/bumblezone_hive.json"
-hash = "e3a202b49d7ef3b632534b988a758ae3cfcbce0d2e2b930694dd1b115e754044"
+hash = "77b1da55f9e53f59a69c2c32b560569e8539f2fe9d6a1fb8a639f9b26d17fa7c"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/conifer_forest.json"
@@ -8981,11 +9288,11 @@ hash = "7b0e98035b7dbfcb2c9753c1ffadcf10170fcaf4150de3a3e849e55f6126b3d9"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/end_barren.json"
-hash = "7f9c312d928efcafb23bf830671d6a63e79b93fb48708ba381367ddf543c68e2"
+hash = "727a0cde84a348fa9c9bae102caf62aaff1e5b3cef0e2db06d4a63feb03ffb3f"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/end_highland.json"
-hash = "0b1769dc0d6a4c728ee66e24f3a5a2b1b0c9c7f83883002ea2a2b628baf4d593"
+hash = "385790beaaf9d809cb52124a61dda8283d2a0a7d7afdef05a91fcc840b154eb8"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/end_lake.json"
@@ -8993,7 +9300,7 @@ hash = "5d66e2a5244b1b23d77afb312e4ba57b5d6850a46d6e7a9935eb2dceaee1e2f4"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/end_midland.json"
-hash = "317af71b8519841e107dee45a2398d9faa78e2063a140c69b33ffe59586abf4e"
+hash = "5ea5f4e609e789e69f020176a034d7147667e68dbd4d24f32c4c1fc68787a081"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/grassland.json"
@@ -9001,7 +9308,7 @@ hash = "0dfd3a45ec7b28a0c44effbb9ace5defdee69299afe4bdd872004a6f00db8bbe"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/haunted_forest.json"
-hash = "28e734a03df9da3d3eb3f66970e074217e5eeacf83082edb32cd5cc88aed4d05"
+hash = "4db1dd4674887dbb4fbac48f6c9abe231796727c143602fce6b65fb5f4d10f57"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/infernum_waste.json"
@@ -9021,7 +9328,7 @@ hash = "4e629c40cf4af780e5380d4605f56d541adcaad8bdf7864e39dbd94b46f0369d"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/nether_fungal.json"
-hash = "4677a6630f519dd98c06a8df4a4055b11474e5e052cf9f37b0a2454eac6de2c2"
+hash = "ad06582b16f084142af2a1005b3bf9203176b06a6e0c92efe723b0f96d58f2f2"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/nether_jungle_swamp.json"
@@ -9029,7 +9336,7 @@ hash = "03595c6e5048e70ec4126bd9e17551105794ad7e14b19ef2b5b4cf6a29f00d37"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/nether_soul.json"
-hash = "846de366a3974de315ebb433dc28b62e20d6182461a77fdb08d5710f0251fdc2"
+hash = "6f89f73d0d6d6f7ede6add7095f8765773d7dc87421fb62edfb757b91f7b7866"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/nether_warped.json"
@@ -9037,7 +9344,7 @@ hash = "d315ece2d9709dbc6f1d7cbbb910f39d46a4621eeacc4dd1cf2509671423ac4b"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/nether_waste.json"
-hash = "95aad182ea9057cc1baa09b8c59d36289f6bfb6ef512686b491aceb666c52c10"
+hash = "2c8ad9c45f48b6dd601f1b30082aa91462dda42b87422aea576be968ee160ba4"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/sandy_beach.json"
@@ -9045,15 +9352,15 @@ hash = "06b16a9a06e74c3bb89c6991b6c09c8235a9737e096a1658d4963b5e686a0876"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/savanna.json"
-hash = "709769f35a43dc5b50c4d30388cfbf88e27d178d9dbdbb1d48091ed4af0aabb3"
+hash = "520e02db561dac3acdc52b9e4d2151b39f60a49b73da3b8dd6900e791acddf1b"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/snowfield.json"
-hash = "3298c38c14188c83e355b76143aa91936799ffae41bec3e7e2e679d037b1aa40"
+hash = "91ae4099ed7ba14f105b0c0a10b56b1bedfcd880398aad62397ce9d1b2fed617"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/snowy_forest.json"
-hash = "5c5332140ab96f49431c951b38915a2523729c2e533e1cbbd6b7937d2a6d013b"
+hash = "69d16670db29b9d179708405200787a70d657016c99027ad6639dd084ddfbc81"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/snowy_peaks.json"
@@ -9069,7 +9376,7 @@ hash = "80a7d78687113822d4769ac9b8a0aac09ca283d237a5eb58b9eb44892852c784"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/twilight_dark.json"
-hash = "946155f6b53083d52da09b6dbfe2312a8344368b53040f8d25e49fbb0aaeab54"
+hash = "ac19f9ab8ec6f9c122eb0d64228ef923ccee2ec2cd68c7bacf63245a8305460b"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/twilight_highland.json"
@@ -9085,7 +9392,7 @@ hash = "777dfe9ea67ac3d662a4d3028efdce8ffd96a561879b4dd8ce9c39acf174bb5e"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/wetland.json"
-hash = "f99be981df265025854e68451b4bbea5efd1ed1f9d5df1444ae65d0472dbd9ca"
+hash = "0304ba3d6ecc1e69a6b252e8a0d22d1fba79c66197e1eeee203ae7258d595e1f"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/windswept_hills.json"
@@ -9093,7 +9400,7 @@ hash = "5d863fe1c81132265002f4c6549f77628c71befee2a7d543756ba338bae34015"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/fill/woodland.json"
-hash = "47fe9888381a9711eceeb903404e5da875e4a42ab2b27f9fe6879b9b588df949"
+hash = "8f37a2fb0a27ad45732c2c9521788b8345ac4aed49843916df98c9dd12041306"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/one_of_each_animal.json"
@@ -9101,11 +9408,11 @@ hash = "dd61fad27ba71c00f92527488cf18d89b6edfa0821904949ccbff505e081e236"
 
 [[files]]
 file = "kubejs/data/pack_choices/neoforge/biome_modifier/tune.json"
-hash = "b74cce12ec268b3b768bccbfc4b255a55bbb25d9e38c3974afdcc3b1177becf8"
+hash = "83c58adf06d06ba5c2ea9f8bbc216f0d55c12b02f26e3ec4a1405d8b3d914d75"
 
 [[files]]
 file = "kubejs/data/pack_choices/packspawns/spawners/structures.json"
-hash = "87abca689dfeddd1297edb04db10a29af690a946a024de1fec65d0a9d1afee89"
+hash = "4cf5012fab00eeb06063dfce4b10880125ffe43dae03547a69d1a43be4d64efa"
 
 [[files]]
 file = "kubejs/data/pack_choices/readme.txt"
@@ -9134,6 +9441,26 @@ hash = "5876716d2594f0bd61f12d5b0dd1e8e7a276584f1e7f184a5de064ceb001777b"
 [[files]]
 file = "kubejs/data/powergrid/recipe/sequenced_assembly/solar_panel.json"
 hash = "5bdf40fddf44c4713b904d74dfb38aff0cc912bda75012c672371eafb8847558"
+
+[[files]]
+file = "kubejs/data/quark/tags/item/big_harvesting_hoes.json"
+hash = "8dbd5dbad54b1dfd24b6092e89c48b89019de9979736d7cb1ac98526fc720660"
+
+[[files]]
+file = "kubejs/data/quark/tags/item/seed_pouch_holdable.json"
+hash = "395cc9e4e93257a152ca007e7d5118825bcf5c13e5abf8371efc7ad1b7cb1fc1"
+
+[[files]]
+file = "kubejs/data/quark/tags/item/shiba_lights.json"
+hash = "015222d9663d5a352aabf2030137bd7ee276c3f067e022bd1aaee2932d004c72"
+
+[[files]]
+file = "kubejs/data/rpgstructures/worldgen/structure/mage_guild.json"
+hash = "844103f1d1c2611334c54207a8cbc49a943c6005d52c514fd15dcd550e67ec54"
+
+[[files]]
+file = "kubejs/data/seadwellers/tags/worldgen/biome/is_collector_spawn.json"
+hash = "ebf95e6e2afa74b8dbe53f35e06c7c153471f69b5fc227345a9d01fe6f3e490d"
 
 [[files]]
 file = "kubejs/data/simplycataclysm/recipe/cursium_longsword.json"
@@ -9198,6 +9525,10 @@ hash = "483b7d47ecdcf359c855943983d65701311f32dbae4042f0f7c1b7aa70a8c575"
 [[files]]
 file = "kubejs/data/simplyswords/recipe/sword_on_a_stick.json"
 hash = "79814a93c6b7e0882da5a4d35a4c212fa0519b54477e57fec99c23dd87601bb2"
+
+[[files]]
+file = "kubejs/data/simulatedcoasters/recipe/coaster_cart.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
 file = "kubejs/data/snsarsenal/crafterrecipes/blacksmith/brass_cutlass.json"
@@ -9583,6 +9914,11 @@ hash = "a7aff0610f63b9ac4f27887b72e9e56042c6c164f2f389d4697fb5c2f597866f"
 metafile = true
 
 [[files]]
+file = "mods/cf-1197295.pw.toml"
+hash = "ab6e84a0581f66da7cc94b6dfd4b54375e47ebfa561f175d408987a64eebc9c0"
+metafile = true
+
+[[files]]
 file = "mods/cf-1204890.pw.toml"
 hash = "ec57a2545be2c28986e20bdd9e1fdd59d31c9bd9ea28984db0bca5221c118cb2"
 metafile = true
@@ -9680,6 +10016,16 @@ metafile = true
 [[files]]
 file = "mods/cf-1271268.pw.toml"
 hash = "f3a8d70f949b3f95230a17902a6fe88665630cb1abea64933203f05cc5ceadaf"
+metafile = true
+
+[[files]]
+file = "mods/cf-1271707.pw.toml"
+hash = "ebf11c48d028f03f397ab1cbb0826aa7dc7a5e6683d554db2ee99aae8e283854"
+metafile = true
+
+[[files]]
+file = "mods/cf-1271749.pw.toml"
+hash = "857d1d0b539a2ba5babaa843db3939b463e8d88c7c943c211e0c72a4dd446efc"
 metafile = true
 
 [[files]]
@@ -10255,6 +10601,11 @@ metafile = true
 [[files]]
 file = "mods/cf-1606442.pw.toml"
 hash = "b40b88595843c9c84255765a2d21766bb3679356a1525734a786e37cf18474f7"
+metafile = true
+
+[[files]]
+file = "mods/cf-1609370.pw.toml"
+hash = "15ca077ccd59881b17029957cce6687397ac7cc17177404b6339487a639c92bb"
 metafile = true
 
 [[files]]
@@ -11153,6 +11504,11 @@ hash = "a57bfcea6c202f6d5d899743ead3608be903b0955d379aaf468f319a4c1b96f8"
 metafile = true
 
 [[files]]
+file = "mods/cf-442508.pw.toml"
+hash = "0eb36b2642131481c8099661d8328268174313e0a2249f7f2107f766644adb4d"
+metafile = true
+
+[[files]]
 file = "mods/cf-448233.pw.toml"
 hash = "0c1b5850451955bbaa775c1ddd6845833679b38cb6c32c39167d5667e255f309"
 metafile = true
@@ -11208,6 +11564,11 @@ hash = "3077fff5a52d337b0a1736744a12498a5d7f79fb4d593130be0e8348b642652e"
 metafile = true
 
 [[files]]
+file = "mods/cf-495476.pw.toml"
+hash = "8584bd416a7f89de67052cfec14e043c1f9c327e183c603eb017b84c786fdbb2"
+metafile = true
+
+[[files]]
 file = "mods/cf-495693.pw.toml"
 hash = "556226baf92d2914bcf65db94df231d1c0ab542036d33a889d399e109e2efdbe"
 metafile = true
@@ -11250,6 +11611,11 @@ metafile = true
 [[files]]
 file = "mods/cf-536254.pw.toml"
 hash = "742ab52d611a670bdcc3ec8a5574d9f544bff9f65dc449291b1070f7d13f8cb6"
+metafile = true
+
+[[files]]
+file = "mods/cf-536530.pw.toml"
+hash = "cfae0be8f4725c94fe069033a24ebeab50659c6b37f0bd5ae5bc639a1e68a23b"
 metafile = true
 
 [[files]]
@@ -11593,6 +11959,11 @@ hash = "b7762d3092d61056947b11201b9920f8defff0b3958c6d4c7985a08be0823224"
 metafile = true
 
 [[files]]
+file = "mods/cf-852665.pw.toml"
+hash = "20250729f2c71f9f774455e42297bd98caaa985658cb898c97b0b1a1af783b6c"
+metafile = true
+
+[[files]]
 file = "mods/cf-854949.pw.toml"
 hash = "5fcb6381116f64cc722c12e42d10eda963d4228462bb317a05e5224244b2ee08"
 metafile = true
@@ -11743,6 +12114,11 @@ hash = "bc52a6ef859d26ddb6dddc31cba908c7b03627c11d0057477ac7560ca574b1d4"
 metafile = true
 
 [[files]]
+file = "mods/cf-953637.pw.toml"
+hash = "98e9ee0c3cf08e3f898d3dedb92777f17f3969dfd0b6f95b4ac64764be9958b0"
+metafile = true
+
+[[files]]
 file = "mods/cf-955399.pw.toml"
 hash = "f115bd5cab72bfb8e682b5b0e4aec7b42515c2704ea2cf55bdf58980dd3590c8"
 metafile = true
@@ -11831,15 +12207,15 @@ hash = "181ff359dd36d6c36f784cc49430d73bbef9accc7d4e6d574ea491d574d13c23"
 
 [[files]]
 file = "mods/pack_epicfight-1.0.0.jar"
-hash = "b6e08f83d88ebeea0d0467a66465766e09a69328f011844733432d21bcc5a652"
+hash = "c398f4cff7dd65648ca8558482f6b076979396ceae464a255ebbf6aa2b022b45"
 
 [[files]]
 file = "mods/pack_french-1.0.0.jar"
-hash = "814695ddf97b5fa79ed26ab454b8abcd1d87e177d49bf6e567bad7f684099a30"
+hash = "fafc639d125ad62ac6c70f2d65328050b002769087458fdf50b123cdb5f2c86f"
 
 [[files]]
 file = "mods/pack_pets-1.0.0.jar"
-hash = "fb5675437abb039e3e460d5537e9005af8f1bff49a39bb30a8cfb38605d53b93"
+hash = "6023a04c76aa2b40492c96c0aef6ca6f49ca7b8e8024a98bd388a67a31483b50"
 
 [[files]]
 file = "mods/pack_ponders-1.0.0.jar"
@@ -11855,7 +12231,7 @@ hash = "20e5d7d014ce952c5b37cf46addc0365f458b7b7902dcce5cecb803a78ffdbe9"
 
 [[files]]
 file = "mods/pack_tooltips-1.0.0.jar"
-hash = "569c788fdac3a62546a3059f1a7fe8f969ba866915406144fec725d163c9491b"
+hash = "44ed1c4643c255b96995aeef803ad1c41b0b0e83a9c0f482097fa7218ab59e29"
 
 [[files]]
 file = "mods/pack_unify-1.0.0.jar"
@@ -11895,7 +12271,7 @@ hash = "792410bd133e87bea290681226c99be19cf5aaaf1e683e589a8350fdd89fb48b"
 
 [[files]]
 file = "mods/voxelshiftfix-1.0.0.jar"
-hash = "37cba9ab9c18a8901d694cb52732c86f16a26d9f0cdc2b067e4f70473e38d577"
+hash = "ce6f51d6be39e1606a901b45e4176a450fa89086d7e7bf007abca6c9003f6358"
 
 [[files]]
 file = "mods/weaponryfix-1.0.0.jar"
@@ -11903,7 +12279,7 @@ hash = "e0f50bd9b151c60c0e85d63983b4ab73e3bc07b0cbdcdc683403506eb287759d"
 
 [[files]]
 file = "options.txt"
-hash = "6da194c0128778af8a434a117b1064502a55dc62398272fdec96526c039e115b"
+hash = "ebf41cd1684bee73dcda3088c074d78b7963ced9db2901e826dcdd14aac78e1c"
 preserve = true
 
 [[files]]

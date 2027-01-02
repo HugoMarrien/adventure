@@ -15,6 +15,12 @@
    "maxCount": 6
   },
   {
+   "type": "mutantmonsters:mutant_zombie",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "naturalist:bird",
    "weight": 10,
    "minCount": 3,

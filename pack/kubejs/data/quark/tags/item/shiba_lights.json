@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:bioluminescent_torch",
+      "required": false
+    },
+    {
+      "id": "aether:ambrosium_torch",
+      "required": false
+    }
+  ]
+}

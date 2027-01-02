@@ -81,6 +81,38 @@
    "required": false
   },
   {
+   "id": "dungeons_arise:abandoned_temple",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:fishing_hut",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:illager_campsite",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:illager_windmill",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:jungle_tree_house",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:mushroom_house",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:small_blimp",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise_seven_seas:small_yacht",
+   "required": false
+  },
+  {
    "id": "edo_japan:mini_cemetary",
    "required": false
   },

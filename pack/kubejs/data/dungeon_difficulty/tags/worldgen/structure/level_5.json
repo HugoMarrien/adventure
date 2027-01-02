@@ -29,6 +29,10 @@
    "required": false
   },
   {
+   "id": "fdbosses:geburah_arena",
+   "required": false
+  },
+  {
    "id": "hellish_trials:nether_trial",
    "required": false
   },

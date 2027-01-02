@@ -1,0 +1,8 @@
+name = "QuarkCompat1.0.zip"
+filename = "QuarkCompat1.0.zip"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ad91b83b6a3e30c75e5f839dc4d5e4970e934c72d53acaf420f88458401c9640"
+url = "https://cdn.modrinth.com/data/yx1xISnW/versions/rjmEc735/QuarkCompat1.0.zip"

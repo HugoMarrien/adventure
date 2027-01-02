@@ -85,6 +85,54 @@
    "required": false
   },
   {
+   "id": "dungeons_arise:bandit_towers",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:bandit_village",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:illager_corsair",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:illager_galley",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:mining_complex",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:mining_system",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:mushroom_mines",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:mushroom_village",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:undead_pirate_ship",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise_seven_seas:corsair_corvette",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise_seven_seas:pirate_junk",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise_seven_seas:unicorn_galleon",
+   "required": false
+  },
+  {
    "id": "edo_japan:kofun",
    "required": false
   },
@@ -166,6 +214,10 @@
   },
   {
    "id": "olympusmythology:celestial_parthenon",
+   "required": false
+  },
+  {
+   "id": "rpgstructures:mage_guild",
    "required": false
   },
   {

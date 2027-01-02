@@ -110,6 +110,18 @@
    "required": false
   },
   {
+   "id": "dungeons_arise:greenwood_pub",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:merchant_campsite",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:monastery",
+   "required": false
+  },
+  {
    "id": "edo_japan:samurai_house",
    "required": false
   },
@@ -215,6 +227,26 @@
   },
   {
    "id": "minecraft:village_taiga",
+   "required": false
+  },
+  {
+   "id": "seadwellers:axolotl_seadwellers",
+   "required": false
+  },
+  {
+   "id": "seadwellers:collector_seadwellers",
+   "required": false
+  },
+  {
+   "id": "seadwellers:dragon_seadwellers",
+   "required": false
+  },
+  {
+   "id": "seadwellers:ice_seadwellers",
+   "required": false
+  },
+  {
+   "id": "seadwellers:seadwellers",
    "required": false
   },
   {

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexsmobs:music_disc_thime",
+      "required": false
+    }
+  ]
+}

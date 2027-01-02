@@ -9,6 +9,12 @@
    "maxCount": 2
   },
   {
+   "type": "mutantmonsters:mutant_skeleton",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "tfascension:lantern_moth",
    "weight": 10,
    "minCount": 2,

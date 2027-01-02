@@ -59,7 +59,7 @@
 		{
 			id: "3319D4876AB8ABB3"
 			x: 10.510000000000002d
-			y: 9.5d
+			y: 11.0d
 			width: 5.78d
 			height: 0.7d
 			rotation: 0.0d
@@ -189,6 +189,38 @@
 			x: 44.7d
 			y: 13.0d
 			width: 8.16d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "32E865727A848AC1"
+			x: 54.010000000000005d
+			y: 0.0d
+			width: 6.460000000000001d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "1652EE28085B5332"
+			x: 53.5d
+			y: 6.5d
+			width: 5.44d
 			height: 0.7d
 			rotation: 0.0d
 			image: "minecraft:textures/block/black_concrete.png"
@@ -1100,7 +1132,7 @@
 		{
 			id: "189EA5ADD1ED7C6D"
 			x: 8.120000000000001d
-			y: 5.0625d
+			y: 7.03125d
 			icon: {
 				id: "supplementaries:way_sign_oak"
 			}
@@ -1736,9 +1768,46 @@
 			]
 		}
 		{
+			id: "14233D8305D329E6"
+			x: 9.620000000000001d
+			y: 9.0d
+			dependencies: [
+				"189EA5ADD1ED7C6D"
+			]
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			tasks: [
+				{
+					id: "3DE1FFBBBDF4A43A"
+					type: "structure"
+					structure: "rpgstructures:mage_guild"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1096251947C66B9A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "11461632D87BEEDA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 16
+				}
+			]
+		}
+		{
 			id: "3DD8D0FF1679C741"
 			x: 8.120000000000001d
-			y: 11.75d
+			y: 13.25d
 			shape: "gear"
 			size: 1.5d
 			tasks: [
@@ -1771,7 +1840,7 @@
 		{
 			id: "3008FF4276EC3DF3"
 			x: 9.620000000000001d
-			y: 11.0d
+			y: 12.5d
 			dependencies: [
 				"3DD8D0FF1679C741"
 			]
@@ -1827,7 +1896,7 @@
 		{
 			id: "3960A37FB2E93459"
 			x: 11.120000000000001d
-			y: 11.0d
+			y: 12.5d
 			dependencies: [
 				"3008FF4276EC3DF3"
 			]
@@ -1859,7 +1928,7 @@
 		{
 			id: "10492436F9ED5022"
 			x: 12.620000000000001d
-			y: 11.0d
+			y: 12.5d
 			dependencies: [
 				"3960A37FB2E93459"
 			]
@@ -1894,7 +1963,7 @@
 		{
 			id: "11EC92E0AC7C6308"
 			x: 9.620000000000001d
-			y: 12.5d
+			y: 14.0d
 			dependencies: [
 				"3DD8D0FF1679C741"
 			]
@@ -1930,7 +1999,7 @@
 		{
 			id: "171D2C841ED2D3B2"
 			x: 11.120000000000001d
-			y: 12.5d
+			y: 14.0d
 			dependencies: [
 				"11EC92E0AC7C6308"
 			]
@@ -1968,7 +2037,7 @@
 		{
 			id: "1A0E19415CA68B55"
 			x: 12.620000000000001d
-			y: 12.5d
+			y: 14.0d
 			dependencies: [
 				"171D2C841ED2D3B2"
 			]
@@ -2045,7 +2114,7 @@
 		{
 			id: "130F47404250C751"
 			x: 14.120000000000001d
-			y: 12.5d
+			y: 14.0d
 			dependencies: [
 				"1A0E19415CA68B55"
 			]
@@ -4628,6 +4697,696 @@
 					id: "1274ABC2882122D1"
 					type: "random"
 					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1E5EB33CC76AFCF2"
+			x: 51.28d
+			y: 3.375d
+			tags: [
+				"any_task"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			tasks: [
+				{
+					id: "3C098C91498DCD50"
+					type: "structure"
+					structure: "dungeons_arise:fishing_hut"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "107B9CF56D85A362"
+					type: "structure"
+					structure: "dungeons_arise:wishing_well"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3F9B0FF18D8FB0C2"
+					type: "structure"
+					structure: "dungeons_arise:jungle_tree_house"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "35E75C0682FEE298"
+					type: "structure"
+					structure: "dungeons_arise:bathhouse"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3BCEFA88DCFEB8E3"
+					type: "structure"
+					structure: "dungeons_arise:abandoned_temple"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1DE6B09BC51964B6"
+					type: "structure"
+					structure: "dungeons_arise:lighthouse"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "37AFFE48E94F0A01"
+					type: "structure"
+					structure: "dungeons_arise:merchant_campsite"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "35EB214C00A1C8CC"
+					type: "structure"
+					structure: "dungeons_arise:greenwood_pub"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "138FB70A5E03C485"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "3DE0E813AC29C3EB"
+					type: "random"
+					table_id: 3579820835840404850L
+				}
+			]
+		}
+		{
+			id: "171D0FE6C4C19972"
+			x: 52.78d
+			y: 2.25d
+			dependencies: [
+				"1E5EB33CC76AFCF2"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:crossbow"
+			}
+			tasks: [
+				{
+					id: "3CA00252D8A19EB3"
+					type: "structure"
+					structure: "dungeons_arise:bandit_village"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "125D66F6423FC13F"
+					type: "structure"
+					structure: "dungeons_arise:bandit_towers"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "35A474BD494D2B58"
+					type: "structure"
+					structure: "dungeons_arise:illager_campsite"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1FB60123700B5069"
+					type: "structure"
+					structure: "dungeons_arise:illager_fort"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "355F0FE89A9FD575"
+					type: "structure"
+					structure: "dungeons_arise:illager_windmill"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35D5F4A64AE17409"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "30C064DD68DAAC50"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "15D9EDAC2A88A02A"
+			x: 54.28d
+			y: 1.5d
+			dependencies: [
+				"171D0FE6C4C19972"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:phantom_membrane"
+			}
+			tasks: [
+				{
+					id: "3175EA17BF63EE0E"
+					type: "structure"
+					structure: "dungeons_arise:heavenly_rider"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "37248DF04ADDDD05"
+					type: "structure"
+					structure: "dungeons_arise:heavenly_conqueror"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3A2DB52B928C7047"
+					type: "structure"
+					structure: "dungeons_arise:heavenly_challenger"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "19DCBD3A58D133A6"
+					type: "structure"
+					structure: "dungeons_arise:small_blimp"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "13ED52955261AAC4"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "17A4710E45FCF1EC"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "1E122254278C45D9"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:feather"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "14FD9D487CE97DAF"
+			x: 54.28d
+			y: 3.0d
+			dependencies: [
+				"171D0FE6C4C19972"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:minecart"
+			}
+			tasks: [
+				{
+					id: "13213FA1F54B169E"
+					type: "structure"
+					structure: "dungeons_arise:mining_complex"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3049BF486E876F16"
+					type: "structure"
+					structure: "dungeons_arise:scorched_mines"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "3A7ED70811752619"
+					type: "structure"
+					structure: "dungeons_arise:mushroom_mines"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "15F2BFA9A18807D0"
+					type: "structure"
+					structure: "dungeons_arise:foundry"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "158471CD0AD5F380"
+					type: "structure"
+					structure: "dungeons_arise:mechanical_nest"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1D6114271188830A"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "13723F3F64EF1D64"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "1BA10617FCD200CE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:torch"
+					}
+					count: 64
+				}
+			]
+		}
+		{
+			id: "31FDD3B86953793A"
+			x: 55.78d
+			y: 1.5d
+			dependencies: [
+				"15D9EDAC2A88A02A"
+				"14FD9D487CE97DAF"
+			]
+			dependency_requirement: "one_completed"
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			tasks: [
+				{
+					id: "17176790E00FD818"
+					type: "structure"
+					structure: "dungeons_arise:keep_kayra"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "14C1BBF51DF85B9C"
+					type: "structure"
+					structure: "dungeons_arise:shiraz_palace"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1EC6B55B6549FD36"
+					type: "structure"
+					structure: "dungeons_arise:coliseum"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1DF4D442D4B09FC0"
+					type: "structure"
+					structure: "dungeons_arise:infested_temple"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "38D9007A86B456ED"
+					type: "structure"
+					structure: "dungeons_arise:plague_asylum"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "37C2BAC879CE7173"
+					type: "structure"
+					structure: "dungeons_arise:thornborn_towers"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "36CA53B67F40D2A4"
+					type: "structure"
+					structure: "dungeons_arise:kisegi_sanctuary"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1C681F9D71770C63"
+					type: "structure"
+					structure: "dungeons_arise:monastery"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "30E1B0B6556D0360"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1B07F8D4A227533A"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "1485598E66E9DB04"
+			x: 52.78d
+			y: 4.5d
+			dependencies: [
+				"1E5EB33CC76AFCF2"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:oak_boat"
+			}
+			tasks: [
+				{
+					id: "3CF06D7DA4FE1570"
+					type: "structure"
+					structure: "dungeons_arise_seven_seas:unicorn_galleon"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1CDAEE64C29F9005"
+					type: "structure"
+					structure: "dungeons_arise_seven_seas:pirate_junk"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "19F4AB2760B3E8E6"
+					type: "structure"
+					structure: "dungeons_arise_seven_seas:small_yacht"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1C0EAC2B64FA302D"
+					type: "structure"
+					structure: "dungeons_arise_seven_seas:victory_frigate"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "307D3F6104FEC865"
+					type: "structure"
+					structure: "dungeons_arise_seven_seas:corsair_corvette"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3FF1FE9AEDD7CB0F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3FFD9A831D8AF0B7"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+			]
+		}
+		{
+			id: "1D40E4F2D397C33D"
+			x: 51.28d
+			y: 8.0d
+			tags: [
+				"any_task"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "seadwellers:aquamarine"
+			}
+			tasks: [
+				{
+					id: "37B0025A3DECD564"
+					icon: {
+						id: "seadwellers:mermorph_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "seadwellers:mermorph"
+					timer: 10L
+				}
+				{
+					id: "32D22D66E0637CA8"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "seadwellers:aquamarine"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1952849F6176FB0F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "102C334978DB7779"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cod"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "10782EAED6542F64"
+			x: 52.78d
+			y: 8.0d
+			dependencies: [
+				"1D40E4F2D397C33D"
+			]
+			tags: [
+				"any_task"
+			]
+			icon: {
+				id: "minecraft:sea_lantern"
+			}
+			tasks: [
+				{
+					id: "118F1A1DEA2025E6"
+					type: "structure"
+					structure: "seadwellers:seadwellers"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "1D7CBDC7A9FDCC2C"
+					type: "structure"
+					structure: "seadwellers:ice_seadwellers"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "195B963FAA37F9E8"
+					type: "structure"
+					structure: "seadwellers:axolotl_seadwellers"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+				{
+					id: "10593D4CF6393F68"
+					type: "structure"
+					structure: "seadwellers:collector_seadwellers"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "11B8C4FFA79ED2B0"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "11D421443299B9FA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "seadwellers:aquamarine"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "16EB25642BA9EF16"
+			x: 54.28d
+			y: 8.0d
+			dependencies: [
+				"10782EAED6542F64"
+			]
+			icon: {
+				id: "seadwellers:depth_ingot"
+			}
+			tasks: [
+				{
+					id: "158173874F8A22D3"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "seadwellers:depth_ingot"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3293F586B0F80012"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3A684E9405F4E6AE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "seadwellers:aquamarine"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "11646CA032BF05D8"
+			x: 55.78d
+			y: 8.0d
+			dependencies: [
+				"16EB25642BA9EF16"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			tasks: [
+				{
+					id: "16444FF56FB42437"
+					type: "structure"
+					structure: "seadwellers:dragon_seadwellers"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1F65BC799F334A44"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3BBC663A2BD242E8"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cod"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3D8B425D9954BD46"
+			x: 57.28d
+			y: 8.0d
+			dependencies: [
+				"11646CA032BF05D8"
+			]
+			shape: "gear"
+			size: 1.5d
+			hide_until_deps_complete: true
+			icon: {
+				id: "seadwellers:deph_upgrade"
+			}
+			tasks: [
+				{
+					id: "352774D67FE8F449"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "seadwellers:deph_upgrade"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1A20E3B9D2A17019"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "3A8352D07317C294"
+					type: "random"
+					table_id: 1868593877785537545L
 				}
 			]
 		}

@@ -456,6 +456,38 @@
 			text_h_align: "center"
 			text_v_align: "middle"
 		}
+		{
+			id: "3BBE0E9DA9F643A8"
+			x: 116.29d
+			y: 0.0d
+			width: 9.180000000000001d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
+		{
+			id: "1E7D5F46406745C9"
+			x: 116.12d
+			y: 8.0d
+			width: 8.84d
+			height: 0.7d
+			rotation: 0.0d
+			image: "minecraft:textures/block/black_concrete.png"
+			alpha: 110
+			order: -1
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_h_align: "center"
+			text_v_align: "middle"
+		}
 	]
 	order_index: 5
 	progression_mode: "flexible"
@@ -11066,6 +11098,589 @@
 					id: "19B0887E84FE539F"
 					type: "xp"
 					xp: 400
+				}
+			]
+		}
+		{
+			id: "161BAF781F1DB109"
+			x: 112.2d
+			y: 3.75d
+			tags: [
+				"any_task"
+			]
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "mutantmonsters:hulk_hammer"
+			}
+			tasks: [
+				{
+					id: "3A48FC4153F306CB"
+					icon: {
+						id: "mutantmonsters:mutant_zombie_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "mutantmonsters:mutant_zombie"
+					timer: 10L
+				}
+				{
+					id: "388B12510780CCBD"
+					icon: {
+						id: "mutantmonsters:mutant_skeleton_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "mutantmonsters:mutant_skeleton"
+					timer: 10L
+				}
+				{
+					id: "17534E6C2C0B1D9E"
+					icon: {
+						id: "mutantmonsters:mutant_creeper_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "mutantmonsters:mutant_creeper"
+					timer: 10L
+				}
+				{
+					id: "1B60D081F8B6619D"
+					icon: {
+						id: "mutantmonsters:mutant_enderman_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "mutantmonsters:mutant_enderman"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "1650717C78FCA345"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "1D5B0A58964A150C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:arrow"
+					}
+					count: 32
+				}
+				{
+					id: "1F5EFBCED9A12DDA"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3B4CA5838346E882"
+			x: 113.7d
+			y: 1.5d
+			dependencies: [
+				"161BAF781F1DB109"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "37341FA3C20B4A67"
+					icon: {
+						id: "mutantmonsters:mutant_zombie_spawn_egg"
+					}
+					type: "kill"
+					entity: "mutantmonsters:mutant_zombie"
+					value: 1L
+					tags: [
+						"shared"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1B333F2D6508212C"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "16E43ED154B6449B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:flint_and_steel"
+					}
+				}
+				{
+					id: "3110151BF65D9450"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "338902DB2BD4CD00"
+			x: 113.7d
+			y: 3.0d
+			dependencies: [
+				"161BAF781F1DB109"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "16A847DAA0D7F278"
+					icon: {
+						id: "mutantmonsters:mutant_skeleton_spawn_egg"
+					}
+					type: "kill"
+					entity: "mutantmonsters:mutant_skeleton"
+					value: 1L
+					tags: [
+						"shared"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "10F365F7710DDD09"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "32B4E070151F9621"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:shield"
+					}
+				}
+				{
+					id: "3592D4C8354E416D"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "3D9808CF36655225"
+			x: 113.7d
+			y: 4.5d
+			dependencies: [
+				"161BAF781F1DB109"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3B90C36688B49AB9"
+					icon: {
+						id: "mutantmonsters:mutant_creeper_spawn_egg"
+					}
+					type: "kill"
+					entity: "mutantmonsters:mutant_creeper"
+					value: 1L
+					tags: [
+						"shared"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3228A251EA8FA92C"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "1DF365FFF06DA7DA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:gunpowder"
+					}
+					count: 16
+				}
+				{
+					id: "1216E0C275720EDD"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "126589D9B20E92A3"
+			x: 113.7d
+			y: 6.0d
+			dependencies: [
+				"161BAF781F1DB109"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1450C19692165A6F"
+					icon: {
+						id: "mutantmonsters:mutant_enderman_spawn_egg"
+					}
+					type: "kill"
+					entity: "mutantmonsters:mutant_enderman"
+					value: 1L
+					tags: [
+						"shared"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3535B96FAF3ABDAC"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "3F79919CF21E5A9B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+				{
+					id: "11060B2D2D24604C"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			id: "34CB5806FF74A358"
+			x: 115.2d
+			y: 1.5d
+			dependencies: [
+				"3B4CA5838346E882"
+				"338902DB2BD4CD00"
+				"3D9808CF36655225"
+				"126589D9B20E92A3"
+			]
+			dependency_requirement: "one_completed"
+			optional: true
+			icon: {
+				id: "minecraft:brewing_stand"
+			}
+			tasks: [
+				{
+					id: "3512E823006D9898"
+					type: "advancement"
+					advancement: "mutantmonsters:gunpowder_spice"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "38B73C7585156246"
+					type: "random"
+					table_id: 3950237501599682451L
+				}
+				{
+					id: "199E10461F421361"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:blaze_powder"
+					}
+					count: 4
+				}
+				{
+					id: "30AAD267D8F3ECA4"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "395944D59DF22532"
+			x: 112.2d
+			y: 10.25d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "fdbosses:qliphothic_codex"
+			}
+			tasks: [
+				{
+					id: "184A2935828B0251"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "fdbosses:qliphothic_codex"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3833BB6DA141BDB7"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:ender_eye"
+					}
+					count: 2
+				}
+				{
+					id: "3945A3FD1F42020B"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "35D473F34CEDD0E0"
+			x: 113.7d
+			y: 9.5d
+			dependencies: [
+				"395944D59DF22532"
+			]
+			shape: "octagon"
+			icon: {
+				id: "fdbosses:eye_of_chesed"
+			}
+			tasks: [
+				{
+					id: "3F5ED9B844B903A1"
+					type: "structure"
+					structure: "fdbosses:chesed_arena"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3B24BF3188D1FA9E"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:diamond_axe"
+					}
+				}
+				{
+					id: "10C5325F4EB0A4C0"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "3C231A407B2CB147"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "16C99DA6D35077BD"
+			x: 115.2d
+			y: 9.5d
+			dependencies: [
+				"35D473F34CEDD0E0"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3425CAD923AF13B2"
+					type: "kill"
+					entity: "fdbosses:chesed"
+					value: 1L
+					tags: [
+						"shared"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3CA7E5E261CF3F97"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "1AEC54DD01472C28"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+		{
+			id: "3B3614A6AD7DCAB6"
+			x: 113.7d
+			y: 11.0d
+			dependencies: [
+				"395944D59DF22532"
+			]
+			shape: "octagon"
+			icon: {
+				id: "fdbosses:eye_of_malkuth"
+			}
+			tasks: [
+				{
+					id: "1C11C02ED47C66F1"
+					type: "structure"
+					structure: "fdbosses:malkuth_arena"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3D004ADED5F98CDC"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+				{
+					id: "3497874C8D79F63C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+				{
+					id: "16C82FA525D35E0B"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "1180F6BF154D2ED6"
+			x: 115.2d
+			y: 11.0d
+			dependencies: [
+				"3B3614A6AD7DCAB6"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "38423872BF128CA3"
+					type: "kill"
+					entity: "fdbosses:malkuth"
+					value: 1L
+					tags: [
+						"shared"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "30040B23F923649E"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+				{
+					id: "11B74FD4DBA9852C"
+					type: "xp"
+					xp: 600
+				}
+			]
+		}
+		{
+			id: "145084CDA944CABC"
+			x: 116.7d
+			y: 9.5d
+			dependencies: [
+				"16C99DA6D35077BD"
+				"1180F6BF154D2ED6"
+			]
+			dependency_requirement: "one_completed"
+			shape: "octagon"
+			icon: {
+				id: "fdbosses:eye_of_geburah"
+			}
+			tasks: [
+				{
+					id: "32FE3C69A1C589D3"
+					type: "structure"
+					structure: "fdbosses:geburah_arena"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1BE9502765EC50EE"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:golden_apple"
+					}
+					count: 4
+				}
+				{
+					id: "126FBA3DC1DE304C"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:arrow"
+					}
+					count: 64
+				}
+				{
+					id: "1DD0A3A676C698D0"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			id: "3CD0DBE63CDFFD2C"
+			x: 118.2d
+			y: 9.5d
+			dependencies: [
+				"145084CDA944CABC"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "37FEB1E4E72C3008"
+					type: "kill"
+					entity: "fdbosses:geburah"
+					value: 1L
+					tags: [
+						"shared"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "332D44C5CF7B30A9"
+					type: "random"
+					table_id: 3761565154341246215L
+				}
+				{
+					id: "16C4DF14ED802445"
+					type: "xp"
+					xp: 900
 				}
 			]
 		}

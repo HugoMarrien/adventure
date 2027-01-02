@@ -90,8 +90,8 @@
 		}
 		{
 			id: "3C8C71CC36AFEEB4"
-			x: 30.520000000000003d
-			y: 8.0d
+			x: 39.52d
+			y: 0.0d
 			width: 6.800000000000001d
 			height: 0.7d
 			rotation: 0.0d
@@ -1729,8 +1729,8 @@
 		}
 		{
 			id: "3690D6E383268D78"
-			x: 27.62d
-			y: 11.75d
+			x: 36.620000000000005d
+			y: 4.5d
 			dependencies: [
 				"18AA0F8386B7566C"
 			]
@@ -1761,8 +1761,8 @@
 		}
 		{
 			id: "384C27268518B310"
-			x: 29.12d
-			y: 9.5d
+			x: 38.120000000000005d
+			y: 1.5d
 			dependencies: [
 				"3690D6E383268D78"
 			]
@@ -1794,8 +1794,8 @@
 		}
 		{
 			id: "3804A949DEDA01B9"
-			x: 29.12d
-			y: 11.0d
+			x: 38.120000000000005d
+			y: 3.0d
 			dependencies: [
 				"3690D6E383268D78"
 			]
@@ -1831,8 +1831,8 @@
 		}
 		{
 			id: "140D3FDA8E32BC99"
-			x: 29.12d
-			y: 12.5d
+			x: 38.120000000000005d
+			y: 5.25d
 			dependencies: [
 				"3690D6E383268D78"
 			]
@@ -1869,8 +1869,8 @@
 		}
 		{
 			id: "3EFF59D132D9AF73"
-			x: 30.62d
-			y: 12.5d
+			x: 39.620000000000005d
+			y: 4.5d
 			dependencies: [
 				"140D3FDA8E32BC99"
 			]
@@ -1899,9 +1899,40 @@
 			]
 		}
 		{
+			id: "32DCD623BA7B6042"
+			x: 39.620000000000005d
+			y: 6.0d
+			dependencies: [
+				"140D3FDA8E32BC99"
+			]
+			shape: "octagon"
+			size: 1.5d
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			tasks: [
+				{
+					id: "3345C03CA5CD6C79"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "16DB8091F5DA54DD"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "140FE7BDA5E0626C"
+					type: "random"
+					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
 			id: "3C9D9CF294F2B89E"
-			x: 32.120000000000005d
-			y: 12.5d
+			x: 41.120000000000005d
+			y: 4.5d
 			dependencies: [
 				"3EFF59D132D9AF73"
 			]
@@ -1930,8 +1961,8 @@
 		}
 		{
 			id: "3D6FFA27A7F98156"
-			x: 29.12d
-			y: 14.0d
+			x: 38.120000000000005d
+			y: 7.5d
 			dependencies: [
 				"3690D6E383268D78"
 			]

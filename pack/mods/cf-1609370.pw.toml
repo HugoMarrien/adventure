@@ -1,0 +1,12 @@
+name = "Box of Structures: Legendary Monsters"
+filename = "boslm-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9d75e3c4a00b7eb930a45e035e52dbed413bbf6a6338842f45a7eac3ec601d84"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8960344
+project-id = 1609370

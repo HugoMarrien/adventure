@@ -13,7 +13,7 @@
 [balance]
 	#Pets that already grow by themselves (age, modules, config). Their level bonus gives the same amount of health and
 	#damage as it would to a pet of the reference strength below, instead of multiplying their grown strength
-	petsWithOwnGrowth = ["iceandfire:fire_dragon", "iceandfire:ice_dragon", "iceandfire:lightning_dragon", "createmechanicalcompanion:custom_wolf", "aether_dragon:tamed_aetherdragon"]
+	petsWithOwnGrowth = ["iceandfire:fire_dragon", "iceandfire:ice_dragon", "iceandfire:lightning_dragon", "createmechanicalcompanion:custom_wolf", "aether_dragon:tamed_aetherdragon", "cnb:yeti"]
 	# Default: 40.0
 	# Range: 1.0 ~ 1000.0
 	referenceHealth = 40.0

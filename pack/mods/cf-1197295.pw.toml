@@ -1,0 +1,8 @@
+name = "Creatures and Beasts: Continued"
+filename = "CNB-1.21.1-neoforge-1.7.20.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "57a02da6f596e40d12a3786a3ffe1e9858f4a58df883f17bc20eb1c02be783f2"
+url = "https://edge.forgecdn.net/files/9839/778/CNB-1.21.1-neoforge-1.7.20.jar"

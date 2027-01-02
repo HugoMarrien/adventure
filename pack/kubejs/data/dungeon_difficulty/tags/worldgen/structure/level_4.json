@@ -45,6 +45,30 @@
    "required": false
   },
   {
+   "id": "dungeons_arise:aviary",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:heavenly_challenger",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:heavenly_conqueror",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:keep_kayra",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:kisegi_sanctuary",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:shiraz_palace",
+   "required": false
+  },
+  {
    "id": "ec_ad:obsidiceratops",
    "required": false
   },
@@ -90,6 +114,14 @@
   },
   {
    "id": "faerithia:scorched_library",
+   "required": false
+  },
+  {
+   "id": "fdbosses:chesed_arena",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_arena",
    "required": false
   },
   {

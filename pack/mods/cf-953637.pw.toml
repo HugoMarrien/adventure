@@ -1,0 +1,8 @@
+name = "When Dungeons Arise - Seven Seas"
+filename = "DungeonsAriseSevenSeas-1.21.x-1.0.4-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "549040fbd81d1b33aea38681109685e86d63985785246a831112c4ba5740d2df"
+url = "https://cdn.modrinth.com/data/ZsrrjDbP/versions/erk04BGa/DungeonsAriseSevenSeas-1.21.x-1.0.4-neoforge.jar"

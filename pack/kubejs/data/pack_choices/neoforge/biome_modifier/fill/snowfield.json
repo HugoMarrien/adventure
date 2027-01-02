@@ -57,6 +57,30 @@
    "maxCount": 4
   },
   {
+   "type": "mutantmonsters:mutant_creeper",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "mutantmonsters:mutant_enderman",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "mutantmonsters:mutant_zombie",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "mutantmonsters:mutant_skeleton",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "naturalist:rat",
    "weight": 10,
    "minCount": 1,

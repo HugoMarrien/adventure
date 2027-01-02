@@ -1,0 +1,209 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cataclysm:amethyst_cluster_projectile",
+      "required": false
+    },
+    {
+      "id": "cataclysm:blazing_bone",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ender_guardian_bullet",
+      "required": false
+    },
+    {
+      "id": "cataclysm:flare_bomb",
+      "required": false
+    },
+    {
+      "id": "cataclysm:phantom_arrow",
+      "required": false
+    },
+    {
+      "id": "cataclysm:lava_bomb",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ignis_fireball",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ignis_abyss_fireball",
+      "required": false
+    },
+    {
+      "id": "cataclysm:abyss_orb",
+      "required": false
+    },
+    {
+      "id": "cataclysm:poison_dart",
+      "required": false
+    },
+    {
+      "id": "cataclysm:lightning_spear",
+      "required": false
+    },
+    {
+      "id": "cataclysm:lionfish_spike",
+      "required": false
+    },
+    {
+      "id": "cataclysm:urchin_spike",
+      "required": false
+    },
+    {
+      "id": "cataclysm:wither_missile",
+      "required": false
+    },
+    {
+      "id": "cataclysm:wither_howitzer",
+      "required": false
+    },
+    {
+      "id": "cataclysm:wither_homing_missile",
+      "required": false
+    },
+    {
+      "id": "cataclysm:coral_spear",
+      "required": false
+    },
+    {
+      "id": "cataclysm:void_scatter_arrow",
+      "required": false
+    },
+    {
+      "id": "cataclysm:void_shard",
+      "required": false
+    },
+    {
+      "id": "cataclysm:void_howitzer",
+      "required": false
+    },
+    {
+      "id": "cataclysm:sandstorm_projectile",
+      "required": false
+    },
+    {
+      "id": "alexscaves:burrowing_arrow",
+      "required": false
+    },
+    {
+      "id": "alexscaves:dark_arrow",
+      "required": false
+    },
+    {
+      "id": "alexscaves:seeking_arrow",
+      "required": false
+    },
+    {
+      "id": "alexscaves:frostmint_spear",
+      "required": false
+    },
+    {
+      "id": "alexscaves:limestone_spear",
+      "required": false
+    },
+    {
+      "id": "alexscaves:gumball",
+      "required": false
+    },
+    {
+      "id": "alexscaves:spinning_peppermint",
+      "required": false
+    },
+    {
+      "id": "alexscaves:thrown_ice_cream_scoop",
+      "required": false
+    },
+    {
+      "id": "alexscaves:thrown_waste_drum",
+      "required": false
+    },
+    {
+      "id": "alexscaves:ink_bomb",
+      "required": false
+    },
+    {
+      "id": "alexscaves:soda_bottle_rocket",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:enderiophage_rocket",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:ice_shard",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:mud_ball",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:pollen_ball",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:sand_shot",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:shark_tooth_arrow",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:tossed_item",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:dart",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:boulder_projectile",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:earth_spike",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:ice_ball",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:poison_ball",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bomb",
+      "required": false
+    },
+    {
+      "id": "supplementaries:brick_projectile",
+      "required": false
+    },
+    {
+      "id": "supplementaries:cannonball",
+      "required": false
+    },
+    {
+      "id": "supplementaries:rope_arrow",
+      "required": false
+    },
+    {
+      "id": "quark:torch_arrow",
+      "required": false
+    },
+    {
+      "id": "quark:flamerang",
+      "required": false
+    },
+    {
+      "id": "quark:pickarang",
+      "required": false
+    }
+  ]
+}

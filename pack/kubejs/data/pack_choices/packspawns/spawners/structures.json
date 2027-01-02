@@ -444,6 +444,112 @@
    }
   },
   {
+   "template": "dungeons_arise:",
+   "from": "minecraft:skeleton",
+   "keep": 6,
+   "add": {
+    "minecraft:stray": 1,
+    "born_in_chaos_v1:decrepit_skeleton": 2,
+    "born_in_chaos_v1:baby_skeleton": 1
+   }
+  },
+  {
+   "template": "dungeons_arise:",
+   "from": "minecraft:husk",
+   "keep": 6,
+   "add": {
+    "born_in_chaos_v1:decaying_zombie": 2,
+    "minecraft:zombie": 1
+   }
+  },
+  {
+   "template": "dungeons_arise:",
+   "from": "minecraft:zombie",
+   "keep": 6,
+   "add": {
+    "born_in_chaos_v1:decaying_zombie": 2,
+    "born_in_chaos_v1:barrel_zombie": 1
+   }
+  },
+  {
+   "template": "dungeons_arise_seven_seas:",
+   "from": "minecraft:skeleton",
+   "keep": 6,
+   "add": {
+    "minecraft:stray": 1,
+    "born_in_chaos_v1:decrepit_skeleton": 2,
+    "born_in_chaos_v1:baby_skeleton": 1
+   }
+  },
+  {
+   "template": "dungeons_arise_seven_seas:",
+   "from": "minecraft:husk",
+   "keep": 6,
+   "add": {
+    "born_in_chaos_v1:decaying_zombie": 2,
+    "minecraft:zombie": 1
+   }
+  },
+  {
+   "template": "dungeons_arise_seven_seas:",
+   "from": "minecraft:zombie",
+   "keep": 6,
+   "add": {
+    "born_in_chaos_v1:decaying_zombie": 2,
+    "born_in_chaos_v1:barrel_zombie": 1
+   }
+  },
+  {
+   "template": "dungeons_arise:",
+   "from": "minecraft:wither_skeleton",
+   "keep": 7,
+   "add": {
+    "wom:evil_skeleton": 1
+   }
+  },
+  {
+   "template": "dungeons_arise:",
+   "from": "minecraft:cave_spider",
+   "keep": 6,
+   "add": {
+    "minecraft:spider": 1,
+    "born_in_chaos_v1:baby_spider": 2
+   }
+  },
+  {
+   "template": "boslm:",
+   "from": "minecraft:stray",
+   "keep": 6,
+   "add": {
+    "hollowmarch:frozen_zombie": 2,
+    "minecraft:skeleton": 1
+   }
+  },
+  {
+   "template": "boslm:",
+   "from": "minecraft:zombie",
+   "keep": 5,
+   "add": {
+    "hollowmarch:frozen_zombie": 2
+   }
+  },
+  {
+   "template": "boslm:",
+   "from": "minecraft:skeleton",
+   "keep": 6,
+   "add": {
+    "born_in_chaos_v1:decrepit_skeleton": 2
+   }
+  },
+  {
+   "template": "boslm:",
+   "from": "minecraft:cave_spider",
+   "keep": 6,
+   "add": {
+    "born_in_chaos_v1:baby_spider": 2
+   }
+  },
+  {
    "code": "MineshaftPieces",
    "from": "minecraft:cave_spider",
    "keep": 6,

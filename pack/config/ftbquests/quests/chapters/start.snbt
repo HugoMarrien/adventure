@@ -476,11 +476,12 @@
 		}
 		{
 			id: "1988C53DE5659022"
-			x: 14.72d
-			y: 3.0d
+			x: 19.22d
+			y: 1.5d
 			dependencies: [
 				"3A299D836ACCCB2A"
 			]
+			hide_dependency_lines: true
 			optional: true
 			icon: {
 				components: {
@@ -521,12 +522,11 @@
 		}
 		{
 			id: "14E21B65198E4C90"
-			x: 16.22d
+			x: 14.72d
 			y: 3.0d
 			dependencies: [
 				"3A299D836ACCCB2A"
 			]
-			hide_dependency_lines: true
 			optional: true
 			tasks: [
 				{
@@ -557,7 +557,7 @@
 		}
 		{
 			id: "146AC350DFBF4A43"
-			x: 17.72d
+			x: 16.22d
 			y: 3.0d
 			dependencies: [
 				"3A299D836ACCCB2A"
@@ -603,11 +603,12 @@
 		}
 		{
 			id: "3E2189DCE3DF5E72"
-			x: 14.72d
-			y: 4.5d
+			x: 17.72d
+			y: 3.0d
 			dependencies: [
 				"3A299D836ACCCB2A"
 			]
+			hide_dependency_lines: true
 			optional: true
 			tasks: [
 				{
@@ -638,8 +639,8 @@
 		}
 		{
 			id: "342E59B9D23D092D"
-			x: 16.22d
-			y: 4.5d
+			x: 19.22d
+			y: 3.0d
 			dependencies: [
 				"3A299D836ACCCB2A"
 			]
@@ -674,12 +675,11 @@
 		}
 		{
 			id: "3A79E3A172DC245D"
-			x: 17.72d
+			x: 14.72d
 			y: 4.5d
 			dependencies: [
 				"3A299D836ACCCB2A"
 			]
-			hide_dependency_lines: true
 			optional: true
 			tasks: [
 				{
@@ -705,6 +705,42 @@
 						id: "minecraft:paper"
 					}
 					count: 8
+				}
+			]
+		}
+		{
+			id: "3B4EE44E2DB0C1F5"
+			x: 16.22d
+			y: 4.5d
+			dependencies: [
+				"3A299D836ACCCB2A"
+			]
+			hide_dependency_lines: true
+			optional: true
+			tasks: [
+				{
+					id: "33C2F2E96F687F53"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "fdbosses:qliphothic_codex"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "39E2C07B2EE0840D"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "1F0956BA96D0917A"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:glowstone_dust"
+					}
+					count: 4
 				}
 			]
 		}

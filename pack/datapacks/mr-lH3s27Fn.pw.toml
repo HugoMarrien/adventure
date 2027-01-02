@@ -1,0 +1,8 @@
+name = "AetherCompat1.0.zip"
+filename = "AetherCompat1.0.zip"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "76308fd76146ae88440133e91b438b468833633ffaa26e9095bb69a1b84123f3"
+url = "https://cdn.modrinth.com/data/lH3s27Fn/versions/pgdAmtEg/AetherCompat1.0.zip"

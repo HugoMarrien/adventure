@@ -9,6 +9,12 @@
    "maxCount": 4
   },
   {
+   "type": "mutantmonsters:mutant_enderman",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "betternether:naga",
    "weight": 8,
    "minCount": 3,

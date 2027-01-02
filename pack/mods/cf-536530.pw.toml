@@ -1,0 +1,8 @@
+name = "Realm RPG: Sea Dwellers"
+filename = "seadwellers-1.0.2_25.09.2026-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "4b88dcfce1f3a7c2942a724232a8af0ac76c90b22c7a271b5fefbf32eb6b1814"
+url = "https://edge.forgecdn.net/files/8971/925/seadwellers-1.0.2_25.09.2026-neoforge-1.21.1.jar"

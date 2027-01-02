@@ -151,6 +151,16 @@
 		""
 		"[\"\", {\"text\": \"> Aller à MineColonies\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0E21FB2EFB41A583\"}}]"
 	]
+	"quest.3B4EE44E2DB0C1F5.title": "Codex qliphothique"
+	"quest.3B4EE44E2DB0C1F5.quest_subtitle": "Trois boss que les armes ne peuvent pas blesser"
+	"quest.3B4EE44E2DB0C1F5.quest_desc": [
+		"Toutes les attaques de Chesed, Malkuth et Geburah, et comment vaincre chacun d'eux sans épée."
+		"Un livre, quatre bûches et quatre &6poudres de glowstone&r. Vous en recevez aussi un la première fois que vous touchez le sceau d'une de leurs arènes."
+		""
+		"[\"\", {\"text\": \"> Voir la recette : Codex qliphothique\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:fdbosses:qliphothic_codex\"}}]"
+		""
+		"[\"\", {\"text\": \"> Qliphoth : les trois déchus\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"395944D59DF22532\"}}]"
+	]
 	"task.182BC568BC528791.title": "J'y ferai attention en route"
 	"quest.1B63BE79012B0F38.title": "Des livres pour plus tard"
 	"quest.1B63BE79012B0F38.quest_subtitle": "Chacun demande quelque chose qui vient du monde"
@@ -1356,15 +1366,22 @@
 	"quest.3EFF59D132D9AF73.title": "Voler sur une épée"
 	"quest.3EFF59D132D9AF73.quest_subtitle": "Appuyez deux fois sur Espace"
 	"quest.3EFF59D132D9AF73.quest_desc": [
-		"L'arbre de compétences &6Vol plané à l'épée&r vous permet de vous faire porter par votre épée. Apprenti coûte 1 point, Expert 5 et Maître 10. En tant que Maître, vous volez sans consommer d'endurance."
-		"Équipez-vous d'une épée, appuyez deux fois sur &6Espace&r pour décoller et maintenez la touche enfoncée pour aller plus vite. Un autre mode de vol est disponible dans &6Commandes&r : recherchez « Vol plané » et attribuez-lui une touche. Atterrissez avant que votre endurance ne soit épuisée."
+		"Grâce à la page &6Vol à l'épée&r de l'arbre de compétences, votre épée vous porte. Les trois niveaux coûtent 1, 3 et 8 points ; le troisième, accessible après une visite de l'End, vole sans consommer d'endurance."
+		"Tenez une épée, appuyez deux fois sur &6Espace&r pour décoller et maintenez la touche pour accélérer. Le vol occupe votre emplacement de mobilité : il faut choisir entre lui et des compétences comme Ascension fantôme. Atterrissez avant d'être à court d'endurance."
 	]
-	"task.13C7CCB28A995586.title": "J'ai utilisé une compétence d'épée volante"
+	"task.3345C03CA5CD6C79.title": "J'ai utilisé un pouvoir d'arme"
+	"quest.32DCD623BA7B6042.title": "Un pouvoir pour chaque arme"
+	"quest.32DCD623BA7B6042.quest_subtitle": "Héros d'autres mondes"
+	"quest.32DCD623BA7B6042.quest_desc": [
+		"Chaque type d'arme a au moins deux pouvoirs à lui : un marteau géant, un bouclier qui rebondit d'ennemi en ennemi, le temps arrêté. Ceux des épées sont à la page &6Vol à l'épée&r, ceux de toutes les autres armes à la page &6Pouvoirs d'arme&r."
+		"Sa touche est &6N&r. S'il ne se passe rien, ouvrez les Contrôles, cherchez « Pouvoir d'arme » et choisissez une touche libre. Vous ne pouvez avoir qu'un seul pouvoir prêt à la fois ; chacun indique les armes qu'il demande et s'il convient contre un seul ennemi ou plusieurs."
+	]
+	"task.13C7CCB28A995586.title": "J'ai utilisé un pouvoir d'épées volantes"
 	"quest.3C9D9CF294F2B89E.title": "Une pluie de lames"
 	"quest.3C9D9CF294F2B89E.quest_subtitle": "Le bout du chemin"
 	"quest.3C9D9CF294F2B89E.quest_desc": [
-		"Le même arbre de compétences propose des attaques avec des épées volantes : Épée de Pluie et Épée Écran pour 5 points, et deux attaques puissantes pour 20 points."
-		"Attribuez d'abord une touche à &6Sword Skill&r : ouvrez les Contrôles et cherchez « Soaring ». Gardez-la pour le moment où un boss est étourdi."
+		"La page &6Vol à l'épée&r contient aussi des attaques d'épées volantes : quatre à 3 points, et deux grandes à 8 points, après une visite de l'End."
+		"Elles utilisent la même touche que tous les pouvoirs d'arme. Gardez-les pour le moment où un boss est étourdi."
 	]
 	"task.163685D4A04C892E.title": "J'ai ouvert l'écran de détails de l'article"
 	"quest.3D6FFA27A7F98156.title": "Connaissez votre arme"
@@ -3201,6 +3218,116 @@
 		"Le second chevalier. Une &6ligne de poussière rose&r annonce sa fente : faites un pas de côté, puis frappez. Tuez celui-ci en premier."
 		"Sortez par le portail et prenez le &6Fragment du vide&r. Il permet de fabriquer du Métal du Vide chargé."
 	]
+	"task.3A48FC4153F306CB.title": "Repérez : Zombie mutant"
+	"task.388B12510780CCBD.title": "Repérez : Squelette mutant"
+	"task.17534E6C2C0B1D9E.title": "Repérez : Creeper mutant"
+	"task.1B60D081F8B6619D.title": "Repérez : Enderman mutant"
+	"quest.161BAF781F1DB109.title": "Quelque chose a mal tourné ici"
+	"quest.161BAF781F1DB109.quest_subtitle": "Les mêmes monstres, trois tailles au-dessus"
+	"quest.161BAF781F1DB109.quest_desc": [
+		"De temps en temps, un zombie, un squelette, un creeper ou un Enderman est un &6mutant&r : énorme et très difficile à bousculer. Ils vivent sur les mêmes terres que leurs petits frères, la nuit et dans les grottes, mais ils sont rares."
+		"Ils n'ont pas de barre de santé à l'écran. Regardez-les pour lire leur santé, et n'en affrontez pas un dans le noir dès votre première nuit."
+	]
+	"task.37341FA3C20B4A67.title": "Battez : Zombie mutant"
+	"quest.3B4CA5838346E882.title": "Zombie mutant"
+	"quest.3B4CA5838346E882.quest_subtitle": "150 de santé, et il se relève"
+	"quest.3B4CA5838346E882.quest_desc": [
+		"Il frappe le sol, vous projette et rugit pour appeler d'autres zombies. Quand il tombe, ce n'est pas fini : il &6se relève&r après un moment."
+		"Utilisez un &6briquet&r sur son corps pendant qu'il est au sol, et il y reste."
+		"Il laisse le &6marteau de Hulk&r. Utilisez-le au sol pour envoyer une onde de choc vers l'avant."
+	]
+	"task.16A847DAA0D7F278.title": "Battez : Squelette mutant"
+	"quest.338902DB2BD4CD00.title": "Squelette mutant"
+	"quest.338902DB2BD4CD00.quest_subtitle": "150 de santé et un arc aussi grand que vous"
+	"quest.338902DB2BD4CD00.quest_desc": [
+		"De loin, il tire plusieurs flèches à la fois : rapprochez-vous à l'abri d'un bouclier. De près, il frappe et peut vous saisir avec ses côtes."
+		"Il s'effondre en &6os que vous pouvez ramasser&r. Membres, côtes, bassin et épaulières deviennent l'armure du squelette mutant."
+		""
+		"[\"\", {\"text\": \"> Voir la recette : Plastron de squelette mutant\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:mutantmonsters:mutant_skeleton_chestplate\"}}]"
+	]
+	"task.3B90C36688B49AB9.title": "Battez : Creeper mutant"
+	"quest.3D9808CF36655225.title": "Creeper mutant"
+	"quest.3D9808CF36655225.quest_subtitle": "120 de santé, et les explosions le rendent heureux"
+	"quest.3D9808CF36655225.quest_desc": [
+		"Les explosions le soignent, alors laissez la TNT à la maison. Il vous saute dessus, lance de &6petits creepers&r et explose une dernière fois en mourant. Éloignez-vous du corps."
+		"Il laisse un &6œuf&r. Vous pouvez le ramener chez vous ; il en sortira un ami."
+		""
+		"[\"\", {\"text\": \"> Un ami à la mèche courte\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"16AC48B348CE46ED\"}}]"
+	]
+	"task.1450C19692165A6F.title": "Battez : Enderman mutant"
+	"quest.126589D9B20E92A3.title": "Enderman mutant"
+	"quest.126589D9B20E92A3.quest_subtitle": "200 de santé et trop de bras"
+	"quest.126589D9B20E92A3.quest_desc": [
+		"Comme les petits, il est paisible tant que vous ne le &6regardez&r pas et ne le frappez pas. Ensuite, il lance des blocs, se téléporte et se dédouble. Les copies meurent en un coup."
+		"Il peut laisser la &6main d'âme de l'End&r : ramassez un bloc et lancez-le, ou utilisez-la accroupi pour rejoindre l'endroit que vous regardez."
+	]
+	"task.3512E823006D9898.title": "De la poudre, des épices..."
+	"quest.34CB5806FF74A358.title": "Produit chimique X"
+	"quest.34CB5806FF74A358.quest_subtitle": "Ce qui fait un mutant"
+	"quest.34CB5806FF74A358.quest_desc": [
+		"Préparez une &6potion épaisse&r (fiole d'eau et poudre de glowstone) avec ce qu'un mutant a laissé : le marteau, la main, un éclat de creeper ou le crâne mutant."
+		"Lancez-la sur un monstre et vous obtiendrez peut-être un mutant. Ou peut-être une explosion. Sur un &6golem de neige&r, elle en crée un grand et loyal."
+	]
+	"quest.395944D59DF22532.title": "Un livre plein d'avertissements"
+	"quest.395944D59DF22532.quest_subtitle": "À lire avant, pas après"
+	"quest.395944D59DF22532.quest_desc": [
+		"Trois arènes, trois boss qu'&6aucune arme ne peut blesser&r. Épées, sorts et flèches ne leur font rien : chacun est vaincu par les machines et les règles de sa propre arène."
+		"Le &6codex qliphothique&r explique chaque attaque. Si vous n'en fabriquez pas, vous en recevez un la première fois que vous touchez le sceau d'une arène."
+		"Le combat ne commence que lorsque quelqu'un appuie sur le bouton. Venez avec des amis, de bons repas et un peu de patience."
+		""
+		"[\"\", {\"text\": \"> Voir la recette : Codex qliphothique\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:fdbosses:qliphothic_codex\"}}]"
+	]
+	"task.3F5ED9B844B903A1.title": "Visitez : Arène de Chesed"
+	"quest.35D473F34CEDD0E0.title": "La foudre sous la colline"
+	"quest.35D473F34CEDD0E0.quest_subtitle": "Un œil connaît le chemin"
+	"quest.35D473F34CEDD0E0.quest_desc": [
+		"Entourez un &6œil de l'Ender&r de sculk et vous obtenez l'&6œil de Chesed&r. Lancez-le à la Surface et suivez-le, comme les yeux qui mènent à un fort."
+		"Apportez une &6hache&r. Vous verrez pourquoi."
+		""
+		"[\"\", {\"text\": \"> Voir la recette : Œil de Chesed\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:fdbosses:eye_of_chesed\"}}]"
+	]
+	"task.3425CAD923AF13B2.title": "Battez : Chesed"
+	"quest.16C99DA6D35077BD.title": "Chesed"
+	"quest.16C99DA6D35077BD.quest_subtitle": "Dix éclairs, renvoyés à l'expéditeur"
+	"quest.16C99DA6D35077BD.quest_desc": [
+		"Ne le quittez pas des yeux : détourner le regard vous rend presque aveugle. Ses coups traversent l'armure et les boucliers, alors &6bougez&r."
+		"Quand des cristaux apparaissent sur les côtés, cassez-en un &6à la hache&r. Vous êtes alors chargé et son rayon de foudre ne peut plus vous blesser. Courez derrière un &6réflecteur de rayon&r et laissez-le tirer dessus : c'est ainsi qu'il subit des dégâts."
+		"Détruisez les &6quatre monolithes&r avant sa dernière grande frappe. S'ils sont tous debout, personne n'y survit."
+		"Il laisse le &6cœur de foudre&r, à ajouter à une arme sur un établi, et la &6sphère de phase&r, qui vous fait voler à travers les murs."
+	]
+	"task.1C11C02ED47C66F1.title": "Visitez : Arène de Malkuth"
+	"quest.3B3614A6AD7DCAB6.title": "Le feu d'un côté, la glace de l'autre"
+	"quest.3B3614A6AD7DCAB6.quest_subtitle": "Sous la mer profonde"
+	"quest.3B3614A6AD7DCAB6.quest_desc": [
+		"De la glace, du magma et un œil de l'Ender donnent l'&6œil de Malkuth&r. Il fonctionne au-dessus des &6océans profonds&r : prenez un bateau, et de quoi respirer."
+		""
+		"[\"\", {\"text\": \"> Voir la recette : Œil de Malkuth\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:fdbosses:eye_of_malkuth\"}}]"
+	]
+	"task.38423872BF128CA3.title": "Battez : Malkuth"
+	"quest.1180F6BF154D2ED6.title": "Malkuth"
+	"quest.1180F6BF154D2ED6.quest_subtitle": "Le roi qui donnait trop"
+	"quest.1180F6BF154D2ED6.quest_desc": [
+		"Vous êtes toujours vulnérable au &6feu&r ou à la &6glace&r, et votre viseur indique lequel. Cela décide aussi du &6canon&r de l'arène que vous pouvez utiliser : seulement celui de votre propre faiblesse."
+		"Les canons sont la seule chose qui le blesse. Esquivez, courez au bon canon, tirez, et recommencez."
+		"Il laisse le &6cœur de feu et de glace&r pour une arme et le &6gantelet de givrebraise&r, un grappin au très mauvais caractère."
+	]
+	"task.32FE3C69A1C589D3.title": "Visitez : Arène de Geburah"
+	"quest.145084CDA944CABC.title": "Un tribunal dans l'End"
+	"quest.145084CDA944CABC.quest_subtitle": "Le juge attend"
+	"quest.145084CDA944CABC.quest_desc": [
+		"De l'or, des briques de roche noire et un œil de l'Ender donnent l'&6œil de Geburah&r. Lancez-le dans &6l'End&r."
+		"Apportez un &6arc&r ou une arbalète, et relisez le codex."
+		""
+		"[\"\", {\"text\": \"> Voir la recette : Œil de Geburah\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:fdbosses:eye_of_geburah\"}}]"
+	]
+	"task.37FEB1E4E72C3008.title": "Battez : Geburah"
+	"quest.3CD0DBE63CDFFD2C.title": "Geburah"
+	"quest.3CD0DBE63CDFFD2C.quest_subtitle": "Ne péchez pas"
+	"quest.3CD0DBE63CDFFD2C.quest_desc": [
+		"Les écrans de l'arène montrent ce qui est &6interdit&r à cet instant. Cela peut être de sauter, de frapper ou autre chose. Commettez trop de péchés et vous mourez sur-le-champ, quelle que soit votre armure."
+		"Le juge peut pécher lui aussi, et c'est sa faiblesse. Le codex explique comment."
+		"Il laisse le &6cœur de justice&r pour votre armure et l'&6engrenage divin&r, une tourelle qui tire sur tout ce qui l'entoure, amis compris."
+	]
 	"image.11C460ACCF99A564.title": "Avant de chasser"
 	"image.34B0319340348A0A.title": "Les vieilles légendes"
 	"image.3D27A8BBA2483BD0.title": "Cataclysme : Feu, Acier et Vide"
@@ -3229,6 +3356,8 @@
 	"image.3FE0FC0E836B1009.title": "Faerithia : les deux derniers"
 	"image.3141E067E730C784.title": "Thaumaturge : Derrière le verrou"
 	"image.3DC0EFFFA03FB27E.title": "Laiton, cornes et Vide"
+	"image.3BBE0E9DA9F643A8.title": "Mutants : sauvages et démesurés"
+	"image.1E7D5F46406745C9.title": "Qliphoth : les trois déchus"
 	"chapter.1EEB7F9082E8511B.title": "Des amis de toutes formes"
 	"chapter.1EEB7F9082E8511B.chapter_subtitle": [
 		"Toutes les créatures qui peuvent devenir vôtres, du chat du village au dragon."
@@ -3663,6 +3792,15 @@
 	"quest.3DBB41A1EACDE6FB.quest_desc": [
 		"Un Lumen sur 256 est un &6Vesper&r. Dans les profondeurs de l'abîme, c'est un sur quatre. Les mêmes baies lumineuses feront l'affaire, si vos mains ne tremblent pas."
 	]
+	"task.11B70A913BFAFCD4.title": "Apprivoisez : Sporeling"
+	"quest.3B038918C025D0BC.title": "Sporeling"
+	"quest.3B038918C025D0BC.quest_subtitle": "Un champignon qui dit bonjour"
+	"quest.3B038918C025D0BC.quest_desc": [
+		"Il vit sur les &6îles champignons&r, dans les forêts noires et dans d'autres lieux humides. Donnez-lui de la &6poudre d'os&r : une chance sur trois. Les rouges du Nether mordent et ne s'apprivoisent pas."
+		"Fabriquez le &6sac à dos à Sporeling&r, portez-le, et le petit voyage sur votre dos."
+		""
+		"[\"\", {\"text\": \"> Voir la recette : Sac à dos à Sporeling\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:cnb:sporeling_backpack\"}}]"
+	]
 	"task.1B965AF0F1CCA088.title": "Apprivoisez : Gawk"
 	"quest.3EEC0D7414D308D3.title": "Gawk"
 	"quest.3EEC0D7414D308D3.quest_subtitle": "Il fixe du regard parce qu'il a faim."
@@ -3698,6 +3836,20 @@
 	"quest.303C1C21107ACA46.quest_subtitle": "Élevé à la main"
 	"quest.303C1C21107ACA46.quest_desc": [
 		"Comme l'ours-hibou : seul un &6jeune&r, nourri au &6saumon&r, sera à vous."
+	]
+	"task.1021AC0FF1A7AD54.title": "Repérez : Yéti"
+	"quest.3C30415F0E8E8E5E.title": "Un mur avec des bois"
+	"quest.3C30415F0E8E8E5E.quest_subtitle": "Blanc, large et peu friand d'inconnus"
+	"quest.3C30415F0E8E8E5E.quest_desc": [
+		"Quelque chose de grand vit dans les terres enneigées, souvent avec un petit à ses côtés. Cela frappe fort, alors regardez d'abord de loin."
+	]
+	"task.3D0F18A28714585C.title": "Apprivoisez : Yéti"
+	"quest.37BE1D6E75A652E7.title": "Yéti"
+	"quest.37BE1D6E75A652E7.quest_subtitle": "Élevez-le aux pastèques"
+	"quest.37BE1D6E75A652E7.quest_desc": [
+		"L'adulte a 120 de santé et ne peut être calmé que pour un temps, avec une &6tranche de pastèque&r. C'est le &6bébé&r que vous pouvez garder."
+		"Donnez une tranche de pastèque aux adultes, puis une au bébé, et protégez-le jusqu'à ce qu'il ait grandi. Les &6baies sucrées&r le font grandir plus vite. Si vous blessez le petit, les adultes s'en souviennent."
+		"Il combat ensuite à vos côtés et n'obéit pas à l'ordre de s'asseoir : rangez-le avec le menu des compagnons."
 	]
 	"task.3AC11B000DDB2635.title": "Apprivoisez : Canard"
 	"quest.30BBE4534D03BF67.title": "Canard"
@@ -3846,6 +3998,28 @@
 	"quest.1B0AADFC0DA746F8.quest_subtitle": "Tenez-le éloigné des cristaux."
 	"quest.1B0AADFC0DA746F8.quest_desc": [
 		"Prenez un &6œuf dans son nid et posez-le&r : le petit est à vous. Il mange de la &6viande&r et peut être monté une fois adulte."
+	]
+	"task.12358C988D232A94.title": "Repérez : Baleine de l'End"
+	"quest.3913568C747A91CA.title": "Un chant au-dessus du vide"
+	"quest.3913568C747A91CA.quest_subtitle": "Ce n'est pas une île. Ça bouge"
+	"quest.3913568C747A91CA.quest_desc": [
+		"Haut entre les îles de l'End, quelque chose de très grand nage dans le ciel vide."
+	]
+	"task.1DAEDF6AB985518E.title": "Apprivoisez : Baleine de l'End"
+	"quest.3A113CC6B6E3E6D1.title": "Baleine de l'End"
+	"quest.3A113CC6B6E3E6D1.quest_subtitle": "La façon de voler la plus lente, et la plus majestueuse"
+	"quest.3A113CC6B6E3E6D1.quest_desc": [
+		"Elle vous suit quand vous tenez des &6chorus&r. Nourrissez-la encore et encore : un fruit sur dix la convainc."
+		"Posez une &6selle&r dessus et parcourez l'End. Un clic droit accroupi enlève la selle."
+	]
+	"task.3851D41BB4FC1768.title": "Repérez : Cindershell"
+	"quest.3C8D4D6E7EAAEBDA.title": "Cindershell"
+	"quest.3C8D4D6E7EAAEBDA.quest_subtitle": "Un four à pattes"
+	"quest.3C8D4D6E7EAAEBDA.quest_desc": [
+		"Cette tortue du Nether, lente et paisible, mange les &6champignons&rcarmin ou biscornus. Fabriquez un &6four à cendres&r et faites un clic droit sur l'animal : il cuit maintenant vos objets tout en marchant."
+		"Ses éclats servent à fabriquer l'&6épée de cendres&r. Trempez la lame dans la lave pour la chauffer quelques secondes."
+		""
+		"[\"\", {\"text\": \"> Voir la recette : Four à cendres [NYI]\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:cnb:cinder_furnace\"}}]"
 	]
 	"quest.38764628D832E077.title": "Guide d'Archie"
 	"quest.38764628D832E077.quest_subtitle": "Ils n'ont pas tous disparu."
@@ -4167,6 +4341,23 @@
 	"quest.3E0823CA0D63787A.quest_subtitle": "Viande crue, pas de questions"
 	"quest.3E0823CA0D63787A.quest_desc": [
 		"Donnez-lui de la &6viande crue&r : porc, bœuf, poulet, lapin ou mouton."
+	]
+	"task.17CFAFA5C7F3B771.title": "Apprivoisez : Petit creeper"
+	"quest.16AC48B348CE46ED.title": "Un ami à la mèche courte"
+	"quest.16AC48B348CE46ED.quest_subtitle": "Sorti d'un très gros creeper"
+	"quest.16AC48B348CE46ED.quest_desc": [
+		"Battez un &6creeper mutant&r et il laisse un &6œuf&r. Clic droit pour le porter sur la tête, accroupissez-vous pour le poser. Restez à côté et il éclot ; les explosions accélèrent l'éclosion."
+		"Le &6petit creeper&r combat pour vous et peut s'asseoir sur votre épaule. La &6poudre à canon&r le soigne et augmente peu à peu sa santé. Avec le &6traqueur&r, vous décidez si ses explosions peuvent casser des blocs. Désactivez cela chez vous."
+		""
+		"[\"\", {\"text\": \"> Voir la recette : Traqueur de petit creeper\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:mutantmonsters:creeper_minion_tracker\"}}]"
+	]
+	"task.194C51B59D9D8FBF.title": "Spider-cochon, Spider-cochon..."
+	"quest.1B0330B28CDE8F5F.title": "Cochon-araignée"
+	"quest.1B0330B28CDE8F5F.quest_subtitle": "Fait tout ce que fait un cochon-araignée"
+	"quest.1B0330B28CDE8F5F.quest_desc": [
+		"Donnez à un cochon un &6œil d'araignée fermenté&r, puis lancez du &6produit chimique X&r dessus. Avec une selle et une carotte sur un bâton, vous pouvez le monter, et il saute très loin."
+		""
+		"[\"\", {\"text\": \"> Produit chimique X\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"34CB5806FF74A358\"}}]"
 	]
 	"image.3CD1D7989BF2A5F1.title": "Les bases"
 	"image.30F0349131B94626.title": "Autour du village"
@@ -10648,6 +10839,12 @@
 		"&6Restez accroupi&r partout, posez de la laine au sol et lancez des boules de neige ou des œufs pour faire du bruit ailleurs. Ici, le Warden a 500 points de santé : éloignez-vous de lui."
 		"Le cadre vertical au centre est important. Le chapitre « Autres mondes » l'explique."
 	]
+	"task.3DE1FFBBBDF4A43A.title": "Visitez : Guilde des mages"
+	"quest.14233D8305D329E6.title": "La guilde de la plaine"
+	"quest.14233D8305D329E6.quest_subtitle": "Les propriétaires sont partis, les nouveaux sont armés"
+	"quest.14233D8305D329E6.quest_desc": [
+		"Une &6guilde des mages&r se dresse dans les grandes prairies. Des illageois et des sorcières l'ont prise et n'aiment pas les visiteurs. Les livres y sont toujours."
+	]
 	"quest.3DD8D0FF1679C741.title": "Tout en douceur"
 	"quest.3DD8D0FF1679C741.quest_subtitle": "L'archéologie pour les débutants"
 	"quest.3DD8D0FF1679C741.quest_desc": [
@@ -11205,6 +11402,111 @@
 		"Les forêts de fleurs et de bouleaux abritent le terrain du &6plombo&r, les badlands le perchoir du &6zappet&r, et la savane le nid de la &6colombe de l'aube&r. Trouvez l'un d'eux."
 		"Le plombo attaque en premier. Prévoyez une bonne collation ou des chaussures de course."
 	]
+	"task.3C098C91498DCD50.title": "Visitez : Cabane de pêche"
+	"task.107B9CF56D85A362.title": "Visitez : Puits à souhaits"
+	"task.3F9B0FF18D8FB0C2.title": "Visitez : Maison dans les arbres de la jungle"
+	"task.35E75C0682FEE298.title": "Visitez : Thermes"
+	"task.3BCEFA88DCFEB8E3.title": "Visitez : Temple abandonné"
+	"task.1DE6B09BC51964B6.title": "Visitez : Phare"
+	"task.37AFFE48E94F0A01.title": "Visitez : Campement de marchands"
+	"task.35EB214C00A1C8CC.title": "Visitez : Pub de Greenwood"
+	"quest.1E5EB33CC76AFCF2.title": "Quelqu'un a construit tout cela"
+	"quest.1E5EB33CC76AFCF2.quest_subtitle": "Les petits d'abord"
+	"quest.1E5EB33CC76AFCF2.quest_desc": [
+		"Puits, cabanes, phares, un pub : de petits bâtiments avec un coffre ou deux, et un bon échauffement. Entrez dans l'un d'eux."
+		"Les grands, des mêmes bâtisseurs, sont parmi les lieux les plus dangereux de la carte. Leurs coffres en valent la peine."
+	]
+	"task.3CA00252D8A19EB3.title": "Visitez : Village de bandits"
+	"task.125D66F6423FC13F.title": "Visitez : Tours des bandits"
+	"task.35A474BD494D2B58.title": "Visitez : Campement d'illageois"
+	"task.1FB60123700B5069.title": "Visitez : Fort d'illageois"
+	"task.355F0FE89A9FD575.title": "Visitez : Moulin d'illageois"
+	"quest.171D0FE6C4C19972.title": "Des drapeaux sur la colline"
+	"quest.171D0FE6C4C19972.quest_subtitle": "Bandits et illageois"
+	"quest.171D0FE6C4C19972.quest_desc": [
+		"Des villages et des forts entiers pleins d'arbalètes. Approchez les murs par le côté, éliminez d'abord les archers et cherchez les &6générateurs de monstres&r : une torche de chaque côté les arrête."
+	]
+	"task.3175EA17BF63EE0E.title": "Visitez : Cavalier céleste"
+	"task.37248DF04ADDDD05.title": "Visitez : Conquérant céleste"
+	"task.3A2DB52B928C7047.title": "Visitez : Défiant céleste"
+	"task.19DCBD3A58D133A6.title": "Visitez : Petit dirigeable"
+	"quest.15D9EDAC2A88A02A.title": "Des navires qui ont oublié la mer"
+	"quest.15D9EDAC2A88A02A.quest_subtitle": "Levez les yeux"
+	"quest.15D9EDAC2A88A02A.quest_desc": [
+		"D'immenses navires flottent dans le ciel. Il vous faut un moyen de monter : des ailes, une monture volante, un vaisseau ou beaucoup de blocs."
+		"Les potions de chute lente coûtent moins cher qu'une seconde vie."
+	]
+	"task.13213FA1F54B169E.title": "Visitez : Complexe minier"
+	"task.3049BF486E876F16.title": "Visitez : Mines brûlées"
+	"task.3A7ED70811752619.title": "Visitez : Mines aux champignons"
+	"task.15F2BFA9A18807D0.title": "Visitez : Fonderie"
+	"task.158471CD0AD5F380.title": "Visitez : Nid mécanique"
+	"quest.14FD9D487CE97DAF.title": "Sous la montagne"
+	"quest.14FD9D487CE97DAF.quest_subtitle": "Longs couloirs, nombreux générateurs"
+	"quest.14FD9D487CE97DAF.quest_desc": [
+		"De vieilles mines et usines sur plusieurs étages. Marquez votre chemin avec des torches &6d'un seul côté&r pour retrouver vite la sortie."
+	]
+	"task.17176790E00FD818.title": "Visitez : Donjon de Kayra"
+	"task.14C1BBF51DF85B9C.title": "Visitez : Palais de Shiraz"
+	"task.1EC6B55B6549FD36.title": "Visitez : Colisée"
+	"task.1DF4D442D4B09FC0.title": "Visitez : Temple infesté"
+	"task.38D9007A86B456ED.title": "Visitez : Asile des pestiférés"
+	"task.37C2BAC879CE7173.title": "Visitez : Tours de Thornborn"
+	"task.36CA53B67F40D2A4.title": "Visitez : Sanctuaire de Kisegi"
+	"task.1C681F9D71770C63.title": "Visitez : Monastère"
+	"quest.31FDD3B86953793A.title": "Les hauts lieux"
+	"quest.31FDD3B86953793A.quest_subtitle": "N'y allez pas seul"
+	"quest.31FDD3B86953793A.quest_desc": [
+		"Des palais, des donjons et des temples grands comme un village, remplis de la cave au toit. Armure complète en diamant, une pile de nourriture et un ami : c'est le minimum."
+		"Nettoyez une pièce, éclairez-la, puis ouvrez la porte suivante."
+	]
+	"task.3CF06D7DA4FE1570.title": "Visitez : Galion à la licorne"
+	"task.1CDAEE64C29F9005.title": "Visitez : Jonque de pirates"
+	"task.19F4AB2760B3E8E6.title": "Visitez : Petit yacht"
+	"task.1C0EAC2B64FA302D.title": "Visitez : Frégate de la victoire"
+	"task.307D3F6104FEC865.title": "Visitez : Corvette de corsaires"
+	"quest.1485598E66E9DB04.title": "Des voiles à l'horizon"
+	"quest.1485598E66E9DB04.quest_subtitle": "Certains ont encore un équipage"
+	"quest.1485598E66E9DB04.quest_desc": [
+		"Cinq sortes de navires flottent sur les océans, du yacht paisible à la frégate de guerre dont l'équipage ne vous a pas invité."
+	]
+	"task.37B0025A3DECD564.title": "Repérez : Mermorph"
+	"quest.1D40E4F2D397C33D.title": "Les voisins d'en dessous"
+	"quest.1D40E4F2D397C33D.quest_subtitle": "Un peuple à écailles et à prix"
+	"quest.1D40E4F2D397C33D.quest_desc": [
+		"&6Les Mermorphs&r vivent dans les océans profonds, les rivières et les grottes inondées. Ils font des échanges : clic droit sur l'un d'eux avec ce qu'il veut. Certains veulent du &6poisson&r, d'autres des &6coquilles de nautile&r, et ceux des villages marins veulent des &6aigues-marines&r."
+		"L'aigue-marine pousse en cristaux, et les noyés en portent parfois. Ne cassez pas de blocs dans leur village. Ils le prennent mal."
+	]
+	"task.118F1A1DEA2025E6.title": "Visitez : Village des Mermorphs"
+	"task.1D7CBDC7A9FDCC2C.title": "Visitez : Village des Mermorphs des glaces"
+	"task.195B963FAA37F9E8.title": "Visitez : Village des Mermorphs aux axolotls"
+	"task.10593D4CF6393F68.title": "Visitez : Village du collectionneur"
+	"quest.10782EAED6542F64.title": "Un village aux rues mouillées"
+	"quest.10782EAED6542F64.quest_subtitle": "Profond, froid ou caché dans une grotte"
+	"quest.10782EAED6542F64.quest_desc": [
+		"Leurs villages reposent au fond des &6océans profonds&r, avec des demeures plus petites dans l'eau glacée, l'eau chaude et les grottes luxuriantes. La respiration aquatique rend la visite bien plus agréable."
+		"Chaque métier a son marchand. Le &6forgeron&r vend des morceaux du métal qui ne rouille jamais."
+	]
+	"quest.16EB25642BA9EF16.title": "Métal des profondeurs"
+	"quest.16EB25642BA9EF16.quest_subtitle": "Pour ceux qui travaillent sous l'eau"
+	"quest.16EB25642BA9EF16.quest_desc": [
+		"Quatre pépites et quatre aigues-marines donnent un &6lingot des profondeurs&r. Avec lui, et un modèle qu'une seule créature offre, les outils et armures en diamant deviennent un équipement qui n'est pas ralenti sous l'eau."
+		""
+		"[\"\", {\"text\": \"> Voir la recette : Lingot des profondeurs\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:seadwellers:depth_ingot\"}}]"
+	]
+	"task.16444FF56FB42437.title": "Visitez : Demeure du dragon"
+	"quest.11646CA032BF05D8.title": "L'Ancien"
+	"quest.11646CA032BF05D8.quest_subtitle": "Il a faim, et il est poli"
+	"quest.11646CA032BF05D8.quest_desc": [
+		"Dans l'océan ordinaire se trouve une demeure trop grande pour un Mermorph. Celui qui y vit ne veut pas se battre. Apportez le déjeuner."
+	]
+	"quest.3D8B425D9954BD46.title": "Dix services pour un dragon"
+	"quest.3D8B425D9954BD46.quest_subtitle": "Il parle. Donnez-lui ce qu'il demande"
+	"quest.3D8B425D9954BD46.quest_desc": [
+		"Le &6dragon des océans&r vous dit ce qu'il aimerait, une chose après l'autre : poisson cru, plat de la mer, quelque chose de sucré, sable des âmes, capteur de sculk, fabricateur, métal des profondeurs, netherite ou ses fragments, puis des &6écailles&r."
+		"Faites un clic droit sur lui avec chaque objet. Il paie tout, et vers la fin il vous donne le &6modèle d'amélioration&r."
+		"Utilisez le modèle sur une table de forgeron avec un équipement en diamant et un lingot des profondeurs. Ne frappez jamais le dragon : il cesse de parler, et il a 120 de santé."
+	]
 	"image.39BE199DECA67124.title": "Avant votre départ"
 	"image.1FC877F0718EF92D.title": "Villages et villes"
 	"image.30DC2D0CF6362A9C.title": "Vieilles pierres"
@@ -11217,6 +11519,8 @@
 	"image.36545E19C72EAEFD.title": "Hollowmarch"
 	"image.11C9D2A71DE737F5.title": "Olympe et Laputa"
 	"image.17C6CF57F52A65BB.title": "Papillons de nuit et bêtes curieuses"
+	"image.32E865727A848AC1.title": "When Dungeons Arise"
+	"image.1652EE28085B5332.title": "Les Sea Dwellers"
 	"chapter.3BCB9F492DFB4C37.title": "Autres mondes"
 	"chapter.3BCB9F492DFB4C37.chapter_subtitle": [
 		"Portes donnant sur des endroits où votre lit pourrait exploser"

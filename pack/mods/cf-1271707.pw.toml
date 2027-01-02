@@ -1,0 +1,8 @@
+name = "Qliphoth Awakening"
+filename = "fdbosses-3.2-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b388d0e1c4987dff41eadac5e236ebc16d41b18bb06b9bbcbf7c40a53fdef78c"
+url = "https://cdn.modrinth.com/data/7fqQYwaC/versions/kwrLMvMC/fdbosses-3.2-1.21.1.jar"

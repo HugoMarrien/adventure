@@ -58,6 +58,22 @@
                                {
                                    "type":  "item",
                                    "namespace":  "integrated_simply_swords"
+                               },
+                               {
+                                   "type":  "item",
+                                   "id":  "mutantmonsters:hulk_hammer"
+                               },
+                               {
+                                   "type":  "item",
+                                   "id":  "mutantmonsters:endersoul_hand"
+                               },
+                               {
+                                   "type":  "item",
+                                   "id":  "mutantmonsters:creeper_shard"
+                               },
+                               {
+                                   "type":  "item",
+                                   "id":  "seadwellers:kelp_shearer"
                                }
                            ]
                }

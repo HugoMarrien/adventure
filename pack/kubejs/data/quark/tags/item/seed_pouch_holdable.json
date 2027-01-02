@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "deep_aether:squash_seeds",
+      "required": false
+    },
+    {
+      "id": "deep_aether:golden_grass_seeds",
+      "required": false
+    }
+  ]
+}

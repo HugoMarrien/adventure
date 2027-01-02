@@ -809,6 +809,34 @@
    "required": false
   },
   {
+   "id": "cnb:cindershell",
+   "required": false
+  },
+  {
+   "id": "cnb:end_whale",
+   "required": false
+  },
+  {
+   "id": "cnb:lilytad",
+   "required": false
+  },
+  {
+   "id": "cnb:little_grebe",
+   "required": false
+  },
+  {
+   "id": "cnb:lizard",
+   "required": false
+  },
+  {
+   "id": "cnb:minipad",
+   "required": false
+  },
+  {
+   "id": "cnb:yeti",
+   "required": false
+  },
+  {
    "id": "create_mobile_packages:robo_bee",
    "required": false
   },
@@ -1062,6 +1090,246 @@
   },
   {
    "id": "fangs_n_claws:werevillager",
+   "required": false
+  },
+  {
+   "id": "fdbosses:backtrack_entity",
+   "required": false
+  },
+  {
+   "id": "fdbosses:block_projectile",
+   "required": false
+  },
+  {
+   "id": "fdbosses:chesed",
+   "required": false
+  },
+  {
+   "id": "fdbosses:chesed_boss_spawner",
+   "required": false
+  },
+  {
+   "id": "fdbosses:chesed_crystal",
+   "required": false
+  },
+  {
+   "id": "fdbosses:chesed_electric_sphere",
+   "required": false
+  },
+  {
+   "id": "fdbosses:chesed_falling_block",
+   "required": false
+  },
+  {
+   "id": "fdbosses:chesed_fire_trail",
+   "required": false
+  },
+  {
+   "id": "fdbosses:chesed_kinetic_field",
+   "required": false
+  },
+  {
+   "id": "fdbosses:chesed_mini_ray",
+   "required": false
+  },
+  {
+   "id": "fdbosses:chesed_monolith",
+   "required": false
+  },
+  {
+   "id": "fdbosses:chesed_one_shot_vertical_ray_attack",
+   "required": false
+  },
+  {
+   "id": "fdbosses:chesed_ray_reflector",
+   "required": false
+  },
+  {
+   "id": "fdbosses:chesed_vertical_ray_attack",
+   "required": false
+  },
+  {
+   "id": "fdbosses:divine_gear",
+   "required": false
+  },
+  {
+   "id": "fdbosses:earth_shatter",
+   "required": false
+  },
+  {
+   "id": "fdbosses:eye_of_chesed",
+   "required": false
+  },
+  {
+   "id": "fdbosses:eye_of_geburah",
+   "required": false
+  },
+  {
+   "id": "fdbosses:eye_of_malkuth",
+   "required": false
+  },
+  {
+   "id": "fdbosses:flying_block",
+   "required": false
+  },
+  {
+   "id": "fdbosses:flying_sword",
+   "required": false
+  },
+  {
+   "id": "fdbosses:geburah",
+   "required": false
+  },
+  {
+   "id": "fdbosses:geburah_bell",
+   "required": false
+  },
+  {
+   "id": "fdbosses:geburah_boss_spawner",
+   "required": false
+  },
+  {
+   "id": "fdbosses:geburah_casting_circle_chain_trap",
+   "required": false
+  },
+  {
+   "id": "fdbosses:geburah_casting_circle_judgement_bird",
+   "required": false
+  },
+  {
+   "id": "fdbosses:geburah_casting_circle_ray",
+   "required": false
+  },
+  {
+   "id": "fdbosses:geburah_casting_circle_sin_crystal",
+   "required": false
+  },
+  {
+   "id": "fdbosses:geburah_chain_trap",
+   "required": false
+  },
+  {
+   "id": "fdbosses:geburah_chain_trap_summon_projectile",
+   "required": false
+  },
+  {
+   "id": "fdbosses:geburah_earthquake",
+   "required": false
+  },
+  {
+   "id": "fdbosses:geburah_judgement_ball",
+   "required": false
+  },
+  {
+   "id": "fdbosses:geburah_opening_floor",
+   "required": false
+  },
+  {
+   "id": "fdbosses:geburah_sin_crystal",
+   "required": false
+  },
+  {
+   "id": "fdbosses:judgement_bird",
+   "required": false
+  },
+  {
+   "id": "fdbosses:justice_hammer",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_boss_spawner",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_boulder",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_cannon",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_cannon_projectile",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_chain",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_crush",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_earthquake",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_fireball",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_fist_chain",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_floor",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_giant_sword_slash",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_platform",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_player_fireball",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_repair_crystal",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_repair_entity",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_slash",
+   "required": false
+  },
+  {
+   "id": "fdbosses:netzach",
+   "required": false
+  },
+  {
+   "id": "fdbosses:netzach_aerial_gear",
+   "required": false
+  },
+  {
+   "id": "fdbosses:netzach_clock_pendulum",
+   "required": false
+  },
+  {
+   "id": "fdbosses:netzach_gear_crush",
+   "required": false
+  },
+  {
+   "id": "fdbosses:netzach_rolling_gear",
+   "required": false
+  },
+  {
+   "id": "fdbosses:radial_earthquake",
+   "required": false
+  },
+  {
+   "id": "fdbosses:sector_attack",
    "required": false
   },
   {
@@ -1497,6 +1765,18 @@
    "required": false
   },
   {
+   "id": "mutantmonsters:creeper_minion",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_snow_golem",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:spider_pig",
+   "required": false
+  },
+  {
    "id": "naturalist:ant",
    "required": false
   },
@@ -1750,6 +2030,14 @@
   },
   {
    "id": "royalvariations:royal_bomb",
+   "required": false
+  },
+  {
+   "id": "seadwellers:mermorph",
+   "required": false
+  },
+  {
+   "id": "seadwellers:ocean_dragon",
    "required": false
   },
   {

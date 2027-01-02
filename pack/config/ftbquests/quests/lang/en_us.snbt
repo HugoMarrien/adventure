@@ -151,6 +151,16 @@
 		""
 		"[\"\", {\"text\": \"> Go to MineColonies\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0E21FB2EFB41A583\"}}]"
 	]
+	"quest.3B4EE44E2DB0C1F5.title": "Qliphothic Codex"
+	"quest.3B4EE44E2DB0C1F5.quest_subtitle": "Three bosses that weapons cannot hurt"
+	"quest.3B4EE44E2DB0C1F5.quest_desc": [
+		"Every attack of Chesed, Malkuth and Geburah, and how to beat each of them without a sword."
+		"A book, four logs and four &6glowstone dust&r. You also get one the first time you touch the seal in one of their arenas."
+		""
+		"[\"\", {\"text\": \"> Show the recipe: Qliphothic Codex\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:fdbosses:qliphothic_codex\"}}]"
+		""
+		"[\"\", {\"text\": \"> Qliphoth: the Three Fallen\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"395944D59DF22532\"}}]"
+	]
 	"task.182BC568BC528791.title": "I will look out for them"
 	"quest.1B63BE79012B0F38.title": "Books you meet later"
 	"quest.1B63BE79012B0F38.quest_subtitle": "Each one needs something from the world"
@@ -1356,15 +1366,22 @@
 	"quest.3EFF59D132D9AF73.title": "Flying on a Sword"
 	"quest.3EFF59D132D9AF73.quest_subtitle": "Tap Space twice"
 	"quest.3EFF59D132D9AF73.quest_desc": [
-		"The &6Sword Soaring&r tree makes your sword carry you. Apprentice costs 1 point, Expert 5 and Master 10, and as a Master you fly without using stamina."
-		"Hold a sword, tap &6Space&r twice to take off and hold it to go faster. Another flight mode is in &6Controls&r: search for \"Soaring\" and give it a key. Land before your stamina runs out."
+		"The &6Sword Soaring&r page of the skill tree makes your sword carry you. The three levels cost 1, 3 and 8 points, and the third, after a visit to the End, flies without using stamina."
+		"Hold a sword, tap &6Space&r twice to take off and hold it to go faster. Flying takes your mobility slot, so you choose between it and skills such as Phantom Ascent. Land before your stamina runs out."
 	]
-	"task.13C7CCB28A995586.title": "I used a flying sword skill"
+	"task.3345C03CA5CD6C79.title": "I used a weapon power"
+	"quest.32DCD623BA7B6042.title": "A Power for Every Weapon"
+	"quest.32DCD623BA7B6042.quest_subtitle": "Heroes of other worlds"
+	"quest.32DCD623BA7B6042.quest_desc": [
+		"Each kind of weapon has at least two powers of its own: a giant hammer, a shield that jumps from enemy to enemy, stopped time. Swords find theirs on the page &6Sword Soaring&r, all other weapons on &6Weapon Powers&r."
+		"Its key is &6N&r. If nothing happens, open Controls, search for \"Weapon Power\" and choose a free key. You can have only one power ready at a time, and each says which weapons it needs and whether it suits one enemy or many."
+	]
+	"task.13C7CCB28A995586.title": "I used a flying sword power"
 	"quest.3C9D9CF294F2B89E.title": "A Rain of Blades"
 	"quest.3C9D9CF294F2B89E.quest_subtitle": "The end of the path"
 	"quest.3C9D9CF294F2B89E.quest_desc": [
-		"The same tree has attacks with flying swords: Rain Sword and Screen Sword for 5 points, and two great ones for 20."
-		"Give &6Sword Skill&r a key first: open Controls and search for \"Soaring\". Save it for the moment a boss is stunned."
+		"The page &6Sword Soaring&r also has attacks with flying swords: four for 3 points, and two great ones for 8 points after a visit to the End."
+		"They use the same key as all weapon powers. Save them for the moment a boss is stunned."
 	]
 	"task.163685D4A04C892E.title": "I opened the item detail screen"
 	"quest.3D6FFA27A7F98156.title": "Know Your Weapon"
@@ -3201,6 +3218,116 @@
 		"The second knight. A &6line of pink dust&r shows the lunge: step sideways, then hit. Kill this one first."
 		"Leave through the portal and take the &6Void Shard&r. It makes Charged Void Metal."
 	]
+	"task.3A48FC4153F306CB.title": "Spot: Mutant Zombie"
+	"task.388B12510780CCBD.title": "Spot: Mutant Skeleton"
+	"task.17534E6C2C0B1D9E.title": "Spot: Mutant Creeper"
+	"task.1B60D081F8B6619D.title": "Spot: Mutant Enderman"
+	"quest.161BAF781F1DB109.title": "Something Went Wrong Here"
+	"quest.161BAF781F1DB109.quest_subtitle": "The same monsters, three sizes up"
+	"quest.161BAF781F1DB109.quest_desc": [
+		"Once in a while, a zombie, skeleton, creeper or enderman is a &6mutant&r: huge, and very hard to push around. They walk the same lands as their little brothers, at night and in caves, but they are rare."
+		"They have no health bar on the screen. Look at them to read their health, and do not fight one in the dark on your first night."
+	]
+	"task.37341FA3C20B4A67.title": "Defeat: Mutant Zombie"
+	"quest.3B4CA5838346E882.title": "Mutant Zombie"
+	"quest.3B4CA5838346E882.quest_subtitle": "150 health, and it gets up again"
+	"quest.3B4CA5838346E882.quest_desc": [
+		"It slams the ground, throws you, and roars for more zombies. When it falls, it is not over: it &6stands up again&r after a moment."
+		"Use &6flint and steel&r on the body while it lies there, and it stays down."
+		"It drops the &6Hulk Hammer&r. Use it on the ground to send a shockwave forward."
+	]
+	"task.16A847DAA0D7F278.title": "Defeat: Mutant Skeleton"
+	"quest.338902DB2BD4CD00.title": "Mutant Skeleton"
+	"quest.338902DB2BD4CD00.quest_subtitle": "150 health and a bow as big as you"
+	"quest.338902DB2BD4CD00.quest_desc": [
+		"From afar it shoots several arrows at once, so close the distance behind a shield. Close up, it strikes and can grab you with its ribs."
+		"It falls apart into &6bones you can pick up&r. Limbs, ribs, pelvis and shoulder pads become the mutant skeleton armour."
+		""
+		"[\"\", {\"text\": \"> Show the recipe: Mutant Skeleton Chestplate\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:mutantmonsters:mutant_skeleton_chestplate\"}}]"
+	]
+	"task.3B90C36688B49AB9.title": "Defeat: Mutant Creeper"
+	"quest.3D9808CF36655225.title": "Mutant Creeper"
+	"quest.3D9808CF36655225.quest_subtitle": "120 health, and explosions make it happy"
+	"quest.3D9808CF36655225.quest_desc": [
+		"Explosions heal it, so leave the TNT at home. It jumps on you, throws little &6creeper minions&r, and explodes one last time when it dies. Walk away from the body."
+		"It leaves an &6egg&r. You can carry it home, and it hatches into a friend."
+		""
+		"[\"\", {\"text\": \"> A friend with a short fuse\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"16AC48B348CE46ED\"}}]"
+	]
+	"task.1450C19692165A6F.title": "Defeat: Mutant Enderman"
+	"quest.126589D9B20E92A3.title": "Mutant Enderman"
+	"quest.126589D9B20E92A3.quest_subtitle": "200 health and too many arms"
+	"quest.126589D9B20E92A3.quest_desc": [
+		"Like the small ones, it is peaceful until you &6look at it&r or hit it. Then it throws blocks, teleports and makes copies of itself. The copies die in one hit."
+		"It can drop the &6Endersoul Hand&r: pick up a block and throw it, or sneak and use it to travel to the spot you look at."
+	]
+	"task.3512E823006D9898.title": "Gunpowder, spice..."
+	"quest.34CB5806FF74A358.title": "Chemical X"
+	"quest.34CB5806FF74A358.quest_subtitle": "What makes a mutant"
+	"quest.34CB5806FF74A358.quest_desc": [
+		"Brew a &6Thick Potion&r (water bottle and glowstone dust) with something a mutant left: the hammer, the hand, a creeper shard or the mutant skull."
+		"Splash it on a monster and you may get a mutant. Or you may get an explosion. On a &6snow golem&r it makes a big, loyal one."
+	]
+	"quest.395944D59DF22532.title": "A Book With Warnings"
+	"quest.395944D59DF22532.quest_subtitle": "Read it before, not after"
+	"quest.395944D59DF22532.quest_desc": [
+		"Three arenas, three bosses that &6no weapon can hurt&r. Swords, spells and arrows do nothing to them: each one is beaten by the machines and rules of its own arena."
+		"The &6Qliphothic Codex&r explains every attack. If you do not make one, you get a copy the first time you touch the seal in an arena."
+		"The fight begins only when somebody presses the button. Bring friends, good food and some patience."
+		""
+		"[\"\", {\"text\": \"> Show the recipe: Qliphothic Codex\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:fdbosses:qliphothic_codex\"}}]"
+	]
+	"task.3F5ED9B844B903A1.title": "Visit: Chesed Arena"
+	"quest.35D473F34CEDD0E0.title": "Lightning Under the Hill"
+	"quest.35D473F34CEDD0E0.quest_subtitle": "An eye knows the way"
+	"quest.35D473F34CEDD0E0.quest_desc": [
+		"Put sculk around an &6Eye of Ender&r and you have the &6Eye of Chesed&r. Throw it in the Overworld and follow it, like the eyes that lead to a stronghold."
+		"Bring an &6axe&r. You will see why."
+		""
+		"[\"\", {\"text\": \"> Show the recipe: Eye Of Chesed\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:fdbosses:eye_of_chesed\"}}]"
+	]
+	"task.3425CAD923AF13B2.title": "Defeat: Chesed"
+	"quest.16C99DA6D35077BD.title": "Chesed"
+	"quest.16C99DA6D35077BD.quest_subtitle": "Ten lightning bolts, sent back"
+	"quest.16C99DA6D35077BD.quest_desc": [
+		"Keep your eyes on him: looking away makes you almost blind. His blows go through armour and shields, so &6move&r."
+		"When crystals appear at the sides, break one &6with an axe&r. You are now charged and his lightning ray cannot hurt you. Run behind a &6ray reflector&r and let him shoot it: that is how he takes damage."
+		"Destroy the &6four monoliths&r before his last great strike. With all four standing, nobody survives it."
+		"He leaves the &6Lightning Core&r, which you craft onto a weapon, and the &6Phase Sphere&r, which flies you through walls."
+	]
+	"task.1C11C02ED47C66F1.title": "Visit: Malkuth Arena"
+	"quest.3B3614A6AD7DCAB6.title": "Fire on One Side, Ice on the Other"
+	"quest.3B3614A6AD7DCAB6.quest_subtitle": "Under the deep sea"
+	"quest.3B3614A6AD7DCAB6.quest_desc": [
+		"Ice, magma and an Eye of Ender make the &6Eye of Malkuth&r. It works above &6deep oceans&r, so take a boat, and something to breathe with."
+		""
+		"[\"\", {\"text\": \"> Show the recipe: Eye Of Malkuth\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:fdbosses:eye_of_malkuth\"}}]"
+	]
+	"task.38423872BF128CA3.title": "Defeat: Malkuth"
+	"quest.1180F6BF154D2ED6.title": "Malkuth"
+	"quest.1180F6BF154D2ED6.quest_subtitle": "The king who gave too much"
+	"quest.1180F6BF154D2ED6.quest_desc": [
+		"You are always weak to &6fire&r or to &6ice&r, and your crosshair shows which. It also decides which &6cannon&r of the arena you can use: only the one of your own weakness."
+		"The cannons are the only thing that hurts him. Dodge, run to the right cannon, fire, and repeat."
+		"He leaves the &6Fire and Ice Core&r for a weapon and the &6Emberfrost Gauntlet&r, a grappling hook with a very bad temper."
+	]
+	"task.32FE3C69A1C589D3.title": "Visit: Geburah Arena"
+	"quest.145084CDA944CABC.title": "A Court at the End"
+	"quest.145084CDA944CABC.quest_subtitle": "The judge is waiting"
+	"quest.145084CDA944CABC.quest_desc": [
+		"Gold, blackstone bricks and an Eye of Ender make the &6Eye of Geburah&r. Throw it in &6the End&r."
+		"Bring a &6bow&r or a crossbow, and read the codex once more."
+		""
+		"[\"\", {\"text\": \"> Show the recipe: Eye Of Geburah\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:fdbosses:eye_of_geburah\"}}]"
+	]
+	"task.37FEB1E4E72C3008.title": "Defeat: Geburah"
+	"quest.3CD0DBE63CDFFD2C.title": "Geburah"
+	"quest.3CD0DBE63CDFFD2C.quest_subtitle": "Do not sin"
+	"quest.3CD0DBE63CDFFD2C.quest_desc": [
+		"The screens of the arena show what is &6forbidden&r at the moment. It may be jumping, or hitting, or something else. Commit too many sins and you die at once, whatever you wear."
+		"The judge can sin too, and that is his weakness. The codex shows how."
+		"He leaves the &6Justice Core&r for your armour and the &6Divine Gear&r, a turret that shoots at everything around it, friends included."
+	]
 	"image.11C460ACCF99A564.title": "Before You Hunt"
 	"image.34B0319340348A0A.title": "The Old Legends"
 	"image.3D27A8BBA2483BD0.title": "Cataclysm: Fire, Steel and Void"
@@ -3229,6 +3356,8 @@
 	"image.3FE0FC0E836B1009.title": "Faerithia: the Last Two"
 	"image.3141E067E730C784.title": "Thaumaturge: Behind the Lock"
 	"image.3DC0EFFFA03FB27E.title": "Brass, Horns and the Void"
+	"image.3BBE0E9DA9F643A8.title": "Mutants: Wild and Oversized"
+	"image.1E7D5F46406745C9.title": "Qliphoth: the Three Fallen"
 	"chapter.1EEB7F9082E8511B.title": "Friends of All Shapes"
 	"chapter.1EEB7F9082E8511B.chapter_subtitle": [
 		"Every creature that can become yours, from the village cat to the dragon."
@@ -3663,6 +3792,15 @@
 	"quest.3DBB41A1EACDE6FB.quest_desc": [
 		"One Lumen in 256 is a &6Vesper&r. In the depths of the Deep Dark it is one in four. The same glow berries will do, if your hands do not shake."
 	]
+	"task.11B70A913BFAFCD4.title": "Tame: Sporeling"
+	"quest.3B038918C025D0BC.title": "Sporeling"
+	"quest.3B038918C025D0BC.quest_subtitle": "A mushroom that says hello"
+	"quest.3B038918C025D0BC.quest_desc": [
+		"It lives on &6mushroom islands&r, in dark forests and in other damp places. Give it &6bone meal&r: one try in three. The red ones of the Nether bite and cannot be tamed."
+		"Craft the &6Sporeling Backpack&r, wear it, and the little one rides on your back."
+		""
+		"[\"\", {\"text\": \"> Show the recipe: Sporeling Backpack\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:cnb:sporeling_backpack\"}}]"
+	]
 	"task.1B965AF0F1CCA088.title": "Tame: Gawk"
 	"quest.3EEC0D7414D308D3.title": "Gawk"
 	"quest.3EEC0D7414D308D3.quest_subtitle": "It stares because it is hungry"
@@ -3698,6 +3836,20 @@
 	"quest.303C1C21107ACA46.quest_subtitle": "Raised by hand"
 	"quest.303C1C21107ACA46.quest_desc": [
 		"Like the owlbear: only a &6young one&r, fed with &6salmon&r, will be yours."
+	]
+	"task.1021AC0FF1A7AD54.title": "Spot: Yeti"
+	"quest.3C30415F0E8E8E5E.title": "A Wall With Antlers"
+	"quest.3C30415F0E8E8E5E.quest_subtitle": "White, wide and not fond of strangers"
+	"quest.3C30415F0E8E8E5E.quest_desc": [
+		"Something large lives in the snowy lands, usually with a small one beside it. It strikes hard, so look from a distance first."
+	]
+	"task.3D0F18A28714585C.title": "Tame: Yeti"
+	"quest.37BE1D6E75A652E7.title": "Yeti"
+	"quest.37BE1D6E75A652E7.quest_subtitle": "Raise it on melons"
+	"quest.37BE1D6E75A652E7.quest_desc": [
+		"The grown one has 120 health and can only be calmed for a while, with a &6melon slice&r. The &6baby&r is the one you can keep."
+		"Give a melon slice to the adults, then one to the baby, and protect it until it has grown up. &6Sweet berries&r make it grow faster. If you hurt the little one, the adults remember."
+		"It then fights beside you and does not take orders to sit: use the pet menu to store it."
 	]
 	"task.3AC11B000DDB2635.title": "Tame: Duck"
 	"quest.30BBE4534D03BF67.title": "Duck"
@@ -3846,6 +3998,28 @@
 	"quest.1B0AADFC0DA746F8.quest_subtitle": "Keep it away from the crystals"
 	"quest.1B0AADFC0DA746F8.quest_desc": [
 		"Take an &6egg from its nest and place it&r: the young one is yours. It eats &6meat&r and can be ridden once grown."
+	]
+	"task.12358C988D232A94.title": "Spot: End Whale"
+	"quest.3913568C747A91CA.title": "A Song Over the Void"
+	"quest.3913568C747A91CA.quest_subtitle": "It is not an island. It is moving"
+	"quest.3913568C747A91CA.quest_desc": [
+		"High between the islands of the End, something very large swims through the empty sky."
+	]
+	"task.1DAEDF6AB985518E.title": "Tame: End Whale"
+	"quest.3A113CC6B6E3E6D1.title": "End Whale"
+	"quest.3A113CC6B6E3E6D1.quest_subtitle": "The slowest way to fly, and the grandest"
+	"quest.3A113CC6B6E3E6D1.quest_desc": [
+		"It follows you when you hold &6chorus fruit&r. Feed it again and again: one fruit in ten wins it over."
+		"Put a &6saddle&r on it and ride through the End. Sneak and right-click takes the saddle off again."
+	]
+	"task.3851D41BB4FC1768.title": "Spot: Cindershell"
+	"quest.3C8D4D6E7EAAEBDA.title": "Cindershell"
+	"quest.3C8D4D6E7EAAEBDA.quest_subtitle": "A furnace with legs"
+	"quest.3C8D4D6E7EAAEBDA.quest_desc": [
+		"This slow, peaceful turtle of the Nether eats crimson or warped &6fungus&r. Craft a &6Cinder Furnace&r and right-click the animal with it: now it smelts your things while it walks."
+		"Its shards make the &6Cinder Sword&r. Dip the blade in lava to heat it for a few seconds."
+		""
+		"[\"\", {\"text\": \"> Show the recipe: Cinder Furnace\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:cnb:cinder_furnace\"}}]"
 	]
 	"quest.38764628D832E077.title": "Archie's Guidebook"
 	"quest.38764628D832E077.quest_subtitle": "They did not all die out"
@@ -4167,6 +4341,23 @@
 	"quest.3E0823CA0D63787A.quest_subtitle": "Raw meat, no questions"
 	"quest.3E0823CA0D63787A.quest_desc": [
 		"Feed it &6raw meat&r: pork, beef, chicken, rabbit or mutton."
+	]
+	"task.17CFAFA5C7F3B771.title": "Tame: Creeper Minion"
+	"quest.16AC48B348CE46ED.title": "A friend with a short fuse"
+	"quest.16AC48B348CE46ED.quest_subtitle": "Hatched from a very big creeper"
+	"quest.16AC48B348CE46ED.quest_desc": [
+		"Defeat a &6Mutant Creeper&r and it leaves an &6egg&r. Right-click to carry it on your head, sneak to put it down. Stay near and it hatches, and explosions make it go faster."
+		"The &6Creeper Minion&r fights for you and can sit on your shoulder. &6Gunpowder&r heals it and slowly gives it more health. With the &6Tracker&r you decide whether its explosions may break blocks. Turn that off at home."
+		""
+		"[\"\", {\"text\": \"> Show the recipe: Creeper Minion Tracker\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:mutantmonsters:creeper_minion_tracker\"}}]"
+	]
+	"task.194C51B59D9D8FBF.title": "Spider-Pig, Spider-Pig..."
+	"quest.1B0330B28CDE8F5F.title": "Spider Pig"
+	"quest.1B0330B28CDE8F5F.quest_subtitle": "Does whatever a spider pig does"
+	"quest.1B0330B28CDE8F5F.quest_desc": [
+		"Give a pig a &6fermented spider eye&r, then splash &6Chemical X&r on it. With a saddle and a carrot on a stick you can ride it, and it jumps very far."
+		""
+		"[\"\", {\"text\": \"> Chemical X\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"34CB5806FF74A358\"}}]"
 	]
 	"image.3CD1D7989BF2A5F1.title": "The basics"
 	"image.30F0349131B94626.title": "Around the village"
@@ -10648,6 +10839,12 @@
 		"&6Sneak&r everywhere, put wool on the floor and throw snowballs or eggs to make noise somewhere else. The Warden here has 500 health: walk away from it."
 		"The tall frame in the centre is important. The chapter Other Worlds explains it."
 	]
+	"task.3DE1FFBBBDF4A43A.title": "Visit: Mage Guild"
+	"quest.14233D8305D329E6.title": "The Guild on the Plain"
+	"quest.14233D8305D329E6.quest_subtitle": "The owners have moved out, the new ones are armed"
+	"quest.14233D8305D329E6.quest_desc": [
+		"A &6Mage Guild&r stands in open grassland. Illagers and witches took it over and do not like visitors. The books are still there."
+	]
 	"quest.3DD8D0FF1679C741.title": "Gently Does It"
 	"quest.3DD8D0FF1679C741.quest_subtitle": "Archaeology for beginners"
 	"quest.3DD8D0FF1679C741.quest_desc": [
@@ -11205,6 +11402,111 @@
 		"Flower and birch forests hide the ground of the &6plombo&r, the badlands the roost of the &6zappet&r, and the savanna the nest of the &6dawn dove&r. Find one of them."
 		"The plombo attacks first. Keep a hearty treat ready, or running shoes."
 	]
+	"task.3C098C91498DCD50.title": "Visit: Fishing Hut"
+	"task.107B9CF56D85A362.title": "Visit: Wishing Well"
+	"task.3F9B0FF18D8FB0C2.title": "Visit: Jungle Tree House"
+	"task.35E75C0682FEE298.title": "Visit: Bathhouse"
+	"task.3BCEFA88DCFEB8E3.title": "Visit: Abandoned Temple"
+	"task.1DE6B09BC51964B6.title": "Visit: Lighthouse"
+	"task.37AFFE48E94F0A01.title": "Visit: Merchant Campsite"
+	"task.35EB214C00A1C8CC.title": "Visit: Greenwood Pub"
+	"quest.1E5EB33CC76AFCF2.title": "Somebody Built All This"
+	"quest.1E5EB33CC76AFCF2.quest_subtitle": "The small ones first"
+	"quest.1E5EB33CC76AFCF2.quest_desc": [
+		"Wells, huts, lighthouses, a pub: small buildings with a chest or two, and a good warm-up. Enter any of them."
+		"The large ones of the same builders are among the most dangerous places on the map. Their chests are worth it."
+	]
+	"task.3CA00252D8A19EB3.title": "Visit: Bandit Village"
+	"task.125D66F6423FC13F.title": "Visit: Bandit Towers"
+	"task.35A474BD494D2B58.title": "Visit: Illager Campsite"
+	"task.1FB60123700B5069.title": "Visit: Illager Fort"
+	"task.355F0FE89A9FD575.title": "Visit: Illager Windmill"
+	"quest.171D0FE6C4C19972.title": "Flags on the Hill"
+	"quest.171D0FE6C4C19972.quest_subtitle": "Bandits and illagers"
+	"quest.171D0FE6C4C19972.quest_desc": [
+		"Whole villages and forts full of crossbows. Come at the walls from the side, take the archers first, and look for the &6spawners&r: a torch on every side stops them."
+	]
+	"task.3175EA17BF63EE0E.title": "Visit: Heavenly Rider"
+	"task.37248DF04ADDDD05.title": "Visit: Heavenly Conqueror"
+	"task.3A2DB52B928C7047.title": "Visit: Heavenly Challenger"
+	"task.19DCBD3A58D133A6.title": "Visit: Small Blimp"
+	"quest.15D9EDAC2A88A02A.title": "Ships That Forgot the Sea"
+	"quest.15D9EDAC2A88A02A.quest_subtitle": "Look up"
+	"quest.15D9EDAC2A88A02A.quest_desc": [
+		"Huge ships hang in the sky. You need a way up: wings, a flying mount, an airship, or a great many blocks."
+		"Slow Falling potions are cheaper than a second life."
+	]
+	"task.13213FA1F54B169E.title": "Visit: Mining Complex"
+	"task.3049BF486E876F16.title": "Visit: Scorched Mines"
+	"task.3A7ED70811752619.title": "Visit: Mushroom Mines"
+	"task.15F2BFA9A18807D0.title": "Visit: Foundry"
+	"task.158471CD0AD5F380.title": "Visit: Mechanical Nest"
+	"quest.14FD9D487CE97DAF.title": "Under the Mountain"
+	"quest.14FD9D487CE97DAF.quest_subtitle": "Long corridors, many spawners"
+	"quest.14FD9D487CE97DAF.quest_desc": [
+		"Old mines and factories with several floors. Mark your way with torches on &6one side only&r, so you find the exit in a hurry."
+	]
+	"task.17176790E00FD818.title": "Visit: Keep Kayra"
+	"task.14C1BBF51DF85B9C.title": "Visit: Shiraz Palace"
+	"task.1EC6B55B6549FD36.title": "Visit: Coliseum"
+	"task.1DF4D442D4B09FC0.title": "Visit: Infested Temple"
+	"task.38D9007A86B456ED.title": "Visit: Plague Asylum"
+	"task.37C2BAC879CE7173.title": "Visit: Thornborn Towers"
+	"task.36CA53B67F40D2A4.title": "Visit: Kisegi Sanctuary"
+	"task.1C681F9D71770C63.title": "Visit: Monastery"
+	"quest.31FDD3B86953793A.title": "The Great Places"
+	"quest.31FDD3B86953793A.quest_subtitle": "Do not go alone"
+	"quest.31FDD3B86953793A.quest_desc": [
+		"Palaces, keeps and temples as large as a village, filled from cellar to roof. Full diamond armour, a stack of food and a friend are the minimum."
+		"Clear one room, light it, then open the next door."
+	]
+	"task.3CF06D7DA4FE1570.title": "Visit: Unicorn Galleon"
+	"task.1CDAEE64C29F9005.title": "Visit: Pirate Junk"
+	"task.19F4AB2760B3E8E6.title": "Visit: Small Yacht"
+	"task.1C0EAC2B64FA302D.title": "Visit: Victory Frigate"
+	"task.307D3F6104FEC865.title": "Visit: Corsair Corvette"
+	"quest.1485598E66E9DB04.title": "Sails on the Horizon"
+	"quest.1485598E66E9DB04.quest_subtitle": "Some of them are still manned"
+	"quest.1485598E66E9DB04.quest_desc": [
+		"Five kinds of ships float on the oceans, from a quiet yacht to a war frigate with a crew that did not invite you."
+	]
+	"task.37B0025A3DECD564.title": "Spot: Mermorph"
+	"quest.1D40E4F2D397C33D.title": "Neighbours Below"
+	"quest.1D40E4F2D397C33D.quest_subtitle": "People with scales and prices"
+	"quest.1D40E4F2D397C33D.quest_desc": [
+		"&6Mermorphs&r live in deep oceans, in rivers and in flooded caves. They trade: right-click one with what it wants. Some want &6fish&r, some &6nautilus shells&r, and those of the sea villages want &6aquamarine&r."
+		"Aquamarine grows as crystals, and drowned sometimes carry it. Do not break blocks in their village. They take it badly."
+	]
+	"task.118F1A1DEA2025E6.title": "Visit: Seadwellers"
+	"task.1D7CBDC7A9FDCC2C.title": "Visit: Ice Seadwellers"
+	"task.195B963FAA37F9E8.title": "Visit: Axolotl Seadwellers"
+	"task.10593D4CF6393F68.title": "Visit: Collector Seadwellers"
+	"quest.10782EAED6542F64.title": "A Village With Wet Streets"
+	"quest.10782EAED6542F64.quest_subtitle": "Deep, cold or hidden in a cave"
+	"quest.10782EAED6542F64.quest_desc": [
+		"Their villages lie on the bottom of &6deep oceans&r, and smaller homes in icy water, warm water and lush caves. Water Breathing makes the visit much nicer."
+		"Each trade has its own merchant. The &6blacksmith&r sells pieces of the metal that never rusts."
+	]
+	"quest.16EB25642BA9EF16.title": "Depth Metal"
+	"quest.16EB25642BA9EF16.quest_subtitle": "For people who work under water"
+	"quest.16EB25642BA9EF16.quest_desc": [
+		"Four nuggets and four aquamarines make one &6Depth Ingot&r. With it, and a template that only one creature gives away, diamond tools and armour become tools that do not slow down under water."
+		""
+		"[\"\", {\"text\": \"> Show the recipe: Depth Ingot\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"recipe:seadwellers:depth_ingot\"}}]"
+	]
+	"task.16444FF56FB42437.title": "Visit: Dragon Seadwellers"
+	"quest.11646CA032BF05D8.title": "The Old One"
+	"quest.11646CA032BF05D8.quest_subtitle": "It is hungry, and it is polite"
+	"quest.11646CA032BF05D8.quest_desc": [
+		"In the ordinary ocean there is a home too large for a mermorph. Who lives there does not want to fight. Bring lunch."
+	]
+	"quest.3D8B425D9954BD46.title": "Ten Favours for a Dragon"
+	"quest.3D8B425D9954BD46.quest_subtitle": "It speaks. Give it what it asks for"
+	"quest.3D8B425D9954BD46.quest_desc": [
+		"The &6Ocean Dragon&r tells you what it would like, one thing after the other: raw fish, a seafood dish, something sweet, soul sand, a sculk sensor, a crafter, depth metal, netherite or its scraps, and then &6scute&r."
+		"Right-click it with each of them. It pays for everything, and near the end it gives you the &6upgrade template&r."
+		"Use the template on a smithing table with diamond gear and a Depth Ingot. Never hit the dragon: it stops talking, and it has 120 health."
+	]
 	"image.39BE199DECA67124.title": "Before You Leave"
 	"image.1FC877F0718EF92D.title": "Villages and Towns"
 	"image.30DC2D0CF6362A9C.title": "Old Stones"
@@ -11217,6 +11519,8 @@
 	"image.36545E19C72EAEFD.title": "Hollowmarch"
 	"image.11C9D2A71DE737F5.title": "Olympus and Laputa"
 	"image.17C6CF57F52A65BB.title": "Moths and Curious Beasts"
+	"image.32E865727A848AC1.title": "When Dungeons Arise"
+	"image.1652EE28085B5332.title": "The Sea Dwellers"
 	"chapter.3BCB9F492DFB4C37.title": "Other Worlds"
 	"chapter.3BCB9F492DFB4C37.chapter_subtitle": [
 		"Doors to places where your bed may explode"

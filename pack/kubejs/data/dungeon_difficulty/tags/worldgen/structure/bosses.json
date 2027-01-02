@@ -49,6 +49,14 @@
    "required": false
   },
   {
+   "id": "boslm:frosted_fjorn",
+   "required": false
+  },
+  {
+   "id": "boslm:overgrown_site",
+   "required": false
+  },
+  {
    "id": "cataclysm:acropolis",
    "required": false
   },
@@ -146,6 +154,18 @@
   },
   {
    "id": "faerithia:tyrants_throne",
+   "required": false
+  },
+  {
+   "id": "fdbosses:chesed_arena",
+   "required": false
+  },
+  {
+   "id": "fdbosses:geburah_arena",
+   "required": false
+  },
+  {
+   "id": "fdbosses:malkuth_arena",
    "required": false
   },
   {

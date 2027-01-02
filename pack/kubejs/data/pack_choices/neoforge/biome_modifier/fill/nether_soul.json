@@ -9,6 +9,12 @@
    "maxCount": 5
   },
   {
+   "type": "mutantmonsters:mutant_skeleton",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "mothlight:wild_moth",
    "weight": 12,
    "minCount": 1,

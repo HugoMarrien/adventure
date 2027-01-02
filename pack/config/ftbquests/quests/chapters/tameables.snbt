@@ -91,7 +91,7 @@
 		{
 			id: "381E2E6B753FBF49"
 			x: 27.62d
-			y: 15.5d
+			y: 17.0d
 			width: 4.0d
 			height: 0.7d
 			rotation: 0.0d
@@ -234,8 +234,8 @@
 		}
 		{
 			id: "387821186F01AAB3"
-			x: 60.18000000000001d
-			y: 18.0d
+			x: 71.02d
+			y: 0.0d
 			width: 4.760000000000001d
 			height: 0.7d
 			rotation: 0.0d
@@ -2707,9 +2707,45 @@
 			]
 		}
 		{
+			id: "3B038918C025D0BC"
+			x: 26.12d
+			y: 15.0d
+			icon: {
+				id: "minecraft:red_mushroom"
+			}
+			tasks: [
+				{
+					id: "11B70A913BFAFCD4"
+					type: "custom"
+					tags: [
+						"own_cnb__sporeling"
+					]
+					icon: {
+						id: "minecraft:lead"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "32400B037DCD0C98"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "331EF8BEC48FBDFA"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:bone_meal"
+					}
+					count: 16
+				}
+			]
+		}
+		{
 			id: "3EEC0D7414D308D3"
 			x: 26.12d
-			y: 18.5d
+			y: 20.75d
 			shape: "gear"
 			size: 1.5d
 			icon: {
@@ -2747,7 +2783,7 @@
 		{
 			id: "12AE91D59F4FAE12"
 			x: 27.62d
-			y: 17.0d
+			y: 18.5d
 			dependencies: [
 				"3EEC0D7414D308D3"
 			]
@@ -2783,7 +2819,7 @@
 		{
 			id: "1A0149A70727E510"
 			x: 27.62d
-			y: 18.5d
+			y: 20.0d
 			dependencies: [
 				"3EEC0D7414D308D3"
 			]
@@ -2820,7 +2856,7 @@
 		{
 			id: "1DDEC93454867E4C"
 			x: 29.12d
-			y: 18.5d
+			y: 20.0d
 			dependencies: [
 				"1A0149A70727E510"
 			]
@@ -2853,7 +2889,7 @@
 		{
 			id: "14771259CAB087A5"
 			x: 27.62d
-			y: 20.0d
+			y: 21.5d
 			dependencies: [
 				"3EEC0D7414D308D3"
 			]
@@ -2890,7 +2926,7 @@
 		{
 			id: "303C1C21107ACA46"
 			x: 29.12d
-			y: 20.0d
+			y: 21.5d
 			dependencies: [
 				"14771259CAB087A5"
 			]
@@ -2926,6 +2962,79 @@
 						id: "fangs_n_claws:heavy_claw"
 					}
 					count: 3
+				}
+			]
+		}
+		{
+			id: "3C30415F0E8E8E5E"
+			x: 27.62d
+			y: 23.0d
+			dependencies: [
+				"3EEC0D7414D308D3"
+			]
+			shape: "octagon"
+			icon: {
+				id: "cnb:yeti_antler"
+			}
+			tasks: [
+				{
+					id: "1021AC0FF1A7AD54"
+					icon: {
+						id: "cnb:yeti_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "cnb:yeti"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "38C18431EE2C24A0"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "19C9E91C4536B692"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:melon_slice"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "37BE1D6E75A652E7"
+			x: 29.12d
+			y: 23.0d
+			dependencies: [
+				"3C30415F0E8E8E5E"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3D0F18A28714585C"
+					icon: {
+						id: "cnb:yeti_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_cnb__yeti"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "3E86872BDBE1CCB7"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1D327644C4A4F52C"
+					type: "random"
+					table_id: 2190014521323774791L
 				}
 			]
 		}
@@ -3423,7 +3532,7 @@
 		{
 			id: "11E208A9C80C62A7"
 			x: 35.120000000000005d
-			y: 17.0d
+			y: 18.875d
 			shape: "gear"
 			size: 1.5d
 			icon: {
@@ -3817,6 +3926,130 @@
 					id: "36CEA834F9943AE3"
 					type: "random"
 					table_id: 1868593877785537545L
+				}
+			]
+		}
+		{
+			id: "3913568C747A91CA"
+			x: 36.620000000000005d
+			y: 21.5d
+			dependencies: [
+				"11E208A9C80C62A7"
+			]
+			shape: "octagon"
+			icon: {
+				id: "minecraft:chorus_fruit"
+			}
+			tasks: [
+				{
+					id: "12358C988D232A94"
+					icon: {
+						id: "cnb:end_whale_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "cnb:end_whale"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "374C0279888BE221"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "37C8649CE9321893"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:chorus_fruit"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3A113CC6B6E3E6D1"
+			x: 38.120000000000005d
+			y: 21.5d
+			dependencies: [
+				"3913568C747A91CA"
+			]
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1DAEDF6AB985518E"
+					icon: {
+						id: "cnb:end_whale_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_cnb__end_whale"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "1A8F0384CDBF4BDB"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "118B5ADBA1389F69"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:saddle"
+					}
+				}
+			]
+		}
+		{
+			id: "3C8D4D6E7EAAEBDA"
+			x: 36.620000000000005d
+			y: 23.0d
+			dependencies: [
+				"11E208A9C80C62A7"
+			]
+			icon: {
+				id: "cnb:cinder_furnace"
+			}
+			tasks: [
+				{
+					id: "3851D41BB4FC1768"
+					icon: {
+						id: "cnb:cindershell_spawn_egg"
+					}
+					type: "observation"
+					observation_type: "entity_type"
+					to_observe: "cnb:cindershell"
+					timer: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "31FBE22B12547ADB"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "11777C2DE61B5062"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:crimson_fungus"
+					}
+					count: 4
+				}
+				{
+					id: "338F1746E3C6EE26"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:warped_fungus"
+					}
+					count: 4
 				}
 			]
 		}
@@ -5373,8 +5606,8 @@
 		}
 		{
 			id: "1F70565CC463FBAF"
-			x: 58.300000000000004d
-			y: 21.75d
+			x: 69.14d
+			y: 3.75d
 			shape: "octagon"
 			icon: {
 				id: "minecraft:sniffer_egg"
@@ -5404,8 +5637,8 @@
 		}
 		{
 			id: "173AC1FC29E09DF7"
-			x: 59.800000000000004d
-			y: 19.5d
+			x: 70.64d
+			y: 1.5d
 			dependencies: [
 				"1F70565CC463FBAF"
 			]
@@ -5437,8 +5670,8 @@
 		}
 		{
 			id: "1F5A40D892323246"
-			x: 59.800000000000004d
-			y: 21.0d
+			x: 70.64d
+			y: 3.0d
 			dependencies: [
 				"1F70565CC463FBAF"
 			]
@@ -5475,8 +5708,8 @@
 		}
 		{
 			id: "15BDF5A910D51EBF"
-			x: 61.300000000000004d
-			y: 21.0d
+			x: 72.14d
+			y: 3.0d
 			dependencies: [
 				"1F5A40D892323246"
 			]
@@ -5508,8 +5741,8 @@
 		}
 		{
 			id: "1365B50DE0C9D6BE"
-			x: 59.800000000000004d
-			y: 22.5d
+			x: 70.64d
+			y: 4.5d
 			dependencies: [
 				"1F70565CC463FBAF"
 			]
@@ -5542,8 +5775,8 @@
 		}
 		{
 			id: "3A1FD33107787BBC"
-			x: 61.300000000000004d
-			y: 22.5d
+			x: 72.14d
+			y: 4.5d
 			dependencies: [
 				"1365B50DE0C9D6BE"
 			]
@@ -5575,8 +5808,8 @@
 		}
 		{
 			id: "33819BB09FBF819C"
-			x: 59.800000000000004d
-			y: 24.0d
+			x: 70.64d
+			y: 6.0d
 			dependencies: [
 				"1F70565CC463FBAF"
 			]
@@ -5606,8 +5839,8 @@
 		}
 		{
 			id: "3E0823CA0D63787A"
-			x: 61.300000000000004d
-			y: 24.0d
+			x: 72.14d
+			y: 6.0d
 			dependencies: [
 				"33819BB09FBF819C"
 			]
@@ -5634,6 +5867,76 @@
 					id: "1A4B79BF27D87620"
 					type: "random"
 					table_id: 2190014521323774791L
+				}
+			]
+		}
+		{
+			id: "16AC48B348CE46ED"
+			x: 69.14d
+			y: 7.5d
+			icon: {
+				id: "mutantmonsters:creeper_shard"
+			}
+			tasks: [
+				{
+					id: "17CFAFA5C7F3B771"
+					icon: {
+						id: "mutantmonsters:creeper_minion_spawn_egg"
+					}
+					type: "custom"
+					tags: [
+						"own_mutantmonsters__creeper_minion"
+					]
+				}
+			]
+			rewards: [
+				{
+					id: "19D7509C093AECE4"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1AB8B2CFFBE4D67B"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:gunpowder"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1B0330B28CDE8F5F"
+			x: 70.64d
+			y: 7.5d
+			dependencies: [
+				"16AC48B348CE46ED"
+			]
+			icon: {
+				id: "minecraft:fermented_spider_eye"
+			}
+			tasks: [
+				{
+					id: "194C51B59D9D8FBF"
+					type: "advancement"
+					advancement: "mutantmonsters:spider_pig_spider_pig"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "14D538E3B45873C4"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1C32CD866DE5317E"
+					type: "item"
+					item: {
+						count: 1.0d
+						id: "minecraft:saddle"
+					}
 				}
 			]
 		}

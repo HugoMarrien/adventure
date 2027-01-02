@@ -1,0 +1,208 @@
+{
+ "values": [
+  {
+   "id": "betterend:amber_land",
+   "required": false
+  },
+  {
+   "id": "betterend:blossoming_spires",
+   "required": false
+  },
+  {
+   "id": "betterend:chorus_forest",
+   "required": false
+  },
+  {
+   "id": "betterend:crystal_mountains",
+   "required": false
+  },
+  {
+   "id": "betterend:dry_shrubland",
+   "required": false
+  },
+  {
+   "id": "betterend:flower_islets",
+   "required": false
+  },
+  {
+   "id": "betterend:glowing_grasslands",
+   "required": false
+  },
+  {
+   "id": "betterend:lantern_woods",
+   "required": false
+  },
+  {
+   "id": "betterend:neon_oasis",
+   "required": false
+  },
+  {
+   "id": "betterend:painted_mountains",
+   "required": false
+  },
+  {
+   "id": "betterend:shadow_forest",
+   "required": false
+  },
+  {
+   "id": "betterend:sulphur_springs",
+   "required": false
+  },
+  {
+   "id": "betterend:umbrella_jungle",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:dryland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:end_reef",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:end_wilds",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:grassland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:highland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:lavender_field",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:lush_desert",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:lush_savanna",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:origin_valley",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:overgrown_greens",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:pasture",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:prairie",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:rocky_shrubland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:scrubland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:shrubland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowy_coniferous_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowy_fir_clearing",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:tundra",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:allium_shrubland",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:amaranth_grassland",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:araucaria_savanna",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:atacama_outback",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:baobab_savanna",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:coconino_meadow",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:crimson_tundra",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:firecracker_chaparral",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:frosted_taiga",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:ironwood_gour",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:mojave_desert",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:prairie",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:pumpkin_valley",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:rose_fields",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:temperate_grove",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:windswept_desert",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_grove",
+   "required": false
+  },
+  {
+   "id": "minecraft:meadow",
+   "required": false
+  },
+  {
+   "id": "minecraft:snowy_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:windswept_savanna",
+   "required": false
+  }
+ ]
+}

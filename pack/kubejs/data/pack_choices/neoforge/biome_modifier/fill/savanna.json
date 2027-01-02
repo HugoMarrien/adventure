@@ -15,6 +15,12 @@
    "maxCount": 6
   },
   {
+   "type": "mutantmonsters:mutant_zombie",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
    "type": "minecraft:horse",
    "weight": 1,
    "minCount": 2,

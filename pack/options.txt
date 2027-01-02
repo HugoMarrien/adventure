@@ -289,9 +289,9 @@ key_key.invincible.key4:key.keyboard.r
 key_key.sword_soaring.take_off:key.keyboard.space
 key_key.sword_soaring.switch_mode:key.keyboard.unknown
 key_key.sword_soaring.acceleration:key.keyboard.space
-key_key.sword_soaring.sword_skill:key.keyboard.unknown
+key_key.sword_soaring.sword_skill:key.keyboard.n
 key_key.sword_soaring.sword_back:key.keyboard.unknown
-key_key.battle_arts_api.combat_art_use:key.keyboard.unknown
+key_key.battle_arts_api.combat_art_use:key.keyboard.t
 key_key.battle_arts_api.burst_art_use:key.keyboard.unknown
 key_key.battle_arts_api.ultimate_art_use:key.keyboard.unknown
 key_key.battle_arts_api.special_art_use:key.keyboard.unknown

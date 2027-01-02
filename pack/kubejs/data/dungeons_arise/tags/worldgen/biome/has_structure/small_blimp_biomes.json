@@ -1,0 +1,64 @@
+{
+ "values": [
+  {
+   "id": "biomesoplenty:auroral_garden",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:cold_desert",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:dryland",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:lush_desert",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:scrubland",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:araucaria_savanna",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:atacama_outback",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:baobab_savanna",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:ironwood_gour",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:mojave_desert",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:shattered_glacier",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:windswept_desert",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_grove",
+   "required": false
+  },
+  {
+   "id": "minecraft:ice_spikes",
+   "required": false
+  },
+  {
+   "id": "minecraft:meadow",
+   "required": false
+  }
+ ]
+}
